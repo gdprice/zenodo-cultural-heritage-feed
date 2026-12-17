@@ -1,0 +1,77 @@
+name: Refresh Zenodo Atom feed
+
+on:
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Test live Zenodo fetching without publishing or changing saved state"
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    - cron: "23 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zenodo-feed-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Test publisher
+        run: python3 -m unittest discover -s . -p test_feed.py -v
+      - name: Load durable feed state
+        run: |
+          git worktree add data origin/feed-data
+          cp publication.json data/publication.json
+      - name: Validate live Zenodo search without publishing
+        if: ${{ inputs.check_only }}
+        env:
+          ZENODO_FEED_DATA_DIR: ${{ github.workspace }}/data
+        run: python3 feed.py
+      - name: Fetch and publish with verification
+        if: ${{ !inputs.check_only }}
+        env:
+          GH_TOKEN: ${{ secrets.GIST_WRITE_TOKEN }}
+          ZENODO_FEED_DATA_DIR: ${{ github.workspace }}/data
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            printf '%s\n' '::error::Add the repository secret GIST_WRITE_TOKEN with Gist-write permission to activate publishing.'
+            exit 1
+          fi
+          python3 feed.py --publish
+      - name: Save successful checkpoint
+        if: ${{ !inputs.check_only }}
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Save verified feed refresh" -m "Co-Authored-By: Warp <agent@warp.dev>"
+            git push origin HEAD:feed-data
+          fi
+      - name: Report refresh status
+        if: always()
+        env:
+          REFRESH_RESULT: ${{ job.status }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
+              out.write("Refresh result: " + os.environ["REFRESH_RESULT"] + "\n")
+              status = Path("data/status.json")
+              if status.exists():
+                  out.write("\nCheckpoint (check its timestamp):\n\n")
+                  out.write(json.dumps(json.loads(status.read_text()), indent=2))
+          PY
