@@ -1,5 +1,35 @@
 {
   "records": {
+    "25343028": {
+      "id": "25343028",
+      "title": "Nodus Imago",
+      "description": "Nodus Imago is a free, open-source, local-first research application designed for the systematic study of historical photographs, engravings and other visual sources. Developed with the methodological needs of historians, digital humanities researchers, art historians, archivists and cultural heritage professionals in mind, it integrates image cataloguing, source criticism, visual exploration and quantitative analysis within a single research environment.The software enables researchers to construct custom databases, document provenance and attribution, record uncertain historical dates, define controlled vocabularies, and annotate or classify individual regions of an image. It supports the identification and georeferencing of cultural heritage elements, the study of photographic variants and circulation through relationships between images and documentary sources, and the comparison of historical and contemporary views. Textual and semantic visual search, similarity-based retrieval, maps, timelines, frequency distributions, cross-tabulations, co-occurrence analysis and networks facilitate the exploration of large visual corpora while maintaining access to individual source records.Optional artificial intelligence tools assist with image description, transcription, visual classification and the identification of depicted elements. Researchers can select compatible local or external models, review and correct suggestions, and compare automated classifications with manually established criteria. Image-processing tools support the preparation of derivative copies, including restoration, colourisation and upscaling, while preserving the original image as the reference for historical interpretation. Such transformations are not treated as documentary evidence of features absent from the source.A central objective of Nodus Imago is to support transparent, critically informed and reproducible research. The application allows researchers to document classification schemes, model settings and instructions, review procedures, agreement assessments, statistical results and image transformations through methodological reports and structured exports. Interoperability with existing catalogues and standards is supported through formats and resources including CSV, JSON, XLSX, IIIF, W3C Web Annotation, Wikidata and Iconclass.Nodus Imago runs on macOS, Windows and Linux, stores collections locally, and requires no account to begin working. Its interface is available in English, Spanish and French. Although it belongs to the Nodus Research software ecosystem, it operates as a standalone application. Its purpose is to support the researcher throughout the process of examining, contextualising and interpreting visual evidence, rather than to replace historical judgement or source criticism.",
+      "authors": [
+        "Pérez Burgueño, Jorge"
+      ],
+      "doi": "10.5281/zenodo.25343028",
+      "created": "2026-12-17T19:55:42.609195+00:00",
+      "updated": "2026-12-17T19:55:42.805203+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25340793": {
+      "id": "25340793",
+      "title": "INTELLIGENT SYSTEMS FOR MONITORING AND WELL-DUMPING MOTORS OPERATION OPTIMIZATION",
+      "description": "Modern approaches to the application of intelligent systems for monitoring and optimizing the operation of downhole motors during the drilling of oil and gas wells are studied in the article. Particular attention is paid to the potential for utilizing digital technologies, artificial intelligence, and machine learning methods to monitor the technical condition of equipment, analyze operational parameters, and enhance the efficiency of its use. Key parameters characterizing the performance of downhole motors are identified, and the possibilities for their comprehensive monitoring are discussed. A conceptual approach is proposed for developing an intelligent system that facilitates the collection, processing, and analysis of operational data, subsequently generating recommendations for optimizing the motor's operating modes. The potential of employing adaptive control systems to improve the stability of downhole equipment, reduce the risk of accidents, and enhance the technical and economic performance of drilling operations is substantiated.",
+      "authors": [
+        "Borys Nazarenko"
+      ],
+      "doi": "10.5281/zenodo.25340793",
+      "created": "2026-12-17T19:50:53.611631+00:00",
+      "updated": "2026-12-17T19:50:53.807295+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25339916": {
       "id": "25339916",
       "title": "Updated with SPLADE, RAG, KV-Cache and Steganography/Semasiographic Surfaces–36 Dozen More NL Exploit Vectors and Opus 5.5, Gemini 3.1/argon, fable 5.1 Semantic Bypass for Novel Designer Drug Bench Instructions",
@@ -8032,40 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24275037": {
-      "id": "24275037",
-      "title": "INTEGRATING ARTIFICIAL INTELLIGENCE TECHNOLOGIES INTO THE ARTS: CREATIVE PROCESSES, INNOVATIONS, AND FUTURE PROSPECTS",
-      "description": "",
-      "authors": [
-        "Rustam Karjavovich Berdiyev"
-      ],
-      "doi": "10.5281/zenodo.24275037",
-      "created": "2026-11-16T09:11:55.126870+00:00",
-      "updated": "2026-11-16T09:11:55.389849+00:00",
-      "publication_date": "2026-11-16",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24274962": {
-      "id": "24274962",
-      "title": "Artificial Intelligence and Digital Transformation In Academic Libraries: Opportunities, Challenges And A Roadmap For Viksit Bharat @ 2047",
-      "description": "Abstract\nArtificial Intelligence (AI) and digital transformation are reshaping the delivery of information services in higher education institutions. Academic libraries, which traditionally serve as centres for knowledge acquisition, preservation and dissemination, are increasingly adopting digital technologies to improve accessibility, efficiency and user engagement. Artificial Intelligence offers opportunities for intelligent information retrieval, automated cataloguing, virtual reference services, personalized learning support, research assistance and digital resource management. Digital transformation further enables academic libraries to expand access to electronic resources, institutional repositories, online databases and digital learning platforms. In the context of India's vision of Viksit Bharat @ 2047, academic libraries have a significant role in developing a knowledge-driven, inclusive and technologically advanced society. However, the adoption of AI also presents challenges related to data privacy, algorithmic bias, copyright, misinformation, infrastructure, financial constraints and the digital divide. This paper examines the opportunities and challenges associated with AI and digital transformation in academic libraries and propose a phased roadmap for their responsible implementation. The study adopts a descriptive, literature-based review methodology using selected policy documents and professional guidelines. It recommends investment in digital infrastructure, continuous professional development, ethical AI policies, multilingual information services and collaboration among academic institutions. The paper concludes that human-centred and inclusive technological development can strengthen academic libraries as essential partners in achieving the objectives of Viksit Bharat @ 2047.",
-      "authors": [
-        "Pete, Pranali M."
-      ],
-      "doi": "10.5281/zenodo.24274962",
-      "created": "2026-11-16T09:04:40.602138+00:00",
-      "updated": "2026-11-16T09:04:40.893888+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-17T19:25:39.594770Z",
-  "feed_updated": "2026-12-17T19:25:39.594770Z",
+  "last_checked": "2026-12-17T20:25:47.148526Z",
+  "feed_updated": "2026-12-17T20:25:47.148526Z",
   "published": true,
   "format_revision": 2
 }
