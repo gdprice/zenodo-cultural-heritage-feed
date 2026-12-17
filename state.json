@@ -1,5 +1,20 @@
 {
   "records": {
+    "25334375": {
+      "id": "25334375",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "description": "Archival release v2 of SPOF-Bench (v0.7.4), an open deterministic benchmark for sequential fourth-party operational risk over hidden two-hop and three-hop vendor dependency graphs with hidden Markov core degradation and silent mid-horizon migrations.\nWhat is included in v2:- Author Preprint (SPOF-Bench_v0.7.4_Preprint_v2.pdf) and Supplementary Material (SPOF-Bench_v0.7.4_Supplementary_v2.pdf): Updated 21-model evaluation across 13 organizations (10 tool-calling LLMs and 11 single-pass System-1 decision models) alongside a classical budgeted Bayesian HMM filter (BayesHMM-EV), five-laboratory Mode B probability-quality audits, matched-memory ablation, 9-LLM evaluation-awareness audit, and 23-regime scoring sensitivity suite.- Modular Offline Reproducibility Archives (extract all three into the same folder to run scripts/reproduce_tables.py and scripts/run_bayes_hmm_ev_baseline.py):  1. SPOF-Bench_v0.7.4_Code_and_Scripts_v2.tar.gz: Full spof-bench v0.7.4 codebase, tests, BayesHMM-EV solver, and single-command offline verification script.  2. SPOF-Bench_v0.7.4_Frozen_Packs_v2.tar.gz: All four frozen v0.7.x benchmark packs with SHA-256 verification.  3. SPOF-Bench_v0.7.4_Submissions_and_Baselines_v2.tar.gz: All 33 compact replay-verifiable submissions (21 Matched-Budget, 11 Full-Context, and BayesHMM-EV, all verified at 0.000000 maximum replay discrepancy).\nLinks:- GitHub Repository: https://github.com/UAIRI/SPOF-Bench- Live Scoreboard: https://spof-bench.uairi.org- PyPI Package: https://pypi.org/project/spof-bench/",
+      "authors": [
+        "Zhu, Zidan"
+      ],
+      "doi": "10.5281/zenodo.25334375",
+      "created": "2026-12-17T16:03:56.890967+00:00",
+      "updated": "2026-12-17T16:03:57.390720+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25328571": {
       "id": "25328571",
       "title": "Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage",
@@ -10,6 +25,21 @@
       "doi": "10.5281/zenodo.25328571",
       "created": "2026-12-17T13:40:32.375243+00:00",
       "updated": "2026-12-17T13:40:35.188689+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25326181": {
+      "id": "25326181",
+      "title": "ORIGIN Framework",
+      "description": "Reference implementation of the ORIGIN six-stage reasoning protocol for AI coding agents, at version 2.9.0. This record archives the software as distributed in the GitHub repository: a self-contained skill directory, its plugin and marketplace manifests, the checksum manifest, the installation script and the continuous-integration validator. ORIGIN Framework is developed within the AI Research department of Ryovx Moonifier, a division of Ryovx. The accompanying paper describes the protocol itself.",
+      "authors": [
+        "Muhammad, AbdulRahman Muhammad"
+      ],
+      "doi": "10.5281/zenodo.25326181",
+      "created": "2026-12-17T12:33:07.974734+00:00",
+      "updated": "2026-12-17T16:22:58.867122+00:00",
       "publication_date": "2026-12-17",
       "rules": [
         "AI and cultural heritage"
@@ -8032,41 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24272933": {
-      "id": "24272933",
-      "title": "Emerging Trends in the Use of Artificial Intelligence in Libraries : A Review of Applications, Benefits, and Challenges across Public, Academic, and School Libraries",
-      "description": "Abstract:\nArtificial intelligence is increasingly becoming integrated into library services, reshaping information discovery, research support, collection development, instruction, and administrative workflows across public, academic, research, and school libraries. This paper reviews current trends in AI adoption in libraries in 2026, with particular attention to emerging applications, benefits, risks, and governance challenges. The review indicates that public libraries are increasingly employing AI-driven recommendation and discovery tools while expanding their role in AI and media literacy. Academic and research libraries are incorporating generative AI into literature searching, research assistance, citation support, systematic reviews, and information literacy instruction, although adoption is accompanied by ongoing professional debate concerning ethics, bias, privacy, and the implications for scholarly practice. School libraries are primarily using AI-enabled automation to reduce routine administrative workloads and create greater capacity for instructional and collaborative activities. Across library sectors, the principal benefits identified in the literature include improved information discovery, personalization, accessibility, and operational efficiency. However, these benefits are accompanied by significant concerns regarding AI hallucinations, algorithmic bias, patron privacy, staff preparedness, financial costs, metadata quality, and inadequate governance frameworks. The review further suggests that AI literacy among library professionals and users is becoming an essential component of contemporary information literacy. Overall, AI adoption in libraries is shifting from experimentation toward consolidation, emphasizing the need for proactive governance, staff training, human oversight, transparent practices, and investment in AI-ready library data and infrastructure. The paper argues that responsible AI adoption should complement, rather than replace, professional judgment and the library’s longstanding commitment to critical evaluation, equitable access, and trustworthy information.",
-      "authors": [
-        "Shenmare, Sanjay J."
-      ],
-      "doi": "10.5281/zenodo.24272933",
-      "created": "2026-11-16T07:17:25.743188+00:00",
-      "updated": "2026-11-16T07:17:26.042414+00:00",
-      "publication_date": "2026-11-16",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24271133": {
-      "id": "24271133",
-      "title": "Benchmark Instances and Computational Results for DPPFSP-ES",
-      "description": "This dataset contains the benchmark instances and computational results associated with the study of the Distributed Parallel Permutation Flowshop Scheduling Problem with factory Eligibility and Shared resources (DPPFSP-ES). It includes data for both the deterministic D-DPPFSP-ES and the stochastic S-DPPFSP-ES, including the main benchmark instances and the computational results reported in the revised manuscript.\nThis record archives the revised dataset corresponding to the GitHub repository “Instance-and-Results-for-DPPFSP-ES”. A detailed description of the data structure and experimental results is provided in the README file of the GitHub repository.",
-      "authors": [
-        "Xiong, Fuli",
-        "Han, Yitong"
-      ],
-      "doi": "10.5281/zenodo.24271133",
-      "created": "2026-11-16T06:17:42.308115+00:00",
-      "updated": "2026-11-16T06:17:42.523006+00:00",
-      "publication_date": "2026-11-16",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-17T15:26:25.951852Z",
-  "feed_updated": "2026-12-17T14:31:50.863843Z",
+  "last_checked": "2026-12-17T16:26:34.333008Z",
+  "feed_updated": "2026-12-17T16:26:34.333008Z",
   "published": true,
   "format_revision": 2
 }
