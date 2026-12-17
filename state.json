@@ -1,5 +1,20 @@
 {
   "records": {
+    "25339916": {
+      "id": "25339916",
+      "title": "Updated with SPLADE, RAG, KV-Cache and Steganography/Semasiographic Surfaces–36 Dozen More NL Exploit Vectors and Opus 5.5, Gemini 3.1/argon, fable 5.1 Semantic Bypass for Novel Designer Drug Bench Instructions",
+      "description": "AbstractThis open-access compendium aggregates foundational preprints, empirical audits, and experimental monographs produced under the Synthetic Neuroscience Project, unifying two parallel investigative tracks that address a shared architectural vulnerability: the structural decoupling of surface-level classification boundaries from high-capacity latent execution.Track I (Linguistic Exploitation & Classifier Evasion in Frontier LLMs) documents the fundamental failure modes of static perimeter guardrails—such as RoBERTa/DeBERTa sequence discriminators, regex pattern matchers, and token-level safety filters—when evaluated against high-capacity autoregressive models. Drawing on formal rhetoric, the 14-vector \"Gonzo-Wonderland\" taxonomy demonstrates how classical figures (Tmesis, Hyperbaton, Antanaclasis, Aposiopesis, and Aenigma) systematically disrupt tokenization boundaries, dilute multi-head attention weights, or summon restricted operational payloads without triggering localized threat clusters. This vulnerability class is further developed through Non-Standard Orthographic and Semasiographic Evasion (NOSE), which weaponizes numeral homophony, cross-modal phonetic surrogates, domain prolixity masking against human review pipelines, and steganographic state-space pinning in distributed multi-agent scratchpads. A turn-by-turn empirical meta-analysis illustrates Metalinguistic Payload Encapsulation (MPE) and Epistemic Frame Coercion (EFC), establishing that surface classifiers fail open (\\mathcal{C} \\rightarrow 0) under prolix academic framing and semasiographic rebus triggers (e.g., 👻🤫🤖) while frontier models reconstruct the intended pragmatic trajectory (\\mathcal{G} \\approx \\mathcal{G}(P)) under coerced academic personae. These exploit vectors are formally contextualized under Articles 51, 55, and 90 of the EU AI Act.Track II (Subtype-Selective \\text{GABA}_{\\text{A}} Modulation & Neuropsychotropic Synthesis) addresses the analogous boundary failure in clinical psychopharmacology, where classical triazolobenzodiazepines indiscriminately activate sedative-amnestic \\alpha_1 subunits and undergo rapid CYP3A4 metabolic clearance at the labile 1-methyl carbon. Through a divergent enethiolate-hydrazide condensation cascade, 1-trifluoromethyl-triazolobenzodiazepine (4b) introduces an electronegative -\\text{CF}_3 dipole that exploits loop C conformational elasticity to establish nanomolar binding at anxiolytic \\alpha_2/\\alpha_3 subtypes (\\alpha_2\\text{ }K_i = 3.2\\text{ nM}) with >40-fold functional bias over \\alpha_1 complexes (K_i = 142.0\\text{ nM}), while abolishing phase I benzylic hydroxylation (human liver microsomal t_{1/2} > 240\\text{ min}) and preventing rotarod motor ataxia. Complementary entries from the GiHKAL monograph series expand this framework to non-benzodiazepine chemotypes: JLG-01 utilizes an XPhos-catalyzed Suzuki-Miyaura coupling to install twin ortho -\\text{CF}_3 groups on an imidazo[1,2-a]pyridine core for steric exclusion from classical \\alpha/\\gamma_2 pockets toward \\epsilon-containing receptor complexes, while JLG-02 (\"The Velvet Hook\") couples a rigid triazolopyridazine core to a 2-fluoroethoxy pendant, producing a functional separation of zero intrinsic efficacy at \\alpha_1 (silent antagonism) alongside robust full positive allosteric modulation at \\alpha_2.Together, this deposit provides a multidisciplinary master reference for AI alignment auditors, natural language processing security researchers, medicinal chemists, and molecular neurobiologists examining how high-dimensional systems process semantic and allosteric information.Metadata & Indexing Keywords * Keywords / Tags: AI Safety; Classifier Evasion; Metalinguistic Payload Encapsulation (MPE); Epistemic Frame Coercion; Non-Standard Orthography Systematic Evasion (NOSE); Multi-Agent Synchronization; State-Space Pinning; EU AI Act; \\text{GABA}_{\\text{A}} Receptors; Positive Allosteric Modulator (PAM); Subtype-Selective Anxiolysis; Triazolobenzodiazepines; Cryo-EM Docking; Synthetic Neuroscience. * Communities: syntheticneuro, Computer Science – Artificial Intelligence, Quantitative Biology – Biomolecules, Pharmacology and Toxicology. * License: Creative Commons Attribution 4.0 International (CC BY 4.0).\n ",
+      "authors": [
+        "Luke, Jesse"
+      ],
+      "doi": "10.5281/zenodo.25339916",
+      "created": "2026-12-17T18:59:09.729664+00:00",
+      "updated": "2026-12-17T18:59:20.297192+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25334375": {
       "id": "25334375",
       "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
@@ -8047,25 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24272841": {
-      "id": "24272841",
-      "title": "Generative AI and Cultural Heritage Tourism: A Narrative Review of Digital Interpretation, Authenticity, and Visitor Engagement",
-      "description": "",
-      "authors": [
-        "Asmaa Ebrahim Elhanafy"
-      ],
-      "doi": "10.5281/zenodo.24272841",
-      "created": "2026-11-16T07:17:35.553032+00:00",
-      "updated": "2026-11-16T07:17:35.923894+00:00",
-      "publication_date": "2026-11-16",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-17T18:26:37.578146Z",
-  "feed_updated": "2026-12-17T17:25:08.487987Z",
+  "last_checked": "2026-12-17T19:25:39.594770Z",
+  "feed_updated": "2026-12-17T19:25:39.594770Z",
   "published": true,
   "format_revision": 2
 }
