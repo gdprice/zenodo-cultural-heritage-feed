@@ -1,5 +1,22 @@
 {
   "records": {
+    "25387709": {
+      "id": "25387709",
+      "title": "Immersive virtual experiences: shaping the future of museum visits? (AIRSI 2020, extended abstract)",
+      "description": "Slides presented at AIRSI 2020 (Artificial Intelligence and Robotics in Service Interactions) as an extended abstract (work in progress).The study proposes a Technology Acceptance Model for virtual reality museum visits that adds immersion and cognitive engagement as external variables, and examines their effect on attitude and visit intention. Data come from a panel survey (29 items) and the model is estimated with PLS-SEM using second-order constructs.Note: photographs in the slides belong to their respective owners and are included for illustrative, non-commercial academic purposes only; they are not covered by the licence of this record.",
+      "authors": [
+        "Blasco López, María Francisca",
+        "Recuero-Virto, Nuria",
+        "García de Madariaga, Jesús"
+      ],
+      "doi": "10.5281/zenodo.25387709",
+      "created": "2026-12-18T14:49:44.291435+00:00",
+      "updated": "2026-12-18T14:49:44.541519+00:00",
+      "publication_date": "2020-09",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25386807": {
       "id": "25386807",
       "title": "cigg-audit: ambient plasma-cell RNA and cancer-cell immunoglobulin transcripts in droplet single-cell data",
@@ -4362,7 +4379,7 @@
       ],
       "doi": "10.5281/zenodo.24750703",
       "created": "2026-12-03T16:02:26.536501+00:00",
-      "updated": "2026-12-18T09:41:02.382854+00:00",
+      "updated": "2026-12-18T15:05:27.828925+00:00",
       "publication_date": "2026-12-03",
       "rules": [
         "AI and cultural heritage"
@@ -8042,25 +8059,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24322622": {
-      "id": "24322622",
-      "title": "on consciousness and perception of reality",
-      "description": "This study aims to re-evaluate the Boltzmann brain paradox not merely as a cosmological and statistical problem, but also from a psychophysical perspective. It demonstrates striking similarities between phenomena such as hypnosis, false memory syndrome, dissociative identity disorder, and hallucinations and the false memory clusters predicted by the Boltzmann Brain scenario. The study will discuss how the study examines the relativistic entropy experience observed in individual perception can be explained at the macro-universe level within the framework of quantum information theory. In this context, it is argued that the wave–particle duality in the principle of complementarity, rather than being a set of mutually complementary opposites, indicates that, from an information-theoretic perspective, at the most fundamental level, matter and information are two different manifestations of the same phenomenon.The study also aims to provide cognitive relief by resolving the mental nightmare created by the infinite universe scenario in cosmology; in the process, it corroborates certain aspects of the Boltzmann brain and demonstrates that human memory and consciousness can be explained within the framework of chaotic determinism.This research aims to contribute specifically to the field of psychophysics, to the physical and mathematical foundations of this discipline, and to the development of artificial intelligence applications. In this context, we examine potential determinism by integrating the concept of the \"Boltzmann brain\" with chaos theory, while focusing on theories of timelessness, such as the block universe model regarding the nature of time and the Wheeler-DeWitt equation.The central theme is why human behavior cannot be predicted by mathematical equations, raising crucial questions such as 'Are we living in a state of collective hypnosis?' and 'Are we inside a controlled hallucination?' Furthermore, when viewed from the perspective of modern physics' current theories, it is emphasized that it makes more sense to evaluate our reality not as an illusion, but as a flawed reality.The book examines how artificial intelligence systems produce hallucinations and proposes solutions, explaining how they can be more empathetic within the framework of relative entropy. It also explores personalized treatment opportunities and provides new perspectives for integrating hypnosis into medical practice via neuromodulation–based clinical protocols and Brain–Computer Interface (BCI) applications. Furthermore, various studies ranging from the Penfield and Libetexperiments to the “mouse utopia” experiment, infantile amnesia, sensory deprivation experiments, hypnosis experiments and the effects of psychotic processes on perception and creative cognition will also be examined.In this context, the study aims to offer a solution to the philosophical paradox created by the Boltzmann Brain; to contribute to the field of psychophysics and cognitive sciences through a holistic approach; to shed light on the question 'What is consciousness?' at the intersection of science and philosophy.\nKeywords: Boltzmann brain, false memory syndrome, entropy, cognitive science, Neuromodulation, consciousness, arrow of time, chaos theory, Artificial Intelligence (AI), Statistical mechanics, thermodynamics, Predictive processing, Shannon relativity entropy, quantum mechanics, cognitive psychology, clinical neuroscience, Complex Systems, Psychophysics, Social Psychology, Forensic psychology, sociophysics, mathematical physics",
-      "authors": [
-        "korkutata"
-      ],
-      "doi": "10.5281/zenodo.24322622",
-      "created": "2026-11-17T18:43:33.231005+00:00",
-      "updated": "2026-11-17T18:43:33.566409+00:00",
-      "publication_date": "2025-10-16",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T14:26:19.012732Z",
-  "feed_updated": "2026-12-18T14:26:19.012732Z",
+  "last_checked": "2026-12-18T15:25:39.007462Z",
+  "feed_updated": "2026-12-18T15:25:39.007462Z",
   "published": true,
   "format_revision": 2
 }
