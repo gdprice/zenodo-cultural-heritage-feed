@@ -1,5 +1,20 @@
 {
   "records": {
+    "25394195": {
+      "id": "25394195",
+      "title": "Nodus Imago",
+      "description": "Nodus Imago is a free, open-source, local-first research application designed for the systematic study of historical photographs, engravings and other visual sources. Developed with the methodological needs of historians, digital humanities researchers, art historians, archivists and cultural heritage professionals in mind, it integrates image cataloguing, source criticism, visual exploration and quantitative analysis within a single research environment.The software enables researchers to construct custom databases, document provenance and attribution, record uncertain historical dates, define controlled vocabularies, and annotate or classify individual regions of an image. It supports the identification and georeferencing of cultural heritage elements, the study of photographic variants and circulation through relationships between images and documentary sources, and the comparison of historical and contemporary views. Textual and semantic visual search, similarity-based retrieval, maps, timelines, frequency distributions, cross-tabulations, co-occurrence analysis and networks facilitate the exploration of large visual corpora while maintaining access to individual source records.Optional artificial intelligence tools assist with image description, transcription, visual classification and the identification of depicted elements. Researchers can select compatible local or external models, review and correct suggestions, and compare automated classifications with manually established criteria. Image-processing tools support the preparation of derivative copies, including restoration, colourisation and upscaling, while preserving the original image as the reference for historical interpretation. Such transformations are not treated as documentary evidence of features absent from the source.A central objective of Nodus Imago is to support transparent, critically informed and reproducible research. The application allows researchers to document classification schemes, model settings and instructions, review procedures, agreement assessments, statistical results and image transformations through methodological reports and structured exports. Interoperability with existing catalogues and standards is supported through formats and resources including CSV, JSON, XLSX, IIIF, W3C Web Annotation, Wikidata and Iconclass.Nodus Imago runs on macOS, Windows and Linux, stores collections locally, and requires no account to begin working. Its interface is available in English, Spanish and French. Although it belongs to the Nodus Research software ecosystem, it operates as a standalone application. Its purpose is to support the researcher throughout the process of examining, contextualising and interpreting visual evidence, rather than to replace historical judgement or source criticism.",
+      "authors": [
+        "Pérez Burgueño, Jorge"
+      ],
+      "doi": "10.5281/zenodo.25394195",
+      "created": "2026-12-18T18:00:09.668118+00:00",
+      "updated": "2026-12-18T18:00:09.982778+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25234115": {
       "id": "25234115",
       "title": "OpenMaieutica Workbench",
@@ -21,11 +36,12 @@
       "title": "Reimagining Library Access: A Machine Learning Approach to Predicting Non-Borrowing Student Usage in Albert Ilemobade Library, Federal University of Technology, Akure (FUTA) Libraries",
       "description": "Academic libraries are shifting from a book-lending model to a technology-enabled, Learning-centric model to service teaching, research, innovation and digital scholarship. The use of digital resources, collaborative learning spaces, wireless Internet and electronic databases is becoming more common, and the traditional circulation-based measures are no longer sufficient to measure library use, as students are no longer borrowing physical materials. This study aimed to develop a machine learning intelligent system to predict non-borrowing student usage in Albert Ilemobade Library, Federal University of Technology, Akure (FUTA). This is an applied research study that involves developing a predictive framework through the Machine Learning Development Life Cycle (MLDLC) that combines data preprocessing, feature engineering, model training, validation, and visualization. The architecture consists of five layers: presentation, application, data, machine learning, and visualization/decision support, allowing for user-machine library and prediction interaction. The system can be used with a variety of data sources, such as gate entry records, logs of wifis use, access to electronic resources, computer usage records, reservations to study rooms, and student profiles, to detect behavioural patterns for non-borrowing students. Machine learning algorithms produce predictive models that provide actionable insights to help deliver personalized library services, optimize resources, and make evidence- based decisions. The proposed framework also includes real-time dashboards to track usage patterns and predict future engagement with the library. The study has proved the use of machine learning in libraries can make a significant contribution to the delivery of services, operational efficiency and strategic planning, as well as to the access of users to physical and virtual resources. It ultimately argues that predictive analytics is a viable approach and solution to rethinking how libraries are accessed and how academic libraries can facilitate a digital transformation, as it will help libraries understand and serve modern students' changing information-seeking habits.",
       "authors": [
-        "Olufemi Olusegun Samuel"
+        "Akinyede, Raphael Olufemi",
+        "Samuel, Olufemi Olusegun"
       ],
       "doi": "10.5281/zenodo.25391155",
       "created": "2026-12-18T16:50:22.613313+00:00",
-      "updated": "2026-12-18T16:56:02.124641+00:00",
+      "updated": "2026-12-18T17:35:03.896290+00:00",
       "publication_date": "2026-12-18",
       "rules": [
         "AI and cultural heritage"
@@ -8044,25 +8060,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24331627": {
-      "id": "24331627",
-      "title": "Python to Agentic AI: A Practical Journey Through Data Science, Artificial Intelligence and Generative AI",
-      "description": "In Python, Data Science & AI, you will develop the skills to use Jupyter Notebooks for developing, presenting, and sharing data science and artificial intelligence (AI) projects. Python is known for its simplicity, scalability, and open-source modules. Data science employs tasks like data cleaning, visualization, and modeling to inform decisions. AI empowers machines to mimic human intelligence, including natural language understanding, decision-making, and object recognition.\nIn this Practical Skills Module, you will follow the data science workflow from financial data ingestion to training artificial neural networks. Rather than studying the deep theoretical mathematics of data science, each PSM unit provides a high-level overview of data science tools and practical code-based solutions for investment professionals.\nYou will have the opportunity to pull financial data and use standard tools and techniques to prepare it to deliver insights, work through an example of forecasting percentage changes in EPS, and explore a common natural language processing task of sentiment analysis.\nThis module also includes an overview of Python Programming Fundamentals, which is offered as a separate PSM for Level I and is available for those needing a full review.\nOver the course of this module, you will be guided through a series of videos, knowledge check questions, and projects to quickly build your practical understanding of Python, data science, and AI concepts while applying them to industry-specific examples. After completing this module, you will have the tools to apply what you have learned immediately.\n1.1 INTRODUCTION TO PYTHON PROGRAMMING AND AI\nThis tutorial on AI with Python addresses both basic and advanced concepts in artificial intelligence (AI) utilizing the Python programming language. It is designed to assist learners at all levels, from novices to seasoned professionals, in acquiring knowledge of AI progressively.\nWhy Choose Python for AI?\nPython has become the preferred programming language for AI due to several factors:\n1. Clear Syntax: Its simplicity makes it accessible for learners.\n2. Rich Ecosystem: It boasts an extensive array of libraries such as TensorFlow, PyTorch, and Scikit-learn.\n3. Strong Community Support: There exists a vibrant and active community focused on AI development.\nA solid grasp of Python is essential for delving into Artificial Intelligence. For more information regarding Python, please consult the Python tutorial section.\nUnderstanding Artificial Intelligence (AI)\nArtificial Intelligence (AI) enables machines to perform tasks that typically require human intelligence, including problem-solving, decision-making, and image generation.\nCore areas within AI encompass:\n\n\nMachine Learning\n\n\nDeep Learning\n\n\nNatural Language Processing (NLP)\n\n\nComputer Vision\n\n\nRobotics\n\n\nGenerative AI\n\n\nTo develop sophisticated AI models effectively, developers rely on Python frameworks such as:\nArtificial Intelligence (AI) Frameworks\n\n\nTensorFlow\n\n\nPyTorch\n\n\nScikit-Learn\n\n\nThese frameworks offer considerable flexibility and scalability for crafting intelligent applications across various domains.\nKnowledge Representation in AI\nKnowledge representation pertains to how data is organized, stored, and utilized by systems to facilitate reasoning and decision-making.\nImportant techniques in this area include:\n\n\nSemantic Networks\n\n\nOntologies\n\n\nLogical Representation\n\n\nFirst Order Logic (FOL)\nFirst Order Logic (FOL) serves as a method for representing knowledge and reasoning about relationships between entities and their attributes.\nReasoning in Artificial Intelligence (AI)\nReasoning within the realm of Artificial Intelligence involves making conclusions or decisions based on existing data.\nTypes of reasoning include:\n\n\nDeductive Reasoning\n\n\nInductive Reasoning\n\n\nAbductive Reasoning\n\n\nFuzzy Reasoning\n\n\nRefer to the Artificial Intelligence Tutorial for further insights.\nMachine Learning (ML)\nMachine learning allows developers to design algorithms and models that enable computers to learn from data and make predictions or decisions autonomously without needing explicit programming instructions.\nThe main types of machine learning techniques are:\nSupervised Learning\nIn supervised learning, algorithms are trained using labeled datasets where each input corresponds with an output.",
-      "authors": [
-        "MUKESH KUMAR GHOSH"
-      ],
-      "doi": "10.5281/zenodo.24331627",
-      "created": "2026-11-18T07:18:12.122462+00:00",
-      "updated": "2026-11-18T07:18:12.237558+00:00",
-      "publication_date": "2026-11-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T17:25:52.858167Z",
-  "feed_updated": "2026-12-18T17:25:52.858167Z",
+  "last_checked": "2026-12-18T18:28:19.834091Z",
+  "feed_updated": "2026-12-18T18:28:19.834091Z",
   "published": true,
   "format_revision": 2
 }
