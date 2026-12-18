@@ -1,5 +1,20 @@
 {
   "records": {
+    "25372275": {
+      "id": "25372275",
+      "title": "GASEO Mathematical Formula Search: An Intent-Driven Mathematical Expression Retrieval and Dual-Channel Knowledge Discovery Architecture",
+      "description": "Mathematical knowledge is distributed across textbooks, academic papers, educational websites, technical documentation, digital libraries, and other online information resources. However, conventional text-oriented search generally treats mathematical expressions as textual fragments or relies on surrounding keywords, making it difficult for users to retrieve information based on the mathematical expression itself. Mathematical Information Retrieval (MIR) research has established important foundations for formula indexing, structural matching, semantic similarity, and mathematical document retrieval. Nevertheless, a unified user-facing architecture that connects formula-centered input, mathematical expression understanding, multi-purpose resource discovery, and intent-driven delivery within an integrated generative AI and search orchestration framework remains an important system-design direction.\n \nThis paper introduces Mathematical Formula Search (MFS) as a new GASEO extension and presents the world's first GASEO-integrated Mathematical Formula Search architecture that explicitly establishes mathematical expressions as first-class retrieval objects within an intent-driven dual-channel search and generation framework. The architecture allows users to submit mathematical formulas, equations, symbolic expressions, or images containing mathematical formulas. It identifies and interprets the mathematical expression itself rather than relying exclusively on surrounding textual keywords. Based on the recognized expression, the system can retrieve formula definitions, mathematical explanations, textbooks, academic papers, derivations, proof materials, worked examples, and practical applications. Its technical design combines multimodal formula input, mathematical expression recognition, symbolic normalization, structural representation, semantic and contextual matching, formula-level indexing, intent-aware retrieval, and adaptive result organization.\n \nThe proposed architecture distinguishes formula recognition from mathematical interpretation and distinguishes mathematical expression similarity from document relevance. It supports exact formula retrieval, structural similarity retrieval, subexpression retrieval, generalized formula retrieval, semantic retrieval, and context-assisted retrieval. It further integrates these capabilities into GASEO's unified natural-language entry point, intent-driven execution routing, uncertainty-aware hybrid execution, user-controlled operating modes, and Adaptive Search–Generation Allocation (ASGA).\n \nThe architecture preserves GASEO's independent Generation Channel and Resource Channel. The Generation Channel independently delivers formula explanations, derivations, conceptual analyses, and synthesized mathematical answers. The Resource Channel independently delivers original textbooks, academic papers, webpages, digital-library records, mathematical references, and other accessible resources containing the target or related expressions. The two channels can operate together without substituting for one another, and the primary output is selected according to user intent.\n \nThe two ChatGPT product-interface screenshots recorded on December 8, 2026, document product functions that are identical or highly similar to GASEO's unified interaction, intent-driven coordination of generative answers and web search, and coordinated Generation Channel / Resource Channel delivery architecture at the level of observable user-facing functionality. This paper extends the GASEO architecture with mathematical expression-centered retrieval as a dedicated technical capability, establishing an integrated approach to mathematical formula discovery, mathematical knowledge access, and original-resource delivery.",
+      "authors": [
+        "Zhang, Jincheng"
+      ],
+      "doi": "10.5281/zenodo.25372275",
+      "created": "2026-12-18T07:43:10.089054+00:00",
+      "updated": "2026-12-18T07:43:10.597667+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25371048": {
       "id": "25371048",
       "title": "Seq 415_ Epistemic Boundaries Between Independent Preprints, AI Search Overviews, and Statutory Authority: Three-Layer Separation of Civic Observations, Privacy Isolation, and Institutional Accountability Hypotheses",
@@ -8042,30 +8057,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24296722": {
-      "id": "24296722",
-      "title": "Artificial intelligence literacy and foreign language confidence among university second language learners",
-      "description": "This quantitative correlational-predictive study investigated the relationship between artificial intelligence (AI) literacy and foreign-language confidence among university second-language learners. Two samples were recruited: a psychometric sample (N=341) for scale validation and a main sample (N=541) for hypothesis testing. Participants completed the artificial intelligence literacy scale (AILS), measuring awareness, usage, evaluation, and ethics dimensions, and the foreign language confidence scale (FLCS), assessing foreign language competence, sense of linguistic security, and sense of linguistic ownership. Pearson correlation analyses revealed statistically significant positive associations between all AI literacy and foreign language confidence dimensions (r=.398–.574). Simple linear regression demonstrated that AI literacy significantly predicted foreign language confidence (F(1, 539)=270.742, p<.001, R²=.334), with each unit increase in AI literacy corresponding to a .736-unit increase in foreign language confidence. These findings suggest that systematically embedding AI literacy instruction into language curricula may serve as a meaningful lever to strengthen learners’ psychological readiness and communicative confidence in the target language.",
-      "authors": [
-        "Ibrahim, Ashraf Ragab",
-        "Abdo, Hesham Ramadan",
-        "Boraai, Mohammad Cherif",
-        "Khalf, Mohamed Ebrahim",
-        "Nemt-allah, Mohamed Ali",
-        "Ghareib, Hamed Samy"
-      ],
-      "doi": "10.11591/ijere.v15i4.38707",
-      "created": "2026-11-17T02:44:15.152321+00:00",
-      "updated": "2026-11-17T06:41:32.071430+00:00",
-      "publication_date": "2026-08-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T07:29:37.056961Z",
-  "feed_updated": "2026-12-18T07:29:37.056961Z",
+  "last_checked": "2026-12-18T08:28:17.264321Z",
+  "feed_updated": "2026-12-18T08:28:17.264321Z",
   "published": true,
   "format_revision": 2
 }
