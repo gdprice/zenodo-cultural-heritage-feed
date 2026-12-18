@@ -1,5 +1,53 @@
 {
   "records": {
+    "25386807": {
+      "id": "25386807",
+      "title": "cigg-audit: ambient plasma-cell RNA and cancer-cell immunoglobulin transcripts in droplet single-cell data",
+      "description": "Corrects two input sets. Xenograft libraries deposited in both GSE164715 and GSE303201 are counted once (43 samples instead of 46). Organoid models are excluded from the cell-line RNA analysis (742 carcinoma lines instead of 812). The result classes of both analyses are unchanged.",
+      "authors": [
+        "Tran, Thai Huu Loc",
+        "Nguyen, Thi Van",
+        "Le, Van Thanh",
+        "Nguyen, Cong Khanh"
+      ],
+      "doi": "10.5281/zenodo.25386807",
+      "created": "2026-12-18T14:21:22.331624+00:00",
+      "updated": "2026-12-18T14:21:23.271180+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25345170": {
+      "id": "25345170",
+      "title": "Theory of Cosmological Informational Addressability (TAIC) — Part XI — Assessment of Earth's Civilization and SART Rebalancing: Scientific, Sectoral and Prospective Consolidation",
+      "description": "Cette publication présente la version intermédiaire cumulative v10.9 du volet XI de la Théorie de l’Adressabilité Informationnelle Cosmologique (TAIC), consacrée à l’évaluation quantitative de la maturité civilisationnelle terrestre et à la construction d’une trajectoire mondiale de satisfaction durable des besoins humains.\n \nLe manuscrit intégral de 478 pages conserve les 435 pages historiques de la version v10.2 et intègre les nouvelles recherches scientifiques, documentaires, mathématiques et numériques réalisées entre les versions v10.3 et v10.9.\n \nL’approche repose sur une articulation entre trois volets complémentaires :\n \n- Volet IX : SART — Système adaptatif de réciprocité territoriale et d’allocation prioritaire des ressources.\n- Volet XI : évaluation quantitative des besoins, des capacités, des déficits et des performances civilisationnelles.\n- Volet XIII : transformation de la place du travail humain par l’intelligence artificielle, la robotique, l’automatisation et la production régénérative.\n \nLa mesure centrale du modèle repose sur les besoins humains effectivement satisfaits, plutôt que sur la seule accumulation de richesse monétaire.\n \nLes travaux couvrent notamment :\n \n- 12 critères civilisationnels et 72 sous-notes d’évaluation ;\n- 22 secteurs économiques et fonctionnels ;\n- 198 familles de paramètres de calibration ;\n- 143 familles partiellement documentées, soit une couverture documentaire de 72,2 % ;\n- 124 références distinctes par URL dans le registre documentaire ;\n- 4 224 variantes supplémentaires de simulation ;\n- 237 calculs territoriaux et études de cas ;\n- six hypothèses prospectives ;\n- quatre horizons temporels de 10, 25, 50 et 100 ans.\n \nLes recherches intègrent les gains potentiels de productivité, la réduction des pertes, la régénération des équipements, la mobilisation des capacités sous-utilisées, les coûts unitaires, les ressources énergétiques et la contribution conditionnelle de la fusion nucléaire.\n \nLe mécanisme SART vise à mobiliser jusqu’à 90 % des surplus effectivement admissibles, sous réserve de préserver les besoins locaux, les réserves de sécurité, les engagements existants, les contraintes écologiques et les droits fondamentaux.\n \nCette publication propose également une méthode de transposition progressive des modèles sectoriels aux totaux mondiaux, avec ventilation territoriale, pondérations adaptées, gestion des incertitudes et prévention des doubles comptages.\n \nStatut scientifique : cette version constitue un jalon de recherche intermédiaire. Elle distingue explicitement les observations empiriques, les constructions mathématiques, les simulations conditionnelles et les hypothèses prospectives. La calibration empirique complète des 198 familles de paramètres et la consolidation quantitative mondiale restent à achever. Les résultats ne constituent pas une validation physique de la trame informationnelle cosmologique postulée par la TAIC.\n \nL’objectif final est de construire une feuille de route civilisationnelle mondiale, sectorielle, territorialisée, quantifiée et planifiée, permettant d’évaluer les conditions nécessaires à la satisfaction durable des besoins fondamentaux de l’ensemble de l’humanité, tout en préservant la liberté humaine, la diversité territoriale et les équilibres écologiques.\n \nLes archives scientifiques associées comprennent les données, les programmes Python, les références documentaires et les résultats de simulation permettant la reproduction des calculs.\nThis publication presents the cumulative interim version v10.9 of Part XI of the Theory of Cosmological Informational Addressability (TAIC), dedicated to the quantitative assessment of terrestrial civilizational maturity and the development of a global pathway toward the sustainable fulfillment of human needs.\nThe comprehensive 478-page French manuscript preserves the 435 historical pages of version v10.2 and integrates the scientific, documentary, mathematical and computational research conducted between versions v10.3 and v10.9.\nThe approach combines three complementary research components:\n\nPart IX: SART — Adaptive System for Territorial Reciprocity and Priority Resource Allocation.\nPart XI: quantitative assessment of human needs, productive capacities, deficits and civilizational performance.\nPart XIII: transformation of the role of human labor through artificial intelligence, robotics, automation and regenerative production.\n\nThe central measurement principle is the effective fulfillment of human needs rather than monetary wealth accumulation alone.\nThe research encompasses:\n\n12 civilizational criteria and 72 assessment sub-scores;\n22 economic and functional sectors;\n198 parameter families;\n143 partially documented parameter families, representing 72.2% documentary coverage;\n124 distinct source URLs in the documentary register;\n4,224 additional simulation variants;\n237 territorial calculations and case studies;\nsix prospective scenarios;\nfour time horizons of 10, 25, 50 and 100 years.\n\nThe framework incorporates potential productivity improvements, loss reduction, equipment regeneration, underutilized capacity mobilization, unit costs, energy resources and the conditional contribution of nuclear fusion.\nThe SART mechanism aims to mobilize up to 90% of genuinely admissible surpluses while protecting local needs, safety reserves, existing commitments, ecological constraints and fundamental rights.\nThis publication also introduces a methodology for progressively scaling sectoral models to global totals through territorial disaggregation, appropriate weighting, uncertainty management and prevention of double counting.\nScientific status: this version represents an intermediate research milestone. Empirical observations, mathematical constructions, conditional simulations and prospective hypotheses are explicitly distinguished. Full empirical calibration of the 198 parameter families and global quantitative consolidation remain unfinished. These results do not constitute physical validation of the cosmological informational fabric hypothesized by TAIC.\nThe ultimate objective is to develop a quantified, territorially adapted and sector-based global civilizational roadmap for the sustainable fulfillment of humanity’s fundamental needs, while preserving human freedom, territorial diversity and ecological balance.\nThe accompanying scientific archives include datasets, Python programs, documentary references and simulation outputs supporting computational reproducibility.\nThe comprehensive manuscript is currently available in French, accompanied by a 42-page English research supplement.\n© 2026 Samir Touzani @samsam — CC BY 4.0",
+      "authors": [
+        "Touzani, Samir"
+      ],
+      "doi": "10.5281/zenodo.25345170",
+      "created": "2026-12-18T13:48:03.243533+00:00",
+      "updated": "2026-12-18T14:00:47.586875+00:00",
+      "publication_date": "2026-12-17",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25173599": {
+      "id": "25173599",
+      "title": "Logistics Lead Us to Awqaf: From Livestock Security to Sustainable Qurbani Infrastructure. The Awqaf New Zealand Experience, 2010 to 2026",
+      "description": "Qurbani is seasonal. Its infrastructure should not be. This experience paper follows Awqaf New Zealand, a small volunteer-run New Zealand charity, and its volunteers from 2010 to 2026, using reports, draft contracts, correspondence, presentations and replies from other organisations. Five problems recur: suitable animals can be expensive or scarce; exchange rates change; suppliers need payment before buyers pay in full; orders arrive late; and processing plants have limited space during Eid.\nThe records explain why the volunteers pursued livestock ownership, why the 2014 bid for a farm failed and how that experience shaped later proposals. The paper examines the limits of volunteer capacity and suggests ways for independent organisations to share expertise and facilities, including the GoSmart network of local charities. It links the lessons to the Draft Proposed International Standard for Institutional Qurbani Services. The farm model remains untested.\nAn institutional experience paper for discussion. Not peer reviewed; not a fatwa, legal advice, a service offer or an investment proposal. It records the history of the temporary cash waqf question but does not discuss its merits, which are before the Twelfth Waqf Fiqh Issues Forum. Awqaf New Zealand does not ask for donations. AI tools (Claude and ChatGPT) assisted with archive searching, evidence checking, drafting, editing and illustration, under the author's direction; responsibility rests with the author and Awqaf New Zealand. English is the reference edition. The Arabic, French and German translations were prepared with ChatGPT under the author's direction and have not yet had an independent language review; where they differ, the English text governs. Awqaf New Zealand, registered charity CC46694.",
+      "authors": [
+        "Benyounis, Husain"
+      ],
+      "doi": "10.5281/zenodo.25173599",
+      "created": "2026-12-18T13:46:12.128971+00:00",
+      "updated": "2026-12-18T13:46:12.941946+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25381682": {
       "id": "25381682",
       "title": "GASEO Software Vulnerability Search: An Intent-Driven Software Security Retrieval Capability within a Unified Generative AI and Search Engine Orchestration Architecture",
@@ -8009,58 +8057,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24313566": {
-      "id": "24313566",
-      "title": "Assessment of Librarians' Adoption of Emerging Technologies in Digital Library of National Open University of Nigeria",
-      "description": "AbstractThis study examined librarians’ adoption of emerging technologies in the Digital Library of the National Open University of Nigeria (NOUN), within the broader context of increasing digital transformation in academic libraries. A descriptive survey design was employed, with data collected from a total population of 62 professional librarians using a structured questionnaire. Descriptive statistics were used for data analysis. The study investigated the level of adoption of emerging technologies and the challenges associated with their implementation. Findings revealed a moderate to high level of adoption of emerging technologies, including artificial intelligence tools, cloud computing, institutional repositories, and integrated library management systems. Librarians demonstrated confidence in using digital tools and expressed strong support for technological innovation in library operations. These technologies have contributed to improved service delivery, enhanced access to information resources, and increased operational efficiency within the digital library. Despite these positive outcomes, the study identified several significant challenges hindering effective adoption. Key constraints include inadequate ICT infrastructure, insufficient funding, lack of adequate training, resistance to change among some staff, and concerns related to cybersecurity. These barriers limit the full integration and sustainability of emerging technologies in the NOUN Digital Library. The study concludes that while emerging technologies are progressively transforming digital librarianship in NOUN, addressing infrastructural, financial, and human capacity challenges is essential to maximize their potential and ensure sustainable digital library services.Keywords: Emerging Technologies, Digital Libraries, Technology Adoption, Academic Librarians, National Open University of Nigeria",
-      "authors": [
-        "SEIDU, Isah Osimetha"
-      ],
-      "doi": "10.5281/zenodo.24313566",
-      "created": "2026-11-17T14:23:35.782154+00:00",
-      "updated": "2026-11-17T14:23:36.538540+00:00",
-      "publication_date": "2026-08-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24310926": {
-      "id": "24310926",
-      "title": "The Forgetful Memory: Why Societies Repeat the Mistakes They Thought They Had Overcome / La memoria desmemoriada: Por qué las sociedades repiten los errores que creían superados",
-      "description": "English descriptionThis historical, social, and philosophical essay asks why societies repeat errors they believed they had overcome. It brings together research and historical interpretation on memory, identity, narrative, group belonging, inherited trauma, humiliation, economic insecurity, propaganda, corruption, and the erosion of democratic safeguards. Its cases range from Europe between the world wars and the rise of fascism and Nazism to the crisis of 2008, contemporary political polarization, digital platforms, and artificial intelligence. The final part examines public memory, institutional accountability, education, archives, journalism, and comparative lessons for resistance and repair. The work treats historical recurrence as a problem of mechanisms and choices, not as an inevitable repetition. The English and Spanish PDFs are language editions of the same Version 1 work.\nDescripción en españolEste ensayo histórico, social y filosófico pregunta por qué las sociedades repiten errores que creían haber superado. Reúne investigación e interpretación histórica sobre memoria, identidad, relato, pertenencia grupal, trauma heredado, humillación, inseguridad económica, propaganda, corrupción y debilitamiento de las defensas democráticas. Sus casos abarcan la Europa de entreguerras y el ascenso del fascismo y el nazismo, así como la crisis de 2008, la polarización política contemporánea, las plataformas digitales y la inteligencia artificial. La parte final examina la memoria pública, la responsabilidad institucional, la educación, los archivos, el periodismo y aprendizajes comparados para resistir y reparar. La recurrencia histórica se aborda como un problema de mecanismos y decisiones, no como una repetición inevitable. Los PDF en inglés y español son las ediciones lingüísticas de la misma obra, Versión 1.\nDescriptors: collective memory; historical recurrence; political psychology; propaganda; authoritarianism; fascism; democracy; social identity; intergenerational trauma; institutional accountability; journalism; artificial intelligence; bilingual edition.\nDescriptores: memoria colectiva; recurrencia histórica; psicología política; propaganda; autoritarismo; fascismo; democracia; identidad social; trauma intergeneracional; responsabilidad institucional; periodismo; inteligencia artificial; edición bilingüe.",
-      "authors": [
-        "Segurola, Juan"
-      ],
-      "doi": "10.5281/zenodo.24310926",
-      "created": "2026-11-17T13:07:59.417726+00:00",
-      "updated": "2026-11-17T13:07:59.966714+00:00",
-      "publication_date": "2026-11-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24309808": {
-      "id": "24309808",
-      "title": "Descubriendo el pasado con inteligencia artificial: un sistema RAG para datos arqueológicos",
-      "description": "Esta presentación describe el desarrollo de un sistema de generación aumentada por recuperación (RAG) para consultar datos arqueológicos de IDEArq, la Infraestructura de Datos Espaciales de Investigación Arqueológica, alojada en la infraestructura de datos EXEA del CCHS-CSIC. El corpus incluye 525 artículos científicos (2000-2024) en cinco idiomas y una capa GeoJSON con 4.478 yacimientos con dataciones de radiocarbono. Se detalla la arquitectura del sistema (indexación en chunks, embeddings multilingües, recuperación vectorial, híbrida y multiquery, reranking y modelos de lenguaje de pequeño tamaño ejecutados en local) y su evaluación con la métrica MRR y el marco RAGAS. Los resultados muestran que la recuperación vectorial no basta para todas las consultas: los fragmentos de texto desplazan a los registros de yacimientos, y el modelo inventa o aproxima distancias y fechas. Como solución se propone una arquitectura con un router determinista y dos rutas: una documental, enriquecida con un grafo bibliográfico RDF/SPARQL, y una espacial, con filtros sobre el GeoJSON y cálculos geográficos auditables en Python. Esta última permite, por ejemplo, recuperar los 10 yacimientos esperados en un radio de 30 km de Jaén, frente a los 2 que devolvía la búsqueda solo con embeddings. Para mejorar la ruta espacial, actualmente se encuentra en desarrollo un agente que utiliza una interfaz de línea de comandos en Python, determinista y no basada en un LLM, que realiza los cálculos con las bibliotecas GeoPandas, Shapely y PyProj. El LLM del agente, DeepSeek V4.1 Flash, se limita a elegir la operación, leer el resultado y redactar la respuesta, y el comando ejecutado se muestra para poder auditar el cálculo. El agente trabaja con datos descargados una sola vez y consultados después desde una caché local sin conexión: los núcleos de población y las unidades administrativas, obtenidos de la API-Features del Instituto Geográfico Nacional (IGN) y la capa GeoJSON de yacimientos de IDEArq. Los resultados indican que añadir componentes no mejora necesariamente el sistema y que recuperar bien no garantiza responder bien. Entre las líneas futuras figura integrar el agente espacial con el RAG documental y la colección “lugares nombrados” del Nomenclátor Geográfico Básico de España del IGN.",
-      "authors": [
-        "Aguayo Jara, Elena",
-        "Hermida, Nuria",
-        "Vicent García, Juan Manuel",
-        "Vilches-Blázquez, Luis M."
-      ],
-      "doi": "10.5281/zenodo.24309808",
-      "created": "2026-11-17T12:23:03.604764+00:00",
-      "updated": "2026-11-17T12:23:04.052479+00:00",
-      "publication_date": "2026-11-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T13:26:13.841086Z",
-  "feed_updated": "2026-12-18T12:30:19.998287Z",
+  "last_checked": "2026-12-18T14:26:19.012732Z",
+  "feed_updated": "2026-12-18T14:26:19.012732Z",
   "published": true,
   "format_revision": 2
 }
