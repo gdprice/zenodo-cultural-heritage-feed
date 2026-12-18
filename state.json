@@ -1,5 +1,35 @@
 {
   "records": {
+    "25362208": {
+      "id": "25362208",
+      "title": "Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model",
+      "description": "LifeLM is an independently developed, from-scratch autoregressive language model containing 99,631,744 parameters. This research investigates the relationship between internal predictive mechanisms, causal interventions, historical training checkpoints and observable language model behavior.\nThe investigation encompasses 17 historical checkpoints and two scientific evaluation campaigns comprising 31,446 completed experimental jobs and 578,759 recorded observations, reconciled from saved experimental metadata.\nThe research examines benchmark performance, attention mechanisms, Transformer-block interventions, activation patching, induction-like behavior, contextual likelihood, free-generation performance, representation similarity, parameter drift and assisted inference.\nThe findings reveal a distinction between favorable likelihood-level signals and reliable generated behavior under the evaluated conditions. Historical checkpoint comparisons further demonstrate performance trade-offs across different evaluation criteria.\nThis publication includes the research paper, supplementary scientific material, aggregate experimental data, scientific figures, editable manuscript sources and reproducible visualization scripts.\nModel repository: https://huggingface.co/Yusha7878/LifeLM\nLicensing: Original research materials are licensed under CC BY 4.0 and accompanying original software scripts under Apache 2.0.\nAcknowledgment: Generative AI assisted with code implementation, result verification and manuscript preparation. The author directed the project, made the final research decisions and approved the scientific conclusions.\nTo access the complete supporting research materials, extract all six numbered ZIP archives into the same directory.",
+      "authors": [
+        "Ali, Yusha"
+      ],
+      "doi": "10.5281/zenodo.25362208",
+      "created": "2026-12-18T00:39:36.004463+00:00",
+      "updated": "2026-12-18T00:39:37.155086+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25363259": {
+      "id": "25363259",
+      "title": "Nodus Imago",
+      "description": "Nodus Imago is a free, open-source, local-first research application designed for the systematic study of historical photographs, engravings and other visual sources. Developed with the methodological needs of historians, digital humanities researchers, art historians, archivists and cultural heritage professionals in mind, it integrates image cataloguing, source criticism, visual exploration and quantitative analysis within a single research environment.The software enables researchers to construct custom databases, document provenance and attribution, record uncertain historical dates, define controlled vocabularies, and annotate or classify individual regions of an image. It supports the identification and georeferencing of cultural heritage elements, the study of photographic variants and circulation through relationships between images and documentary sources, and the comparison of historical and contemporary views. Textual and semantic visual search, similarity-based retrieval, maps, timelines, frequency distributions, cross-tabulations, co-occurrence analysis and networks facilitate the exploration of large visual corpora while maintaining access to individual source records.Optional artificial intelligence tools assist with image description, transcription, visual classification and the identification of depicted elements. Researchers can select compatible local or external models, review and correct suggestions, and compare automated classifications with manually established criteria. Image-processing tools support the preparation of derivative copies, including restoration, colourisation and upscaling, while preserving the original image as the reference for historical interpretation. Such transformations are not treated as documentary evidence of features absent from the source.A central objective of Nodus Imago is to support transparent, critically informed and reproducible research. The application allows researchers to document classification schemes, model settings and instructions, review procedures, agreement assessments, statistical results and image transformations through methodological reports and structured exports. Interoperability with existing catalogues and standards is supported through formats and resources including CSV, JSON, XLSX, IIIF, W3C Web Annotation, Wikidata and Iconclass.Nodus Imago runs on macOS, Windows and Linux, stores collections locally, and requires no account to begin working. Its interface is available in English, Spanish and French. Although it belongs to the Nodus Research software ecosystem, it operates as a standalone application. Its purpose is to support the researcher throughout the process of examining, contextualising and interpreting visual evidence, rather than to replace historical judgement or source criticism.",
+      "authors": [
+        "Pérez Burgueño, Jorge"
+      ],
+      "doi": "10.5281/zenodo.25363259",
+      "created": "2026-12-18T00:15:40.340705+00:00",
+      "updated": "2026-12-18T00:15:40.735999+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25343028": {
       "id": "25343028",
       "title": "Nodus Imago",
@@ -8032,40 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24277425": {
-      "id": "24277425",
-      "title": "Viksit Bharat 2047 and Indian Agriculture",
-      "description": "Abstract\nDigital information has been increasing rapidly, making it challenging to effectively manage, organize and retrieve information. The digital environment produces a vast amount of data, in a rapid pace and in a variety of formats that are hard to deal with using conventional information organization systems. In this context, Big Data and Artificial Intelligence (AI) are powerful technologies that can enhance the efficiency and accuracy of information organization and retrieval processes. Big Data technologies can be used to store, process, and analyze vast quantities of data, whereas AI technologies such as machine learning, natural language processing, and data mining can be used to analyze data and make intelligent decisions. These technologies are changing the way information is classified, indexed, and retrieved in the field of library and information science. AI-powered systems can automatically classify documents, create metadata, and enhance search results with personalized suggestions and semantic analysis. Likewise, Big Data analytics can be used in libraries and information centers to analyze user behavior, optimize resource management, and enhance information services. AI-driven modern information retrieval systems can better comprehend user queries and provide relevant information within a shorter time. Big Data and AI can also be used to develop smart digital libraries, knowledge management systems, and intelligent search engines. However, the implementation of these technologies also raises challenges related to data privacy, technical infrastructure, and the need for skilled professionals. Thus, libraries and information institutions need to employ suitable strategies and training to make use of these technologies effectively. This paper emphasizes the role, applications, benefits and challenges of Big Data and Artificial Intelligence in information organization and retrieval. It emphasizes the possibilities of these technologies to enhance access to information, user satisfaction and future development of modern library services.",
-      "authors": [
-        "Tembhurne, Lajwanti R."
-      ],
-      "doi": "10.5281/zenodo.24277425",
-      "created": "2026-11-16T10:19:00.588324+00:00",
-      "updated": "2026-11-16T10:19:01.010187+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24277291": {
-      "id": "24277291",
-      "title": "Big Data and Artificial Intelligence in Information Organization and Retrival",
-      "description": "Abstract\nDigital information has grown at a fast pace, making it difficult to manage, organize and retrieve information effectively. The digital environment generates a lot of data, at a high speed, and in many different formats, which are difficult to manage with traditional information organization systems. In this context, Big Data and Artificial Intelligence (AI) have become strong technologies that can improve the efficiency and accuracy of information organization and retrieval processes. Big Data technologies allow for the storage, processing, and analysis of large amounts of data, while AI technologies like machine learning, natural language processing, and data mining enable intelligent analysis and automated decision-making. These technologies are changing the way information is classified, indexed, and retrieved in the field of library and information science. AI-powered systems can automatically classify documents, create metadata, and enhance search results with personalized suggestions and semantic analysis. Likewise, Big Data analytics can be used in libraries and information centers to analyze user behavior, optimize resource management, and enhance information services. AI-driven modern information retrieval systems can better comprehend user queries and provide relevant information within a shorter time. The combination of Big Data and AI also enables the creation of smart digital libraries, advanced knowledge management systems, and intelligent search engines. However, the implementation of these technologies also raises challenges related to data privacy, technical infrastructure, and the need for skilled professionals. Thus, libraries and information institutions need to employ suitable strategies and training to make use of these technologies effectively. This paper emphasizes the role, applications, benefits and challenges of Big Data and Artificial Intelligence in information organization and retrieval. It highlights the potential of these technologies to increase access to information, user satisfaction and future development of modern library services. The keywords are: Big Data, Artificial Intelligence, Information Organization, Information Retrieval, Digital Libraries, Machine Learning, Data Analytics, Library and Information Science.",
-      "authors": [
-        "Murade, Kalpana L."
-      ],
-      "doi": "10.5281/zenodo.24277291",
-      "created": "2026-11-16T10:15:14.524220+00:00",
-      "updated": "2026-11-16T10:15:15.030454+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-17T23:25:20.133430Z",
-  "feed_updated": "2026-12-17T20:25:47.148526Z",
+  "last_checked": "2026-12-18T00:40:21.230733Z",
+  "feed_updated": "2026-12-18T00:40:21.230733Z",
   "published": true,
   "format_revision": 2
 }
