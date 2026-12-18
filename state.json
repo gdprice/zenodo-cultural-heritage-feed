@@ -1,5 +1,20 @@
 {
   "records": {
+    "25369785": {
+      "id": "25369785",
+      "title": "Role Artificial Intelligence in Accounting and Financial Management for Cultural Heritage Tourism and Hospitality",
+      "description": "Abstract\n The paper discusses the contribution of Artificial Intelligence (AI) in accounting and financial management for cultural heritage tourism and hospitality. It analyzes the use of AI in Budgeting, Forecasting, Cost Control, Revenue Management, AUDITING and FINANCIAL REPORTING. The study is conceptual, using secondary literature and relevant publications. It showcases the advantages of AI for financial efficiency, decision-making and resource management. It also covers issues of data security, data accuracy, cost, and human oversight. The authors suggest a responsible approach to the use of AI to ensure sustainable financial solutions without compromising cultural heritage and authenticity.",
+      "authors": [
+        "Devali, P. N."
+      ],
+      "doi": "10.5281/zenodo.25369785",
+      "created": "2026-12-18T05:58:51.718698+00:00",
+      "updated": "2026-12-18T05:58:52.130609+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25365094": {
       "id": "25365094",
       "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
@@ -8047,25 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "23534622": {
-      "id": "23534622",
-      "title": "The Thermostatic Society: Proportionate Computing, Complex Systems, Power, and a Different Conception of Existence",
-      "description": "The expansion of artificial intelligence raises a question that cuts across computer science, political economy, and philosophy: when is generality an advantage, and when does it become a costly, opaque, or fragile architecture? Turing’s universal machine shows that different procedures can be executed by a single device, while saying nothing about the cost of doing so; contemporary AI systems offer a generality of a different nature, statistical and approximate. Entrusting many functions to a single system is possible; whether it is advisable depends on the task. The guiding question is twofold: under what conditions is it advisable to distribute functions between a general system and specialized components, and how can reconfigurations be governed so that adaptability does not erase contestability, reversibility, and human responsibility? The essay proposes proportionate computing: a criterion of proportion between task and capacity deployed, in which general systems, specialized components, archives, verifiable procedures, and local devices coexist in a reconfigurable configuration. The general system explores alternatives and proposes changes; stable functions are executed by narrower tools; an identifiable bodyauthorizes every change, with a log and the possibility of returning to the previous configuration. Compound AI, routing toward small models, and edge AI already exist, as does the governance of changes in critical systems. The contribution sought is circumscribed: (i) the object of governance is the configuration of a plural set of generalists and specialists, and not the singlecomponent; (ii) whoever proposes the change is a non-deterministic system that also produces the documentation on which the decision is based, and this poses a problem of agency that existing instruments do not address; (iii) the quality of authorization and the cost of governance enter as measurable quantities in a criterion of advisability, with conditions of falsifiability declaredin advance. The advisability of specialization is formalized as an amortization inequality; an illustrative numerical example of thermal control shows where the energy argument yields to verifiability, latency, dependence, and reversibility, and is not intended to prove any thesis. The essay consists of an analytical part and a philosophical epilogue, of different status.The analytical part (technical and political) examines material constraints, infrastructural concentration, military uses, design principles, and instruments of contestability; it declares its limits of applicability: the proposal–authorization–execution cycle presupposes a dynamic slow enough to allow review. The epilogue is a personal reflection on existence, built on the images ofthe thermostat and the river: its concepts act as orientations of meaning and anthropological design constraints, not as theses demonstrable with the parameters of the analytical part. A single question joins them: who sets the reference point of regulation, who can contest it, and how does one return when regulation fails. “Thermostatic society” names the normative horizon in which specialized and reconfigurable functions are accompanied by an interdependence that remains reciprocity. The contribution is theoretical and programmatic, awaiting empirical validation. Principle 2 (effective modularity) leaves open a question that the essay does not develop: verifying that an essential function can be transferred to a concrete alternative. This development, called the principle of substitution, is entrusted to a subsequent and independent contribution (Esposito,2026)",
-      "authors": [
-        "Esposito, Gennaro"
-      ],
-      "doi": "10.5281/zenodo.23534622",
-      "created": "2026-11-16T19:44:59.411883+00:00",
-      "updated": "2026-11-17T16:11:50.221665+00:00",
-      "publication_date": "2026-10-21",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T05:26:22.316119Z",
-  "feed_updated": "2026-12-18T02:28:28.543611Z",
+  "last_checked": "2026-12-18T06:32:49.635789Z",
+  "feed_updated": "2026-12-18T06:32:49.635789Z",
   "published": true,
   "format_revision": 2
 }
