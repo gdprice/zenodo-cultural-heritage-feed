@@ -1,5 +1,20 @@
 {
   "records": {
+    "25364437": {
+      "id": "25364437",
+      "title": "Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model",
+      "description": "LifeLM is an independently developed, from-scratch autoregressive language model containing 99,631,744 parameters. This research investigates the relationship between internal predictive mechanisms, causal interventions, historical training checkpoints and observable language model behavior.\nThe investigation encompasses 17 historical checkpoints and two scientific evaluation campaigns comprising 31,446 completed experimental jobs and 578,759 recorded observations, reconciled from saved experimental metadata rather than treated as independent statistical samples.\nThe research examines benchmark performance, attention mechanisms, Transformer-block interventions, activation patching, induction-like behavior, contextual likelihood, free-generation performance, representation similarity, parameter drift and assisted inference.\nThe report additionally investigates historical training and evaluation challenges involving sequence serialization, prompt formatting, answer-target alignment, cross-entropy loss calculation, token masking and normalization. A historical supervised-training comparison reveals that approximately 74% of the combined cross-entropy improvement was attributable to improved end-of-sequence prediction, highlighting the limitations of aggregate loss as an indicator of answer-content learning.\nThe findings reveal a distinction between favorable likelihood-level signals and reliable generated behavior under the evaluated conditions. Historical checkpoint comparisons further demonstrate performance trade-offs across different evaluation criteria.\nThis publication includes the research paper, supplementary scientific material, aggregate experimental data, scientific figures, editable manuscript sources and reproducible visualization and validation scripts.\nModel repository: https://huggingface.co/Yusha7878/LifeLM\nLicensing: Original research materials are licensed under CC BY 4.0 and accompanying original software scripts under Apache 2.0.\nAcknowledgment: Generative AI assisted with code implementation, result verification and manuscript preparation. The author directed the project, made the final research decisions and approved the scientific conclusions.\nThis is an independently published research report that has not undergone formal peer review.\nTo access the complete supporting research materials, extract all six numbered ZIP archives into the same directory.",
+      "authors": [
+        "Ali, Yusha"
+      ],
+      "doi": "10.5281/zenodo.25364437",
+      "created": "2026-12-18T01:20:17.080035+00:00",
+      "updated": "2026-12-18T01:20:17.921812+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25362208": {
       "id": "25362208",
       "title": "Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model",
@@ -8047,25 +8062,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24277689": {
-      "id": "24277689",
-      "title": "Transforming College Libraries into Smart Learning Centers: A Roadmap for Viksit Bharat@2047",
-      "description": "Abstract\n College libraries represent the most widely distributed knowledge infrastructure in Indian higher education, yet many function primarily as reading rooms and bookstores, rather than as dynamic centres of learning. The effectiveness of undergraduate education, research emphasis, and digital skills within colleges will significantly affect the realization of Viksit Bharat@2047. This paper argues that transforming college libraries into smart learning centres is a strategic necessity, not just a technological enhancement. Through a conceptual and policy-analytic lens, it reviews relevant literature and national strategies, assesses the current status of college libraries, and proposes a framework based on five pillars: smart spaces, smart collections and discovery, smart services, smart people, and smart governance. Moreover, a three-phase roadmap for 2025-2047 is outlined, detailing principal challenges and recommendations for colleges, regulators, and the library sector. The paper concludes that resource sharing via hub-and-spoke networks, sustained investment in librarian development, and the ethical use of data and artificial intelligence are essential enablers. ",
-      "authors": [
-        "Chandel, Satish K."
-      ],
-      "doi": "10.5281/zenodo.24277689",
-      "created": "2026-11-16T10:26:10.265350+00:00",
-      "updated": "2026-11-16T10:26:10.677608+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T00:40:21.230733Z",
-  "feed_updated": "2026-12-18T00:40:21.230733Z",
+  "last_checked": "2026-12-18T01:27:08.553719Z",
+  "feed_updated": "2026-12-18T01:27:08.553719Z",
   "published": true,
   "format_revision": 2
 }
