@@ -1,5 +1,21 @@
 {
   "records": {
+    "25419477": {
+      "id": "25419477",
+      "title": "Application Of New Technologies in The Preservation of Cultural Heritage and The Ethical Challenge",
+      "description": "Ethics in technological development is not an afterthought, but a fundamental dimension of innovation. Classical moral ideas still resonate, but they must be interpreted for complex systems such as artificial intelligence and biotechnology. The digital shift imposes radical changes on the methodology of the humanities. The application of new technologies brings immense advantages, but at the same time, it emerges as a crucial ethical challenge in contemporary scientific research. The rapid development of these tools often outpaces existing legal and ethical regulations, raising questions about the integrity, privacy, and responsibility of the researchers themselves. The ease with which digital sources are accessed, but also manipulated today, increases the researcher's responsibility to maintain scientific objectivity. The future of cultural heritage must lie in establishing a balance between technological innovation and ethical responsibility.",
+      "authors": [
+        "Zejni, Mazllami",
+        "Hasan, Saliu"
+      ],
+      "doi": "10.5281/zenodo.25419477",
+      "created": "2026-12-19T14:09:21.002974+00:00",
+      "updated": "2026-12-19T14:09:21.477422+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25416307": {
       "id": "25416307",
       "title": "Next-Generation Libraries: Artificial Intelligence, Digital Knowledge, and Human-Centered Innovation",
@@ -8036,25 +8052,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24369919": {
-      "id": "24369919",
-      "title": "Agent Memory and Context Engineering: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",
-      "description": "Version 2.0.0 (November 2026) — Plain-English Technical Edition (Rewritten with Five-Class Stratified Agent Memory, Bi-Temporal Knowledge Graph Invalidation, Letta/Mem0/Zep-Graphiti/Bedrock AgentCore Memory Comparison, OWASP ASI06 Poisoning Defenses, SEC 17a-4 & GDPR Separation, and 26 Verified APA 7th Edition Citations)\n\nAuthor: Sonu Kumar Singh, Member, IEEE (Capgemini US LLC, Chicago, IL, USA) | ORCID: 0009-0002-9180-4946 | Concept DOI (All Versions): 10.5281/zenodo.23046701\n\nExecutive Summary: Dumping raw chat histories and mixed facts into a single vector store causes context rot, stale-preference contradictions, runaway token bills, and OWASP ASI06 memory poisoning. This Version 2.0.0 white paper defines a Five-Class Stratified Agent Memory and Context Engineering blueprint spanning Ephemeral Working Memory, Episodic Task State, Mutable User-Editable Preferences (using Zep/Graphiti bi-temporal invalidation or Mem0), Authoritative Live Ledger Truth (always fetched via MCP—never cached in agent memory), and WORM Compliance Archives (SEC Rule 17a-4 / FINRA 4511). Benchmarks and design trade-offs span Letta (MemGPT), Mem0, Zep/Graphiti, Amazon Bedrock AgentCore Memory, and Google Memory Bank.\n\nKey Architecture & Modeled Wealth-Management Highlights (80K Active Client Portfolios):\n\nBi-Temporal Contradiction Resolution: Tracks explicit validity intervals (t_valid, t_invalid) so updated client risk tolerances or exclusions immediately supersede prior preferences in active retrieval while preserving full compliance lineage for Reg BI audits.\nOWASP ASI06 Memory-Poisoning & Privacy Boundaries: Blocks untrusted external emails/PDFs from writing directly to long-term semantic memory via Cedar trust-tier gates, separates GDPR Art. 17 erasable personalization memory from immutable WORM books-and-records, and enforces live MCP reads for custodial balances.\nWealth-Management Reference Model (1,400 Advisors, 80K Portfolios): Models P95 active context compression from 68,000 to at most 9,200 tokens (minus 86.5 percent bloat), stale/contradictory preference rates cut from 14.8 percent to under 0.4 percent, 0.00 percent stale custodial balance hallucinations, 0.00 percent untrusted memory poisoning writes, and session inference cost lowered from USD 1.42 to USD 0.29 (minus 79.6 percent).\n\n\nWhat Changed in Version 2.0.0: Replaced v1.0 generic 22-page template boilerplate, repeated placeholder rows, empty figure placeholder, and legacy administrative notes with a tightly engineered 5-page vector PDF featuring 3 custom figures, 3 concrete tables, bi-temporal memory schema and Cedar write-gate contracts, explicit separation of verified frameworks/regulations from modeled wealth-management targets, and 26 verified 1-to-1 APA 7th Edition citations.\n\nRecommended Citation (APA 7th): Singh, S. K. (2026). Agent Memory and Context Engineering: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.23046701",
-      "authors": [
-        "Singh, Sonu Kumar"
-      ],
-      "doi": "10.5281/zenodo.24369919",
-      "created": "2026-11-19T13:09:47.532486+00:00",
-      "updated": "2026-11-19T13:09:48.421299+00:00",
-      "publication_date": "2026-11-18",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T13:25:15.921998Z",
-  "feed_updated": "2026-12-19T12:27:53.497561Z",
+  "last_checked": "2026-12-19T14:25:43.503270Z",
+  "feed_updated": "2026-12-19T14:25:43.503270Z",
   "published": true,
   "format_revision": 2
 }
