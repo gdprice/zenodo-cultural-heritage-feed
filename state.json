@@ -1,5 +1,35 @@
 {
   "records": {
+    "25427039": {
+      "id": "25427039",
+      "title": "Repositioning Libraries as National Knowledge Infrastructure for Viksit Bharat 2047",
+      "description": "India’s Vision Viksit Bharat 2047 sets a clear national mandate to transform the country into a developed, knowledge-driven, and innovation-led economy by the centenary of its independence. Achieving this vision requires positioning libraries as core national infrastructure rather than peripheral support systems. This article argues that libraries must be strategically integrated into governance, research, and innovation frameworks as enablers of digital inclusion, evidence-based policymaking, and knowledge equity. It critically examines their transition from traditional repositories to intelligent, data-driven, and user-centric knowledge hubs, drawing on institutional practices such as the IIT Delhi Library system. The analysis highlights the urgent need to scale digital transformation, research support services, open access, and theadoption of emerging technologies, including artificial intelligence and data analytics. It calls for policy-driven investment, capacity building, and institutional alignment to strengthen library ecosystems as a prerequisite for a globally competitive, sustainable knowledge economy under Viksit Bharat 2047.",
+      "authors": [
+        "Hasan, Nabi"
+      ],
+      "doi": "10.5530/jcitation.20260278",
+      "created": "2026-12-19T19:11:03.542685+00:00",
+      "updated": "2026-12-19T19:11:04.620239+00:00",
+      "publication_date": "2026-03-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25425501": {
+      "id": "25425501",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "description": "Archival release v4 of SPOF-Bench (v0.7.5), an open deterministic benchmark for sequential fourth-party operational risk over hidden two-hop and three-hop vendor dependency graphs with hidden Markov core degradation and silent mid-horizon migrations.\nWhat is included in v4:- Author Preprint (SPOF-Bench_v0.7.5_Preprint_v4.pdf) and Supplementary Material (SPOF-Bench_v0.7.5_Supplementary_v4.pdf): 21-model evaluation across 13 organizations (10 tool-calling LLMs and 11 System-1 decision models) alongside a classical budgeted Bayesian HMM filter (BayesHMM-EV), five-provider Mode B probability-quality audits, matched-memory ablation, 9-LLM evaluation-awareness audit, and 23-regime scoring sensitivity suite.- Modular Offline Reproducibility Archives (extract all three into the same folder to run scripts/reproduce_tables.py and scripts/run_bayes_hmm_ev_baseline.py):  1. SPOF-Bench_v0.7.5_Code_and_Scripts_v3.tar.gz: Full spof-bench v0.7.5 codebase, 603 pytest tests, BayesHMM-EV solver, and single-command offline verification script.  2. SPOF-Bench_v0.7.5_Frozen_Packs_v3.tar.gz: All four frozen v0.7.x benchmark packs with SHA-256 verification and pack audit reports.  3. SPOF-Bench_v0.7.5_Submissions_and_Baselines_v3.tar.gz: All 33 compact replay-verifiable paper submissions (21 Matched-Budget, 11 Full-Context, and BayesHMM-EV, all verified at 0.000000 maximum replay discrepancy), plus post-submission live-scoreboard additions.- Checksums: SHA256SUMS_ZENODO_V4.txt covering all five artifact files.\nWhat changed in v4 (100% numeric and 0.000000 replay parity with the December 17, 2026 journal submission):- Restores the insolvency indicator in Eq. (4), aligns D3 vendor-migration text/Fig. 1a and Run-off RNG variance discussion with the shipped v0.7.5 codebase, standardizes executed AWR and 43-run accounting, and adds formal BayesHMM-EV (Eqs. S1–S2) and Mode B specifications in the Supplementary Material.- Corrects bibliographic metadata (41/41 Preprint + 1/1 Supplementary citations verified against arXiv, CrossRef, and OpenAlex with zero hallucinations), updates IEEE PSPB §8.2.1 AI-assistance disclosure in Acknowledgments, and syncs public v0.7.5 offline reproduction scripts and CITATION.cff.\nLinks:- GitHub Repository: https://github.com/UAIRI/SPOF-Bench- Live Scoreboard: https://spof-bench.uairi.org- PyPI Package: https://pypi.org/project/spof-bench/",
+      "authors": [
+        "Zhu, Zidan"
+      ],
+      "doi": "10.5281/zenodo.25425501",
+      "created": "2026-12-19T19:00:19.631001+00:00",
+      "updated": "2026-12-19T19:02:19.997651+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25419477": {
       "id": "25419477",
       "title": "Application Of New Technologies in The Preservation of Cultural Heritage and The Ethical Challenge",
@@ -8022,40 +8052,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24370904": {
-      "id": "24370904",
-      "title": "Climbing the algorithm: historical alpine archives, gender disparity, and algorithmic bias in generative AI",
-      "description": "\nThis repository contains four structured, open-access CSV datasets (comprising 92 verified historical and analytical records) produced for the site-specific installation and research project Climbing the Algorithm (Scalare l'algoritmo). The project was commissioned for the institutional exhibition Grado Zero, curated by Andrea Lerda and Linda Cottino at the Museo Nazionale della Montagna \"Duca degli Abruzzi\" (CAI Torino), running from October 2026 to June 2027.\nDeveloped under the conceptual framework of the Anthropoperiphery (an investigation into the decentering of the human subject within technologically co-produced systems) and mediated through semi-autonomous AI curatorial intelligence Catherine Gipton, this dataset investigates how systematic historical omissions in institutional archives become amplified into computational bias by contemporary generative artificial intelligence models.\nWhile historical documentation in mountaineering archives reflects a severe underrepresentation of female climbers (<4.5% in photographic and narrative repertoires), generative AI architectures compound this discrepancy, producing an estimated 94% male representation bias when prompted with generalized alpine climbing queries. By cross-referencing global expedition logs (The Himalayan Database), historic rock climbing progressions (up to grade 9b+), regional oral archives (W-ECHOES / Fondazione Nuto Revelli), and historical yearbooks (CAAI / CAI), these datasets serve as an empirical foundation to replace vertical, ego-driven summit mythologies with a horizontal, accountable network of historical data.\n",
-      "authors": [
-        "Scali, Alessandro"
-      ],
-      "doi": "10.5281/zenodo.24370904",
-      "created": "2026-11-19T14:33:46.758330+00:00",
-      "updated": "2026-11-19T14:33:47.323073+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24370569": {
-      "id": "24370569",
-      "title": "LLM Evaluation Engineering for Production Systems: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",
-      "description": "Version 2.0.0 (November 2026) — Plain-English Technical Edition (Rewritten with NIST ARIA & CoRIx Rigor, Federal Reserve SR 11-7 MRM Scorecards, Cross-Family Cohen-Kappa Judge Calibration, Severity-Weighted Must-Pass Slices, Three-Tier CI/CD Release Gates, and 26 Verified APA 7th Edition Citations)\n\nAuthor: Sonu Kumar Singh, Member, IEEE (Capgemini US LLC, Chicago, IL, USA) | ORCID: 0009-0002-9180-4946 | Concept DOI (All Versions): 10.5281/zenodo.23046748\n\nExecutive Summary: Upgrading production LLMs, prompt templates, or retrievers based on public leaderboards or ad-hoc vibe checks is the leading cause of silent enterprise regressions—where average pass rates rise while rare high-severity compliance failures double. Grounded in late-2026 NIST ARIA (Assessing Risks and Impacts of AI) principles and Federal Reserve SR 11-7 Model Risk Management, this Version 2.0.0 white paper defines a Three-Tier Continuous Evaluation and Release-Gating Architecture combining zero-LLM deterministic PR checks, cross-family calibrated rubric judges verified via Cohen's kappa (at least 0.75) against 420+ versioned golden financial scenarios, severity-weighted must-pass slices enforced via Cedar CI policy, and 5 percent live shadow replay with a production-to-golden trace flywheel.\n\nKey Architecture & Modeled Financial MRM Highlights (420 Golden Scenarios, 24 Releases/Yr):\n\nZero Self-Grading Bias & Zero Sev-0 Compliance Escapes: Enforces cross-family judging with pairwise position swapping and quarterly human MRM recalibration (targeting kappa 0.81), while Cedar hard-blocks release on ANY Sev-0 compliance failure or slice regression exceeding 1.5 percent regardless of aggregate mean scores.\nPrivate MRM Holdouts & Immutable SR 11-7 Scorecards: Locks 20 percent of golden scenarios in an engineer-unreadable MRM holdout vault to prevent prompt overfitting and archives signed release scorecards pinning model SHA, prompt SHA, dataset version, and judge kappa.\nModeled Regulated Banking Outcomes (24 Releases/Yr): Raises pre-release regression catch rate from 38.0 percent (vibe checks) and 74.5 percent (uncalibrated judges) to at least 96.4 percent (under 0.65 percent escaping defects), keeps Sev-0 compliance escapes at 0.00 percent, and cuts model-upgrade validation cycle time from 14 days manual QA to 4.5 hours (minus 98.7 percent).\n\n\nWhat Changed in Version 2.0.0: Replaced v1.0 generic 22-page template boilerplate, repeated placeholder rows, empty figure placeholder, and legacy administrative notes with a tightly engineered 5-page vector PDF featuring 3 custom figures, 3 concrete tables, executable three-tier kappa-calibrated CI runner and Cedar SR 11-7 release-gate contracts, explicit separation of verified NIST ARIA/MRM standards from modeled banking targets, and 26 verified 1-to-1 APA 7th Edition citations.\n\nRecommended Citation (APA 7th): Singh, S. K. (2026). LLM Evaluation Engineering for Production Systems: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.23046748",
-      "authors": [
-        "Singh, Sonu Kumar"
-      ],
-      "doi": "10.5281/zenodo.24370569",
-      "created": "2026-11-19T13:39:39.791884+00:00",
-      "updated": "2026-11-19T13:39:40.680910+00:00",
-      "publication_date": "2026-11-18",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T18:26:37.330084Z",
-  "feed_updated": "2026-12-19T14:25:43.503270Z",
+  "last_checked": "2026-12-19T19:25:36.102378Z",
+  "feed_updated": "2026-12-19T19:25:36.102378Z",
   "published": true,
   "format_revision": 2
 }
