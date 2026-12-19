@@ -1,5 +1,20 @@
 {
   "records": {
+    "25402494": {
+      "id": "25402494",
+      "title": "GASEO Acoustic Event Search: An Intent-Driven Dual-Channel Architecture for Text-Based and Audio-Based Retrieval of Environmental Sound Events",
+      "description": "The rapid development of generative artificial intelligence and multimodal information retrieval has created new opportunities for searching, understanding, and accessing audio information. However, the retrieval of non-musical sound events remains a distinct information-access problem. Users may wish to locate bird calls, thunderstorm recordings, rainfall, machine-operation sounds, warning alarms, industrial noise, animal vocalizations, or other environmental acoustic events without knowing the precise technical terminology, source identity, or original recording location. Conventional text-based search depends heavily on descriptive metadata, while conventional audio classification often focuses on assigning predefined labels to an input recording rather than retrieving relevant original audio resources as user-facing deliverables. These approaches do not, by themselves, establish a unified intent-driven architecture that coordinates natural-language understanding, acoustic-content matching, event-level retrieval, generative interpretation, and independent original-resource delivery.\n \nThis paper proposes Acoustic Event Search, a new GASEO extension for retrieving non-musical sound events according to their semantic descriptions and acoustic characteristics. The proposed capability supports natural-language descriptions, uploaded audio examples, microphone recordings, and combined text–audio queries. It is designed to retrieve sound resources according to event identity, acoustic similarity, temporal characteristics, spectral properties, source characteristics, environmental context, and event-level structure. Its intended applications include searching for bird calls, thunder, rain, machinery, alarms, vehicle sounds, household events, and other environmental recordings. Unlike Music Melody Search, which focuses on musical pitch sequences, melodic contours, intervals, and rhythmic structures, Acoustic Event Search focuses on non-musical sound-producing events and their acoustic and semantic properties. Unlike ordinary speech recognition, it does not require the query to contain linguistic speech or to be converted into words.\n \nThe central contribution is the integration of Acoustic Event Search into GASEO's intent-driven architecture and its independent Generation Channel and Resource Channel. The Resource Channel retrieves and directly delivers original sound recordings, audio files, sound libraries, relevant datasets, official resources, and other accessible materials. The Generation Channel provides descriptions, acoustic interpretations, comparisons, contextual explanations, and synthesized information. The two channels retain independent responsibilities, and the system selects the primary delivery channel according to user intent. This paper positions the proposed extension as the world's first explicitly specified GASEO-integrated Acoustic Event Search architecture within the intent-driven dual-channel GASEO framework, as a scoped architectural originality claim. It does not claim that environmental sound retrieval, sound-event classification, or acoustic query-by-example was invented here; these research areas have established prior work.\n \nThe foundational GASEO architecture was publicly released on November 7, 2026. The two ChatGPT product-interface screenshots documented by the author on December 8, 2026, show a unified interaction environment involving generative answers, web search, and external resource information. In the overlapping functional aspects observable in those screenshots, the ChatGPT functionality and GASEO exhibit identical or highly similar functional behavior and a high degree of conceptual consistency. The chronology is explicit: the foundational GASEO research was publicly released before the documented ChatGPT product-interface observations. This comparison concerns observable functional similarities and does not make an attribution claim about the origin of any product functionality.\n \nThe paper presents the proposed architecture, query modalities, acoustic representation, event retrieval pipeline, ranking strategy, dual-channel delivery model, data structure, privacy and rights considerations, and an empirical evaluation protocol. It provides a system-level specification intended to support subsequent implementation and experimental validation.",
+      "authors": [
+        "Zhang, Jincheng"
+      ],
+      "doi": "10.5281/zenodo.25402494",
+      "created": "2026-12-19T02:11:15.860502+00:00",
+      "updated": "2026-12-19T02:11:16.253481+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25401451": {
       "id": "25401451",
       "title": "Nodus Imago",
@@ -94,7 +109,7 @@
       ],
       "doi": "10.5281/zenodo.25391155",
       "created": "2026-12-18T16:50:22.613313+00:00",
-      "updated": "2026-12-18T17:35:03.896290+00:00",
+      "updated": "2026-12-19T01:47:04.476584+00:00",
       "publication_date": "2026-12-18",
       "rules": [
         "AI and cultural heritage"
@@ -8052,26 +8067,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24339298": {
-      "id": "24339298",
-      "title": "Beyond Technical Implementation: A Systematic Mapping Review of Artificial Intelligence Applications in Museum Learning",
-      "description": "This dataset documents a process and the results of a systematic mappiing literature review examining the relationship between Artificial Intelligence (AI) and learning in museums. It provides full description of the serach and selection process and the description of results.  The related study addresses three research questions: which AI-driven technologies are being applied in museum learning contexts, which educational use-cases they address, and how the technological and learning dimensions interrelate.\nDataset Structure\n-PRISMA chart documenting the process of searching, identification and screening the results-the table depicting the results, including the information about non/acceptance of each result and classification into clusters- the blank table used for the description of the results- the Boolean phrases used for the search- the full description of the results- the description of the scoring system used in the study, including the wording of the prompt- the results of the scoring procedure- the table for Cohen´s kappa calculation\n ",
-      "authors": [
-        "Wanča, Nina",
-        "Sixta, Václav"
-      ],
-      "doi": "10.5281/zenodo.24339298",
-      "created": "2026-11-18T13:00:27.617182+00:00",
-      "updated": "2026-11-18T13:00:28.888719+00:00",
-      "publication_date": "2026-11-18",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T00:38:52.788498Z",
-  "feed_updated": "2026-12-19T00:38:52.788498Z",
+  "last_checked": "2026-12-19T02:27:27.450549Z",
+  "feed_updated": "2026-12-19T02:27:27.450549Z",
   "published": true,
   "format_revision": 2
 }
