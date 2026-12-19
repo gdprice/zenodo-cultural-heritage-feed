@@ -1,5 +1,20 @@
 {
   "records": {
+    "25416307": {
+      "id": "25416307",
+      "title": "Next-Generation Libraries: Artificial Intelligence, Digital Knowledge, and Human-Centered Innovation",
+      "description": "Abstract\nThe rapid advancement of artificial intelligence (AI) is transforming libraries from conventional information repositories into intelligent, interconnected, and user-centred knowledge environments. Emerging technologies, including machine learning, natural language processing, semantic search, and generative AI, offer new possibilities for information discovery, research support, digital preservation, and personalized learning. Nevertheless, their integration raises concerns regarding privacy, algorithmic bias, information reliability, copyright, accessibility, and professional accountability. This conceptual review examines the emerging characteristics of next-generation libraries and proposes a human-centred approach to AI-enabled digital knowledge services. It argues that sustainable transformation requires the integration of technological innovation with professional expertise, ethical governance, information literacy, and inclusive access. The article recommends a practical framework based on institutional readiness, responsible implementation, staff development, and continuous evaluation. It concludes that the future of libraries depends not merely on technological sophistication but on their ability to use AI to strengthen knowledge access, intellectual freedom, and meaningful human engagement.",
+      "authors": [
+        "G, Vishwanth"
+      ],
+      "doi": "10.5281/zenodo.25416307",
+      "created": "2026-12-19T11:34:22.168633+00:00",
+      "updated": "2026-12-19T11:34:22.453936+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25412830": {
       "id": "25412830",
       "title": "Artificial Intelligence and the Right to Information Act, 2005: Reimagining Transparency, Accountability and Public Administration in India",
@@ -8036,26 +8051,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24369832": {
-      "id": "24369832",
-      "title": "National Digital Heritage Strategy",
-      "description": "National Digital Heritage Strategy 2021-2024\nEvery four years, the Ministry of Education, Culture and Science and the Dutch Digital Heritage Network review the National Digital Heritage Strategy and the agenda for the network. Are the challenges and goals still relevant? New in the updated strategy is the inclusion of heritage of the arts and creative industries. Digital archives of culture-producing institutions are increasingly a source for new artistic products, offer new insights into the creation process and are a source of inspiration for creators, from artists to designers. The new platforms Podiumkunst.net and the Network Archives Design and Digital Culture (NADD), together with DEN, the knowledge institute for culture and digital transformation, help culture-producing institutions with their digital collection creation. In doing so, the knowledge and tools of partners in the Dutch Digital Heritage Network come in handy.\nThe updated strategy also identifies the ambitions of heritage institutions, science and technology to rely heavily on artificial intelligence (AI), big data and other technologies in the coming years. This will enable even wider dissemination of heritage. The Culture and Media Working Group of the Netherlands AI Coalition (NLAIC) lists all opportunities in a joint innovation agenda for culture and media. This could include pilots with heritage and culture-producing institutions to use AI techniques for handwriting, image and speech recognition, with the ethical side also receiving full attention. All institutions in the network can benefit from this in the future.\nNational Digital Heritage Strategy \nThe aim of the National Digital Heritage Strategy is to make digital heritage more accessible to everyone, enabling people and communities to experience heritage in the ways that suit them best. In order to achieve this goal, work is already underway on a digital infrastructure – a collection of agreements, standards, and facilities that will allow many different kinds of heritage to be linked together. The National Strategy provides guidance throughout this process. It was developed in close consultation between the Ministry of Education, Culture and Science and all heritage stakeholders who participate in the Dutch Digital Heritage Network.\nDutch Digital Heritage Network \nSince 2015, the Dutch Digital Heritage Network has been responsible for implementing the National Digital Heritage Strategy. The network is made up of organisations, communities and individuals from all across the Kingdom of the Netherlands. Participants include museums, archives, libraries and their employees, as well as industry associations, software vendors, researchers, programmers, educators, consultants, historical societies, and local heritage communities. All of them support the goals of the National Strategy and are contributing to connected heritage in ways that suit their expertise and capabilities. Governments also have an important role to play in supporting and encouraging this shared approach, for example through the provincial heritage support centres (erfgoedhuizen).",
-      "authors": [
-        "Netwerk Digitaal Erfgoed",
-        "ministerie van Onderwijs, Cultuur en Wetenschap"
-      ],
-      "doi": "10.5281/zenodo.24369832",
-      "created": "2026-11-19T13:06:04.016820+00:00",
-      "updated": "2026-11-19T13:06:04.188225+00:00",
-      "publication_date": "2026-11-19",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T11:25:02.603694Z",
-  "feed_updated": "2026-12-19T10:25:31.344897Z",
+  "last_checked": "2026-12-19T12:27:53.497561Z",
+  "feed_updated": "2026-12-19T12:27:53.497561Z",
   "published": true,
   "format_revision": 2
 }
