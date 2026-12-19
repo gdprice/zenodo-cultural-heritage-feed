@@ -1,5 +1,21 @@
 {
   "records": {
+    "25369427": {
+      "id": "25369427",
+      "title": "MCFire Dataset v4: Multi-year Himawari-8/9 geostationary fire-event thermal sequence benchmark over New South Wales, Australia (2021–2025)",
+      "description": "MCFire Dataset v4.0.0: Multi-year Himawari-8/9 Geostationary Thermal Sequence Benchmark over New South Wales, Australia (2021–2025)\n\nVersion: 4.0.0 (CC BY 4.0 International)\nPermanent All-Versions Concept DOI: https://doi.org/10.5281/zenodo.23665897\nCompanion Reproducibility Code (MIT): https://github.com/SUPERBooo/MCFire-v2-Reproducibility (tag v4.0.0; Concept DOI https://doi.org/10.5281/zenodo.23672253)\n\nWhat Is New in v4.0.0\n\nZero-loss native 41 × 41 spatial tensors: Exhaustive audit of all 8,845 ready sequences confirmed that every pixel within the 35 km geodesic extraction radius lies within ±14 rows and ±17 columns. Cropping to 41 × 41 (half-width 20 px) preserves 100% of valid pixels (0 lost), raises valid-pixel density from 10.24% to 39.97%, cuts compressed NPZ volume by 38.67% (0.850 GB), and reduces uncompressed memory footprint by 74.35% (6.79 GB).\nPer-slot solar & ECEF viewing geometry: Every NPZ includes solar_zenith_deg, solar_azimuth_deg, and WGS-84 ECEF satellite_zenith_deg (float32 [19]; NSW VZA 33.82°–44.45°, mean 38.52°), plus t = 0 geometry and coverage_flag (FULL_ARCHIVE vs GAP_2025_OCT_NOV) in annual split CSVs.\nFull 3,000-candidate Sentinel-2 optical evidence table: S2_OPTICAL_CONFIRMATION_EVIDENCE_3000.csv (2.85 MB) documents pre/post dates, clear fractions, dNBR/dNDVI/dMIRBI, adaptive thresholds, connected area, and confirmation status for all 3,000 queued VIIRS candidates.\nIsolated 873-sequence auxiliary confuser pack: MCFire_v4_Auxiliary_Confusers_873.zip provides 434 RECURRENT_SOURCE and 439 LARGE_COMPLEX sequences in identical 41 × 41 schema (hard_pool_flag = True, zero overlap with the 8,845 main benchmark) for out-of-distribution stress testing.\nComprehensive validation tables: MCFire_v4_Benchmarks_and_Diagnostics_Preview.zip bundles verified E1 (1,000-control S2 optical audit), E2 (B1/B2/B3 reference baselines), E3 (24-scan H8/H9 parallel-period radiometry, 3.54M pairs/band), E4a (lead-time & learning curves), E4b (confuser & threshold-free audit), 4-paradigm benchmarks (LR, LightGBM, 4D ST-CNN, 4D ST-Transformer), and external MODIS C6.1 comparison tables.\n\nDeposit Contents\n\nMCFire_Dataset_v4_{2021..2025}_RELEASE.tar.gz — Five annual release archives (8,845 ready NPZs + labels, tensor indices, grouped splits, normalization stats, and SHA256 manifests).\nS2_OPTICAL_CONFIRMATION_EVIDENCE_3000.csv — Complete 3,000-candidate Sentinel-2 optical confirmation log.\nMCFire_v4_Auxiliary_Confusers_873.zip — Isolated auxiliary confuser stress-test pack (873 ready NPZs).\nMCFire_v4_Benchmarks_and_Diagnostics_Preview.zip — Verified summary CSV/JSON validation tables.\nSHA256SUMS.txt & CURRENT_FILE_MANIFEST.json — Deposit checksums and file inventory.\n\nQuick Start\nimport numpy as np, pandas as pd\nsplits = pd.read_csv(\"MCFire_Dataset_v4_2023_RELEASE/splits/D2_S10_GROUP_AWARE_SPLIT_MASTER_2023.csv\")\nz = np.load(\"MCFire_Dataset_v4_2023_RELEASE/tensors/samples/2023/V23_019644.npz\", allow_pickle=False)\nbt_k = z[\"bt_k\"]                       # float32 [19, 3, 41, 41] in Kelvin (B07, B14, B15)\nsza = z[\"solar_zenith_deg\"]            # float32 [19]\nvza = z[\"satellite_zenith_deg\"]        # float32 [19]\nvalid = z[\"all_band_valid_mask\"]       # bool [19, 41, 41]\n",
+      "authors": [
+        "BoRu",
+        "ShuanggenJin"
+      ],
+      "doi": "10.5281/zenodo.25369427",
+      "created": "2026-12-19T07:49:29.466814+00:00",
+      "updated": "2026-12-19T07:49:30.199216+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25408071": {
       "id": "25408071",
       "title": "Artificial Intelligence and the Future of Libraries: Innovation, Transformation, and Responsible Knowledge Management",
@@ -8043,25 +8059,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24359537": {
-      "id": "24359537",
-      "title": "Sign-Invariant Laplacian Spectral Decks for High-Throughput Molecular Indexing, Isomer Discrimination, and Expressive Graph Neural Networks Beyond 2-FWL",
-      "description": "Standard message-passing Graph Neural Networks and classical Weisfeiler-Lehman structural descriptors suffer from fundamental expressivity bottlenecks and eigenvector sign ambiguities that limit molecular isomer discrimination, chemical library deduplication, and structure-property prediction. We introduce the Vertex-Deleted Laplacian Spectral Deck, a mathematically grounded, permutation- and sign-invariant spectral representation that resolves structural symmetries invisible to both 1-WL and 2-FWL (3-WL) without requiring high-order tensor message passing or random eigenvector sign flipping. We establish exact two-sided spectral interlacing bounds from first principles and prove a Complementary Duality Theorem characterizing every unresolved conference strongly regular pair. Evaluated on standard expressivity benchmarks, the descriptor separates all 950 non-complementary pairs across classical McKay-Spence strongly regular graph catalogues where 2-FWL fails completely, and achieves 285/400 (71.25%) on the official BREC benchmark in 4 seconds on a single GPU, exceeding the aggregate 3-WL score (270/400). A batched diagonal-shift formulation evaluates molecular-scale graphs in milliseconds on GPU and sub-millisecond latency in standalone, providing an immediately deployable structural fingerprint for high-throughput cheminformatics indexing, similarity search, and compact 2-D sign-invariant positional encodings in molecular Graph Neural Networks.",
-      "authors": [
-        "Pirolo, Andrés Sebastián"
-      ],
-      "doi": "10.5281/zenodo.24359537",
-      "created": "2026-11-19T05:24:17.408541+00:00",
-      "updated": "2026-11-25T01:06:30.360468+00:00",
-      "publication_date": "2026-11-19",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T07:26:41.941254Z",
-  "feed_updated": "2026-12-19T07:26:41.941254Z",
+  "last_checked": "2026-12-19T08:25:46.057471Z",
+  "feed_updated": "2026-12-19T08:25:46.057471Z",
   "published": true,
   "format_revision": 2
 }
