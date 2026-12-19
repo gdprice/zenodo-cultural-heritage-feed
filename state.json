@@ -1,5 +1,20 @@
 {
   "records": {
+    "25408071": {
+      "id": "25408071",
+      "title": "Artificial Intelligence and the Future of Libraries: Innovation, Transformation, and Responsible Knowledge Management",
+      "description": "Abstract\n                 Artificial Intelligence (AI) is transforming how libraries manage information, provide services, aid in research, and promote knowledge creation. Artificial Intelligence, machine learning, natural language processing, intelligent search, and generative AI can be used to enhance information retrieval, automate repetitive tasks, and deliver tailored user experiences. But the use of these also comes with issues of privacy, algorithmic bias, misinformation, copyright, digital inequality and professional accountability. The transformative role of AI for libraries is discussed in this conceptual review and a responsible framework for knowledge management is suggested, based on human oversight, transparency, equity, information integrity and professional competence. The article utilizes selected scholarly literature and international library guidance to support the argument that AI should not replace librarians' professional judgment. It suggests a gradual approach, training, clear policies and an ongoing process of assessment to promote the educational and social role of libraries via technological innovations.",
+      "authors": [
+        "L, Rajunaik"
+      ],
+      "doi": "10.5281/zenodo.25408071",
+      "created": "2026-12-19T06:44:49.567963+00:00",
+      "updated": "2026-12-19T06:44:49.911032+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25406925": {
       "id": "25406925",
       "title": "A Mathematical Theory of Information Archives for Self-Improving Intelligent Systems: A Prototype for Autonomous Scientific Discovery and Sharp Quantum Readout Bounds",
@@ -8043,29 +8058,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "23299230": {
-      "id": "23299230",
-      "title": "Advancing Education 5.0 through AI Readiness and Acceptance: Insights from the Academic Community",
-      "description": "Advancing Education 5.0 through AI Readiness and Acceptance: Insights from the Academic Community explores the transformative role of artificial intelligence (AI) and emerging digital technologies in higher education, research, and knowledge management. As institutions move towards Education 5.0, the volume highlights the importance of human-centred learning, digital competencies, innovation, ethical responsibility, and institutional preparedness.\nFeaturing fifteen chapters, this edited volume examines how artificial intelligence, blockchain, social robotics, augmented and virtual reality, and intelligent information systems can transform teaching and learning, enhance library services, strengthen research visibility, and facilitate knowledge discovery. It also addresses AI readiness and acceptance in higher education, faculty development, digital pedagogy, self-regulated learning, research literacy, scholarly communication, and AI-driven educational practices.\nDrawing on interdisciplinary perspectives from library and information science, education, management, and emerging technologies, the contributions explore the opportunities and challenges of technological adoption, accessibility, academic ethics, and responsible AI governance. The volume emphasises the need for inclusive, innovative, and ethical approaches to building intelligent educational and knowledge environments.\nThis book is intended for academicians, researchers, research scholars, educators, librarians, information professionals, policymakers, and technology practitioners interested in artificial intelligence, digital transformation, and the future of higher education.",
-      "authors": [
-        "Panda, Subhajit",
-        "Kaur, Pushpinder",
-        "Nandal, Dr. Parul",
-        "Kaur, Dr. Navkiran"
-      ],
-      "doi": "10.5281/zenodo.23299230",
-      "created": "2026-11-19T05:19:06.257720+00:00",
-      "updated": "2026-11-19T05:19:06.867532+00:00",
-      "publication_date": "2026-11-15",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-19T06:30:49.661230Z",
-  "feed_updated": "2026-12-19T06:30:49.661230Z",
+  "last_checked": "2026-12-19T07:26:41.941254Z",
+  "feed_updated": "2026-12-19T07:26:41.941254Z",
   "published": true,
   "format_revision": 2
 }
