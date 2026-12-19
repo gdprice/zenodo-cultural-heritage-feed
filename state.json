@@ -1,5 +1,20 @@
 {
   "records": {
+    "25401451": {
+      "id": "25401451",
+      "title": "Nodus Imago",
+      "description": "Nodus Imago is a free, open-source, local-first research application designed for the systematic study of historical photographs, engravings and other visual sources. Developed with the methodological needs of historians, digital humanities researchers, art historians, archivists and cultural heritage professionals in mind, it integrates image cataloguing, source criticism, visual exploration and quantitative analysis within a single research environment.The software enables researchers to construct custom databases, document provenance and attribution, record uncertain historical dates, define controlled vocabularies, and annotate or classify individual regions of an image. It supports the identification and georeferencing of cultural heritage elements, the study of photographic variants and circulation through relationships between images and documentary sources, and the comparison of historical and contemporary views. Textual and semantic visual search, similarity-based retrieval, maps, timelines, frequency distributions, cross-tabulations, co-occurrence analysis and networks facilitate the exploration of large visual corpora while maintaining access to individual source records.Optional artificial intelligence tools assist with image description, transcription, visual classification and the identification of depicted elements. Researchers can select compatible local or external models, review and correct suggestions, and compare automated classifications with manually established criteria. Image-processing tools support the preparation of derivative copies, including restoration, colourisation and upscaling, while preserving the original image as the reference for historical interpretation. Such transformations are not treated as documentary evidence of features absent from the source.A central objective of Nodus Imago is to support transparent, critically informed and reproducible research. The application allows researchers to document classification schemes, model settings and instructions, review procedures, agreement assessments, statistical results and image transformations through methodological reports and structured exports. Interoperability with existing catalogues and standards is supported through formats and resources including CSV, JSON, XLSX, IIIF, W3C Web Annotation, Wikidata and Iconclass.Nodus Imago runs on macOS, Windows and Linux, stores collections locally, and requires no account to begin working. Its interface is available in English, Spanish and French. Although it belongs to the Nodus Research software ecosystem, it operates as a standalone application. Its purpose is to support the researcher throughout the process of examining, contextualising and interpreting visual evidence, rather than to replace historical judgement or source criticism.",
+      "authors": [
+        "Pérez Burgueño, Jorge"
+      ],
+      "doi": "10.5281/zenodo.25401451",
+      "created": "2026-12-19T00:11:51.453986+00:00",
+      "updated": "2026-12-19T00:11:51.683871+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25345728": {
       "id": "25345728",
       "title": "Greener Computational Chemistry through LLM-Assisted Coding: supplementary data for the DOCK 3.8.5, ACT and Q benchmarks",
@@ -8053,25 +8068,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24338356": {
-      "id": "24338356",
-      "title": "Deliverable D2.12 - Exit Strategy Plan 2 - WP2 – T2.3",
-      "description": "This is the second deliverable on the exit strategy of the Partnership for the Assessment of Risks from Chemicals PARC. It summarises the outcomes of a workshop on sustainability involving PARC’s T2.3 members and the Management Board, held in February 2025. It also takes into consideration discussions with WP leaders and the Management Board (MB) before and after the meeting, as well as a survey of the National Hubs (NHs).The workshop’s aim was to discuss options for sustainable exit strategies for PARC activities, focusing on their long-term sustainability and how to continue overarching European coordination and linking of the activities that should be sustainable. A further goal was to identify viable options that will form the basis of continued discussions with the PARC boards: (MB, Grant Signatories Board (GSB), and Governing Board (GB)) and the NHs. There is a general agreement that at least some PARC activities need to be continued after the project’s ending, through sustainable frameworks, given that PARC’s activities enhance the European Union’s regulatory framework for chemicals and its research and risk assessment capacities, ensuring that Europe remains at the forefront of chemical safety while fostering economic growth and sustainability. PARC created a hub of excellence that brings together network creation, co-design, and implementation of activities supporting improved regulatory chemical risk assessment in Europe. In light of the diversity of activities in PARC, it seems difficult to imagine and propose a single sustainable operational system that encompasses all the thematic components of PARC (e.g., monitoring and exposure, hazard assessment, development of methods/models, etc.), although the risk assessment of chemicals provides the overarching framework. The solutions for sustainability of each activity may be different, and the strong co-design link established in PARC between the scientific and policymaking communities should be pursued and leveraged to enhance coordination of next generation chemical risk assessment in Europe. Yet, there is clearly a need for a global post-PARC overarching EU coordination of the activities which should continue), integrating three key sets of actors: EU and national agencies (ensuring regulatory oversight, guidance, and policy alignment), infrastructures (supporting essential activities), and researchers (addressing knowledge gaps). The considerations and initial sustainability options and frameworks discussed during this workshop provided the basis for on-going discussions and development of PARC’s exit strategy. PARC’s sustainability is a recurrent item on the agendas of PARC’s MB, GB, and GSB meetings, as all are key actors in the shaping and implementation of the strategies. Further actions for integrated sustainability solutions will be explored more concretely with the wider network and national agencies – in particular the GSB and the GB but also NHs throughout 2025 and 2026. Also the PARC Stakeholder Forum and the International Board have been and will be consulted.",
-      "authors": [
-        "Barouki, Robert"
-      ],
-      "doi": "10.5281/zenodo.24338356",
-      "created": "2026-11-18T10:22:51.990186+00:00",
-      "updated": "2026-11-18T10:22:52.328211+00:00",
-      "publication_date": "2025-10-10",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-18T23:25:01.811108Z",
-  "feed_updated": "2026-12-18T22:25:35.322906Z",
+  "last_checked": "2026-12-19T00:38:52.788498Z",
+  "feed_updated": "2026-12-19T00:38:52.788498Z",
   "published": true,
   "format_revision": 2
 }
