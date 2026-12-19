@@ -1,5 +1,21 @@
 {
   "records": {
+    "25412830": {
+      "id": "25412830",
+      "title": "Artificial Intelligence and the Right to Information Act, 2005: Reimagining Transparency, Accountability and Public Administration in India",
+      "description": "Abstract\n                 Artificial Intelligence (AI) is transforming public administration through automated decision-making, predictive analytics, digital service delivery and intelligent information management. In India, the Right to Information (RTI) Act, 2005, provides an important statutory framework for promoting transparency and accountability in the functioning of public authorities. However, the growing use of AI in governance raises significant questions concerning algorithmic transparency, citizens’ access to information, data privacy, discrimination, explainability and administrative responsibility.This paper examines the relationship between AI and the RTI Act, 2005, with particular emphasis on Section 4, which requires public authorities to maintain records, disclose prescribed information proactively and facilitate public access to government information. It adopts a qualitative, doctrinal and analytical research approach based on statutory provisions, government reports and relevant literature. The paper argues that AI can strengthen the implementation of the RTI framework through improved record management, multilingual access, searchable digital archives and timely proactive disclosure. Nevertheless, AI cannot independently guarantee transparency unless public authorities maintain reliable records, disclose relevant information about automated systems and provide meaningful explanations for administrative decisions.The paper recommends an AI transparency framework for Indian public administration based on human oversight, algorithmic accountability, privacy protection, accessible disclosure and effective grievance redressal. It concludes that AI should complement, rather than replace, the legal rights and institutional responsibilities established under the RTI framework.",
+      "authors": [
+        "S.V., Siddaiah",
+        "Paled, Ashokkumar. V."
+      ],
+      "doi": "10.5281/zenodo.25412830",
+      "created": "2026-12-19T09:37:30.231114+00:00",
+      "updated": "2026-12-19T09:37:30.545588+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25412467": {
       "id": "25412467",
       "title": "ADOPTION OF GENERATIVE ARTIFICIAL INTELLIGENCE IN RESEARCH DATA MANAGEMENT PRACTICES: A CASE STUDY OF UNIVERSITY LIBRARIES OF PUNJAB AND ISLAMABAD, PAKISTAN",
@@ -8036,29 +8052,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24364322": {
-      "id": "24364322",
-      "title": "Enhancing Architectural Heritage Preservation through AI and HBIM: A Case Study on the Beyer Building in Dresden",
-      "description": "This study examines the innovative application of Artificial Intelligence (AI) and Historical Building Information Modeling (HBIM) in the preservation of cultural heritage, specifically focusing on the restoration of historical photographs and the architectural detailing of the Beyer Building in Dresden. As a city steeped in history and marked by devastation during World War II, Dresden presents unique challenges and opportunities for architectural restoration. This research leverages advanced AI techniques, including image enhancement, colorization, and detailed HBIM integration, to reconstruct high-fidelity models of the Beyer Building, significantly damaged over decades. By employing Stable Diffusion's capabilities for high-resolution image processing, detail extraction, and AI-assisted color restoration, this project not only enhances the visual and structural fidelity of archival materials but also democratizes access to Dresden's rich architectural heritage. The interdisciplinary approach outlined here showcases the potential of combining AI with traditional civil engineering practices to advance the preservation and educational utilization of cultural heritage. The implications of this study extend beyond restoration, suggesting broader applications in virtual reality and potential innovations in the tourism sector, promising a new era of engagement with historical architecture.",
-      "authors": [
-        "Qianyu Zheng",
-        "Shaowen Han",
-        "Hanwen Hu",
-        "Ralph Sonntag",
-        "Karsten Menzel"
-      ],
-      "doi": "10.5281/zenodo.24364322",
-      "created": "2026-11-19T09:35:55.511690+00:00",
-      "updated": "2026-11-19T09:35:55.722969+00:00",
-      "publication_date": "2026-11-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T09:26:37.472895Z",
-  "feed_updated": "2026-12-19T09:26:37.472895Z",
+  "last_checked": "2026-12-19T10:25:31.344897Z",
+  "feed_updated": "2026-12-19T10:25:31.344897Z",
   "published": true,
   "format_revision": 2
 }
