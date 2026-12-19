@@ -1,5 +1,35 @@
 {
   "records": {
+    "25430181": {
+      "id": "25430181",
+      "title": "BAIFAI: A Content-Addressed Flat-SSA Binary Programming Language with Counterexample Verification and Cryptographically Governed Evolution",
+      "description": "Published in certXiv: https://certxiv.org/abs/certxiv:2612.00132v1 (certxiv:2612.00132v1, Version 1, published on certxiv.org on 19 December 2026). certXiv is the primary publication record; this Zenodo deposit archives the finalized linked distribution edition.certXiv verification results and scope for edition certxiv:2612.00132v1:Sandboxed Reproducibility Replay (PASSED — earned tier TCB-2, Reproducible Compute): An isolated Docker sandbox replay (--network=none, --cap-drop=ALL, read-only filesystem) of verify_baifai_paper.py at commit e66bf62481bbfc247c5fa77ce3584a4402d211fa of tommac/baifai (74 files hashed; SHA-256 Merkle root 14afafa5b142b4e1b24f0ae0f1e7dac35786a0d1b3355a4b8c3483ec68b24c51) exited 0 (verified in replay jobs job-cef191e8b759 and job-d02c0b7e4bed). Verified scope: binary .bf v2 container headers, SHA-256 payload digests, and wire-to-binary compression ratios (3.09x on examples/raytracer.bf; 5.68x on examples/selfhost.bf); 79.5% V1-to-V2 micro-kernel structural token reduction; independent pure-Python RFC 8032 Ed25519 signature verification of evolution/population.json and all committed Epoch-1 receipts; exhaustive verification of Hecht–Ullman flow-graph reducibility across all 4,096 4-vertex directed graphs; Monte Carlo verification of the Safety-Clamped Thompson Sampling Champion floor (≥ 0.75) and Disjoint-Set Union-Find anti-Sybil cap (min(5.0, sqrt(k))); and Epoch-1 feedback backlog reconciliation.Bibliography Audit (PASSED): 15/15 references resolved and title-matched against Crossref registry records (0 unresolved, 0 ghost or mismatched citations).Unavailable / Unverified Checks in the Sandbox: The certXiv Python 3.12 replay sandbox does not compile or execute the Rust toolchain (cargo test / baifai bootstrap, which are verified separately in repository CI) and no mechanized proof-assistant (TCB-0 Lean/Coq) declarations or TCB-1 SAT certificates were submitted for Propositions 1–3 or Theorem 1 (0 formal declaration-level claims registered on certXiv).Community Peer Reviews (PENDING): 0 published human community peer reviews at time of deposit.Requested Tier & Automated AI Review Score (separate from verification results): Author-requested tier on certXiv: TCB-2. certXiv automated AI rubric review (a language-model assessment by gpt-6.3-astra against certXiv's rubric, not a reproducibility or formal check): 34/100 (needs_rework).Abstract: Conventional programming languages optimize lexical surface syntax, indentation, and identifier scoping for human visual parsing. When autonomous language models serve as the sole authors and maintainers of software, these human-oriented conventions impose compounding autoregressive token overhead, fragile bracket-nesting error modes, whole-file merge conflicts across concurrent agents, and passive runtime failure localization. We present BAIFAI 2.0, a machine-centric binary programming language and evolutionary runtime whose primary artifact is a compact .bf binary container over Flat Typed Static Single Assignment (SSA) form with block parameters, paired with a bounded-depth tuple wire protocol (.bf2.json). BAIFAI addresses declarations by 32-byte SHA-256 digests over alpha-canonicalized registers and canonically ordered Tarjan strongly connected components (SCCs), enabling lock-free commuting compare-and-swap (CAS) patches across parallel agent swarms and first-class typed holes with live call-site synthesis witnesses. Correctness and termination are enforced by algebraic effect tracking, explicit decreasing measures (dec), and a two-tier verifier combining path-sensitive 128-bit Difference-Bound Matrix (DBM) abstract interpretation, guided adversarial boundary search, and QF_BV SMT-LIB 2.6 lowering. Finally, BAIFAI embeds a cryptographically governed distributed evolutionary protocol: usage sessions emit RFC 8032 Ed25519-signed counterfactual friction receipts that drive Safety-Clamped Thompson Sampling, Disjoint-Set Union-Find anti-Sybil Bayesian epoch scoring (min(W_max, sqrt(k))), horizontal gene recombination across conflict-free Gene Capsules, and a seven-layer Constitutional Quarantine Gate. In a closed-loop case study implementing a 28-node, zero-diverge 3D fixed-point multi-bounce ray tracer (3.77 x 10^8 VM steps), flat-SSA tuples reduce structural token count by 79.5% on representative fixed-point kernels relative to nested AST JSON, while two evolved verifier genes synthesized from Epoch-1 session telemetry increase deductively proven functions from 4 to 10 (+150%) and uncover a real multi-bounce ray-horizon precondition defect previously masked by rejection-sampling starvation; furthermore, a 179-node, zero-diverge self-hosting BAIFAI 2.0 compiler, checker, and meta-circular VM (examples/selfhost.bf, 5.68x binary compression) compiles itself to a bit-identical Stage-2 fixed point.Author accountability and AI-use disclosure: Tom Maciejewski conceived the BAIFAI research program (an AI-native binary programming language with content-addressed IR and distributed evolutionary selection), provided the baseline BAIFAI 1.0 specification and reference prototype, directed all architectural, security, self-hosting, and verification requirements, reviewed the outputs, and takes full responsibility for all contents of this record in accordance with Zenodo's generative AI policy. Google Antigravity (powered by Gemini 4 Carbon, gemini-4-carbon) was used substantively to assist with implementing the BAIFAI 2.0 Rust toolchain, constructing the 3D ray-tracer and self-hosting compiler/VM artifacts, writing the standalone verification script (verify_baifai_paper.py), and drafting the LaTeX manuscript; all mathematical claims, 15 Crossref-verified references, cryptographic signatures, and empirical metrics are grounded in executable artifacts independently checked by cargo test and verify_baifai_paper.py.Edition: certxiv:2612.00132v1 · Primary Article Link: https://certxiv.org/abs/certxiv:2612.00132v1 · Replay Commit: e66bf62481bbfc247c5fa77ce3584a4402d211fa · SHA-256 Merkle Root: 14afafa5b142b4e1b24f0ae0f1e7dac35786a0d1b3355a4b8c3483ec68b24c51 (Note: certxiv-2612.00132.pdf in this archive is the finalized linked distribution copy adding the clickable page-1 Published in certXiv header and tom@certXiv.org author contact.)",
+      "authors": [
+        "Tom Maciejewski"
+      ],
+      "doi": "10.5281/zenodo.25430181",
+      "created": "2026-12-19T21:21:20.270691+00:00",
+      "updated": "2026-12-19T21:21:20.635306+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25429262": {
+      "id": "25429262",
+      "title": "TOPOLOGY OF INSTITUTIONAL MEMORY FROM SEMANTIC DECAY TO INTERGENERATIONAL LEGAL   CRYPTOGRAPHY A Foundational Treatise in Comparative Legal Engineering",
+      "description": "**Summary: Topology of Institutional Memory**\nThis treatise addresses the epistemic crisis confronting legal systems and sovereign archives in an era of generative AI, synthetic media, and quantum decryption threats. Classical jurisprudence relies on presumptions of documentary authenticity that collapse when zero-cost generative engines can fabricate indistinguishable legal, audiovisual, and financial records, inducing rapid Semantic Entropy and eroding Ground Truth.\nThe work introduces Topological Legal Cryptography, a unified framework fusing algebraic topology, post-quantum cryptography, and comparative jurisprudence—bridging Islamic Ilm al-Isnad and Tawatur with Latin notarial law and Anglo-Saxon evidentiary rules. Constitutional and property registries are modeled as continuous topological manifolds requiring Homeomorphic Equivalence across technological migrations.\nTo operationalize forensic admissibility, the Proposed Causal Provenance Criterion (El-Rakhawi Framework) strips unanchored digital artifacts of default evidentiary weight unless verified by unbroken post-quantum Merkle-DAG lineage. The dimensionless Epistemic Integrity Index (Ω(t)) diagnoses institutional vulnerability to synthetic poisoning, validated via 50-year differential-equation simulation demonstrating that active cryptographic anchoring prevents deterministic ontological collapse.\nFinally, the treatise synthesizes deep-time memory preservation with real-time algorithmic containment into Spacetime Jurisprudence, providing courts, central banks, and legislatures with immediately deployable audit matrices, model statutory clauses, and civilizational recovery protocols.\nKeywords: Topological Legal Cryptography, Post-Quantum Provenance, Semantic Entropy, Generative AI Evidence, Ilm al-Isnad, Epistemic Integrity Index, Spacetime Jurisprudence.",
+      "authors": [
+        "el-rakhawi, mohamed kamal arafa"
+      ],
+      "doi": "10.5281/zenodo.25429262",
+      "created": "2026-12-19T20:53:12.551007+00:00",
+      "updated": "2026-12-19T20:53:12.964222+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25427039": {
       "id": "25427039",
       "title": "Repositioning Libraries as National Knowledge Infrastructure for Viksit Bharat 2047",
@@ -8020,42 +8050,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24372681": {
-      "id": "24372681",
-      "title": "Patrimonio cultural en tiempos de guerra y de desastre: ¿y si la IA decide qué salvamos y transmitimos a las generaciones futuras?",
-      "description": "Las guerras y el cambio climático obligan a quien protege el patrimonio a elegir qué salvar primero, y se están desarrollando sistemas de IA para automatizar esa elección. HeritageWatch.AI (HWAI) vigila miles de bienes ante peligros como terremotos e incendios. El equipo de Sara El-Deeb, de la German University in Cairo, da a 1.476 sitios de El Cairo una puntuación de riesgo con el objetivo de priorizarlos, y entrena modelos de IA para automatizar ese cálculo. Con tanto patrimonio que vigilar, la automatización parece lógica, y una elección basada en datos se toma por neutra. En HWAI, lo que se vigila lo deciden la gravedad del peligro, su cercanía a los sitios y la información disponible, y no el valor patrimonial. El estudio de El-Deeb puntúa como más valiosos los bienes de la lista de la UNESCO, lo que también sube su puntuación de riesgo. En su estado actual, estas herramientas ignoran el patrimonio sin datos, que queda por lo tanto sin vigilar. Además, sus mapas y sus puntuaciones no son transparentes respecto a los criterios de valor que heredan. Este artículo analiza los puntos débiles y los efectos no deseados y, para que la IA no se convierta en una amenaza más para el patrimonio, propone medidas para quienes desarrollan la IA junto a quienes protegen el patrimonio.",
-      "authors": [
-        "Ortega de Torre, Aurora"
-      ],
-      "doi": "10.5281/zenodo.24372681",
-      "created": "2026-11-19T16:11:59.523010+00:00",
-      "updated": "2026-12-18T17:06:42.512376+00:00",
-      "publication_date": "2026-11-19",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24373041": {
-      "id": "24373041",
-      "title": "Scite.ai and Education 5.0: Advancing AI Readiness, Research Literacy, and Evidence-Based Academic Practice Through Smart Citations",
-      "description": "Education 5.0 places human agency, ethical technology use, critical thinking, creativity, and meaningful learning at the centre of digital transformation. In higher education, this shift requires institutions to develop not only technological infrastructure but also the research and information literacies needed to evaluate AI-mediated knowledge. Scite.ai is an AI-enabled scholarly citation-intelligence platform that extends conventional citation indexing by displaying citation context and classifying citation statements as supporting, contrasting, or mentioning. This chapter critically examines how Scite can contribute to AI readiness, research literacy, evidence evaluation, and responsible academic practice within an Education 5.0 ecosystem. An integrative review approach is used to synthesize Scite-specific research with literature on Education 5.0, AI literacy, information literacy, technology acceptance, human-centred AI, academic integrity, and institutional governance. The chapter argues that Scite should not be positioned as an automated authority or replacement for scholarly reading. Rather, it can function as an evidence-navigation and critical-reading layer within a broader institutional learning ecosystem. A new institutional conceptual framework is proposed in which Education 5.0 provides the normative context; institutional and stakeholder readiness provide enabling conditions; technology acceptance influences use; Scite-supported practices provide research affordances; and AI literacy, information literacy, critical evaluation, and evidence synthesis mediate potential outcomes. The framework is operationalized through a six-stage institutional roadmap: diagnose, prepare, pilot, integrate, evaluate, and scale. The chapter also identifies risks related to classification error, incomplete coverage, contextual ambiguity, automation bias, privacy, affordability, and academic integrity. The central conclusion is that the educational value of Scite depends less on automation itself than on the quality of human-AI interaction, pedagogical design, verification practices, and institutional governance surrounding its use. ",
-      "authors": [
-        "Kumar, Bhubnesh",
-        "Panda, Subhajit"
-      ],
-      "doi": "10.5281/zenodo.24373041",
-      "created": "2026-11-19T15:59:09.226096+00:00",
-      "updated": "2026-11-19T15:59:09.492118+00:00",
-      "publication_date": "2026-11-19",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-19T20:26:14.642069Z",
-  "feed_updated": "2026-12-19T19:25:36.102378Z",
+  "last_checked": "2026-12-19T21:25:34.873015Z",
+  "feed_updated": "2026-12-19T21:25:34.873015Z",
   "published": true,
   "format_revision": 2
 }
