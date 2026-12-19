@@ -1,5 +1,20 @@
 {
   "records": {
+    "25406925": {
+      "id": "25406925",
+      "title": "A Mathematical Theory of Information Archives for Self-Improving Intelligent Systems: A Prototype for Autonomous Scientific Discovery and Sharp Quantum Readout Bounds",
+      "description": "This research develops a mathematical theory of information archives for self-improving intelligent systems and introduces a functional prototype for autonomous scientific discovery. It addresses a fundamental challenge in the development of artificial intelligence and scientific knowledge: how an intelligent system can preserve existing knowledge, acquire new information, and expand its research capabilities under limited memory, energy, time, and observational resources.\nThe central contribution is the transition from static information storage toward a dynamic research infrastructure capable of supporting knowledge preservation, recovery, computational validation, and the automated selection of new research questions.\nScientific Novelty and Mathematical Contributions\nThe monograph integrates mathematical optimization, information theory, computational intelligence, quantum information theory, and the economics of scientific resources within a unified research framework.\nThe principal scientific contributions include:\n\nA necessary and sufficient mathematical criterion for preserving future scientific decisions when an existing information archive is replaced.\nAn exact characterization of the minimum information required to maintain and expand research capabilities.\nA mathematical distinction between recoverable information loss and irreversible loss under specified observational constraints.\nAn optimization framework for self-improving research systems operating under jointly constrained memory, energy, and experimental resources.\nA constructive solution to the open tightness question identified by Jef Pauwels, Stefano Pironio, and Armin Tavakoli (2025) in Quantum, following Equation (8) of their publication (DOI: 10.22331/q-2025-02-18-1637), for the common-subspace almost-dimension model with uniformly distributed messages.\nAn exact characterization of optimal quantum state discrimination, including finite-dimensional receivers and saturation regimes, using a weighted Fourier construction.\nA necessary and sufficient condition connecting logical information preservation with the physical feasibility of quantum information readout.\n\nComputational and Experimental Results\nThe research contains seven mathematical theorems, seven algorithms, 41 numbered mathematical expressions, 15 tables, and an executable research prototype.\nThe principal verification results include:\n\n15,750 numerical tests of the quantum Fourier construction.\n4,140 exhaustively evaluated archive partitions.\n6,279 individual computational answer verifications.\n2,420 quantum channel parameter tests.\n50 independent computational optimality comparisons.\n100% recovery of 177 original answers under the protected archival design.\nPrevention of 27 answer discrepancies across four paired experimental series.\nElimination of 104 distinct subsequent record–feature reads through one additional fixed-length bit per record.\nA 34.4% reduction in second-pass computational jobs relative to the full remeasurement schedule in the CPU experiment.\n\nThe prototype was additionally evaluated using Iris, Wine, and Wisconsin Diagnostic Breast Cancer datasets, demonstrating automated research-question selection, archive optimization, and held-out computational evaluation within a predefined hypothesis space.\nPractical Applications and Economic Value\nThe proposed framework provides a mathematical and technological foundation for developing intelligent research infrastructure capable of:\n\nPreserving scientific knowledge across successive generations of intelligent systems.\nReducing unnecessary measurements and repeated computational operations.\nOptimizing memory allocation and research resource utilization.\nSupporting the continuity and reproducibility of scientific investigations.\nIdentifying feasible new research directions while preserving previously established results.\nAssessing the economic trade-offs between information storage, knowledge recovery, and experimental expenditure.\n\nThe findings have potential applications in artificial intelligence, autonomous laboratories, scientific data management, knowledge engineering, quantum communication, and research-intensive industries.\nThe Evolving Role of Humans in Scientific Discovery\nA central conceptual contribution of this research concerns the transformation of the human role in increasingly autonomous scientific environments.\nAs intelligent systems undertake information processing, archive optimization, research-question selection, and computational verification, the human researcher assumes a more strategic role in directing scientific development, defining fundamental objectives, interpreting discoveries, establishing ethical boundaries, and retaining responsibility for scientific decisions.\nHuman intelligence determines what should be discovered and why, while artificial intelligence helps optimize how these objectives can be achieved.\nResearch Significance\nThe broader significance of this work lies in establishing mathematical foundations for scientific systems that can preserve the capacity to generate new knowledge while managing the informational and physical limitations of their own development.\nThe research advances the concept of scientific knowledge as an evolving infrastructure for future discovery. Its contribution combines theoretical results, executable algorithms, experimental evidence, and a functional technological prototype. The demonstrated guarantees apply to the specified mathematical models and experimental conditions. Universal scientific autonomy and realized financial savings remain outside the established results.\nThe accompanying research package includes the complete monograph, source code, mathematical algorithms, experimental datasets, computational verification procedures, interactive offline research software, and reproducibility materials.\nThe fundamental objective is to transform accumulated scientific knowledge into an active resource for the continuous development of intelligence and the generation of new scientific knowledge.",
+      "authors": [
+        "Gondauri, Davit"
+      ],
+      "doi": "10.5281/zenodo.25406925",
+      "created": "2026-12-19T06:12:38.008444+00:00",
+      "updated": "2026-12-19T06:12:38.401334+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25405813": {
       "id": "25405813",
       "title": "How Can Academic Writing Services Help Students Improve Their Academic Performance?",
@@ -8047,27 +8062,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24346347": {
-      "id": "24346347",
-      "title": "Replication package for: AI-assisted multi-criteria ranking of emerging economies on renewable-energy transition performance in 2030: hybrid machine-learning forecasts and probabilistic SPOTIS",
-      "description": "Replication package (code, processed data and results) for the study \"AI-assisted multi-criteria ranking of emerging economies on renewable-energy transition performance in 2030: hybrid machine-learning forecasts and probabilistic SPOTIS\".The study ranks 40 emerging market and middle-income economies on 11 renewable-energy transition criteria for 2030. Three global machine-learning models (ridge regression, random forest, gradient boosting), four statistical baselines and an equal-weight hybrid are back-tested per criterion on 2000-2025 open data; back-test errors are resampled into a joint predictive distribution and propagated by Monte Carlo simulation into SPOTIS with fixed bounds and CRITIC weights, giving rank acceptability indices and pairwise probabilities.The package includes the cleaned country-year panel, all Python code with fixed seeds, all result tables, figures, an Excel audit workbook with live formulas, independent checks, and SHA-256 checksums. It is distributed as two archives: part1 (everything except results/backtest) and part2_backtest (saved back-test forecasts); unzip both into the same folder.2030 values are forecasts, not observations. Raw source files are not redistributed; see data/sources/DATA_SOURCES.md for providers and download instructions.Code is under the MIT License (LICENSE file); processed data, results and figures under CC BY 4.0.",
-      "authors": [
-        "Nhieu, Nhat-Luong",
-        "Kha, Nguyen-Hoang",
-        "Nguyen, Truong Thinh"
-      ],
-      "doi": "10.5281/zenodo.24346347",
-      "created": "2026-11-18T16:07:41.802729+00:00",
-      "updated": "2026-11-18T16:07:42.031170+00:00",
-      "publication_date": "2026-11-18",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T05:27:13.418054Z",
-  "feed_updated": "2026-12-19T05:27:13.418054Z",
+  "last_checked": "2026-12-19T06:30:49.661230Z",
+  "feed_updated": "2026-12-19T06:30:49.661230Z",
   "published": true,
   "format_revision": 2
 }
