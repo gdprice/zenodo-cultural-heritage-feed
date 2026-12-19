@@ -1,5 +1,51 @@
 {
   "records": {
+    "25412467": {
+      "id": "25412467",
+      "title": "ADOPTION OF GENERATIVE ARTIFICIAL INTELLIGENCE IN RESEARCH DATA MANAGEMENT PRACTICES: A CASE STUDY OF UNIVERSITY LIBRARIES OF PUNJAB AND ISLAMABAD, PAKISTAN",
+      "description": "",
+      "authors": [
+        "Perspectives in Social Sciences"
+      ],
+      "doi": "10.5281/zenodo.25412467",
+      "created": "2026-12-19T09:26:14.052362+00:00",
+      "updated": "2026-12-19T09:26:14.265528+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25411809": {
+      "id": "25411809",
+      "title": "Digital and AI Literacy's Part in Library and Information Centers",
+      "description": "Abstract          \nThe field of library and information science (LIS) is changing due to the quick development of digital technology and artificial intelligence (AI). Modern libraries are moving away from traditional services and toward data-driven, technologically enabled spaces. The significance of digital and AI literacy for LIS professionals, new AI applications in libraries, adoption barriers, and methods for developing future-ready skills are all covered in this article. The goal of the project is to give academic and research libraries a framework for properly and successfully integrating AI tools.       ",
+      "authors": [
+        "N, Shankarappa",
+        "K.T, Santhosh Kumar"
+      ],
+      "doi": "10.5281/zenodo.25411809",
+      "created": "2026-12-19T09:12:11.621122+00:00",
+      "updated": "2026-12-19T09:12:12.036015+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25337216": {
+      "id": "25337216",
+      "title": "Nonlinear Dynamics and Safety of Multi-Agent Artificial Intelligence: Collective Hallucinations, Bifurcations, Stochastic Stability, and Dynamic Requirements Engineering",
+      "description": "This research monograph develops a mathematical framework for collective hallucination and safety in multi-agent artificial intelligence. Its three-state nonlinear dynamical model distinguishes factual quality, agreement, and the prevalence of false information.\nThe analysis addresses backward bifurcation, saddle-node transitions, hysteresis, stochastic stability, first-passage probabilities, deterministic and stochastic safety certificates, finite-population Markov-chain approximations, network reduction, system identification, optimal intervention, and dynamic requirements engineering.\nThe corrected mathematical edition (version 3.02, December 2026; 123 pages) includes analytical results, mathematical proofs, numerical simulations, computational reproducibility materials, and a proposed experimental protocol for real large language model systems.\nThe framework provides a theoretical foundation for investigating collective hallucination, critical transitions, collapse prevention, and safety-oriented design in multi-agent artificial intelligence.\nThe mathematical model has not yet been empirically calibrated using real LLM experiments. The numerical simulations and synthetic copying models are computational investigations rather than empirical validation of real language model systems.\nThe monograph is intended to support further experimental research, interdisciplinary collaboration, and the development of mathematically informed AI safety methodologies.\nThis record archives the author's research manuscript. The bibliographic metadata and abstract are publicly available, while access to the full manuscript is restricted pending consideration for formal academic publication. This version has not undergone external publisher peer review.",
+      "authors": [
+        "Tsitskishvili, Revaz"
+      ],
+      "doi": "10.5281/zenodo.25337216",
+      "created": "2026-12-19T09:04:04.795055+00:00",
+      "updated": "2026-12-19T09:04:05.931341+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25369427": {
       "id": "25369427",
       "title": "MCFire Dataset v4: Multi-year Himawari-8/9 geostationary fire-event thermal sequence benchmark over New South Wales, Australia (2021–2025)",
@@ -8009,60 +8055,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24364355": {
-      "id": "24364355",
-      "title": "Semantic Segmentation and Reconstruction of Historical Building Combined with IFC",
-      "description": "This work explores the application of deep learning in the semantic segmentation of Romanesque architectural components to facilitate 3D reconstruction from single images. Romanesque architecture, with its distinctive features such as semicircular arches, thick walls, and decorative details, presents unique challenges for digital preservation and analysis. By leveraging a semantic segmentation framework built on Detectron2 and integrating cutting-edge techniques like Mask R-CNN with ResNet-50 and FPN backbones, this research addresses the task of identifying and classifying architectural elements within single images. The developed model demonstrates promising results in segmenting various components, showcasing the potential of deep learning in understanding and digitizing complex architectural styles. Furthermore, this thesis proposes a 3D reconstruction pipeline based on the semantic segmentation results. By providing a novel approach to reconstructing detailed 3D models of Romanesque buildings from minimal input, this research contributes to the fields of architectural preservation, computer vision, and artificial intelligence, thereby aiding in the preservation and appreciation of cultural heritage.",
-      "authors": [
-        "Hanwen Hu",
-        "Zheng Qianyu",
-        "Karsten Menzel"
-      ],
-      "doi": "10.5281/zenodo.24364355",
-      "created": "2026-11-19T09:29:26.818189+00:00",
-      "updated": "2026-11-19T09:29:27.021740+00:00",
-      "publication_date": "2026-11-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24362338": {
-      "id": "24362338",
-      "title": "Artificial intelligence in pharmaceutical sciences: recent advances in drug discovery, drug design, and personalized medicine – A comprehensive review",
-      "description": "Artificial intelligence (AI) is becoming an important analytical capability in pharmaceutical sciences because modern drug research generates large, diverse and rapidly expanding datasets. Machine learning (ML), deep learning, natural language processing, knowledge graphs and generative models can support the identification of disease mechanisms, prioritization of therapeutic targets, screening of chemical libraries, prediction of molecular properties and interpretation of patient-level information. These methods do not replace laboratory experimentation, clinical judgement or regulatory assessment; rather, they can help researchers decide which hypotheses and candidates deserve further investigation. This review examines recent advances across drug discovery, computer-aided drug design and personalized medicine, with attention to the evidence required for translation into practice. AI-assisted target discovery combines genomics, transcriptomics, proteomics, metabolomics, imaging and biomedical literature. Predictive models can identify patterns associated with disease and rank candidate targets for experimental testing. In molecular design, structure-based prediction, ligand-based modelling and generative algorithms can propose or prioritize compounds with selected properties. Protein-structure prediction systems, including alphaFold, have expanded access to structural hypotheses, while newer interaction-prediction systems extend modelling to molecular complexes (Jumper et al., 2021; Abramson et al., 2024). Nevertheless, a predicted structure or high model score is not equivalent to demonstrated binding, biological activity, clinical benefit or safety. Personalized medicine applies computational methods to understand differences between patients. AI may integrate genomic variants, clinical characteristics, laboratory results, medication histories and real-world outcomes to support patient stratification, biomarker discovery and individualized treatment decisions. Pharmacogenomic information can be clinically useful for selected gene–drug pairs, but recommendations must be based on validated evidence and implemented with professional oversight (Relling and Evans, 2015; Caudle et al., 2020). Major barriers include incomplete and unrepresentative datasets, poor interoperability, privacy risks, model opacity, bias, reproducibility problems and uncertainty about regulatory responsibilities. The central conclusion is that AI is most valuable when it is embedded in a transparent, experimentally validated and clinically governed workflow. Future progress requires prospective evaluation, external validation, high-quality data, explainable outputs, cybersecurity, multidisciplinary collaboration and meaningful patient involvement. The review therefore considers both the technical promise and the practical conditions needed for responsible adoption across the pharmaceutical life cycle.",
-      "authors": [
-        "Dr. Vandana Soneja",
-        "Ms. Mansi Negi",
-        "Ms. Parul Srivastava",
-        "Nooman Ansari"
-      ],
-      "doi": "10.5281/zenodo.24362338",
-      "created": "2026-11-19T07:46:10.742058+00:00",
-      "updated": "2026-11-20T11:22:48.507822+00:00",
-      "publication_date": "2026-11-19",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24361370": {
-      "id": "24361370",
-      "title": "AI-Powered Academic Libraries for Viksit Bharat @ 2047: Transforming Library Services and Knowledge Management",
-      "description": "Abstract\nAcademic libraries are changing as artificial intelligence (AI) and digital information services create new ways to discover, organize, and use scholarly resources. For Indian higher education, the vision of Viksit Bharat @ 2047 provides an opportunity to strengthen libraries as accessible, reliable, and research-oriented knowledge centres. This conceptual paper examines potential applications of AI in information retrieval, reference services, digital resource discovery, metadata management, research support, and knowledge management. It uses the library of Takshashila Institute of Engineering & Technology, Darapur, as an institutional context. The library uses SOUL 2.0 and has access to DELNET, the National Digital Library of India (NDLI), and SGBAU E-Consortia resources. These existing facilities provide a foundation for considering future AI-assisted services, although their availability does not mean that AI integration is already in place. The paper discusses practical opportunities, implementation considerations, and challenges relating to cost, accuracy, privacy, copyright, language, and staff development. It proposes a phased, user-centred approach in which librarians retain responsibility for professional judgment and information quality. The paper argues that AI can contribute to the educational and research aims of Viksit Bharat @ 2047 when its adoption is guided by genuine user needs, ethical safeguards, and evaluation of practical outcomes.",
-      "authors": [
-        "Gondane, Yogesh N."
-      ],
-      "doi": "10.5281/zenodo.24361370",
-      "created": "2026-11-19T06:52:41.195575+00:00",
-      "updated": "2026-11-19T06:52:41.604953+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-19T08:25:46.057471Z",
-  "feed_updated": "2026-12-19T08:25:46.057471Z",
+  "last_checked": "2026-12-19T09:26:37.472895Z",
+  "feed_updated": "2026-12-19T09:26:37.472895Z",
   "published": true,
   "format_revision": 2
 }
