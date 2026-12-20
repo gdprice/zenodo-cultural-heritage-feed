@@ -112,13 +112,13 @@
     "25425501": {
       "id": "25425501",
       "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "description": "Archival release v4 of SPOF-Bench (v0.7.5), an open deterministic benchmark for sequential fourth-party operational risk over hidden two-hop and three-hop vendor dependency graphs with hidden Markov core degradation and silent mid-horizon migrations.\nWhat is included in v4:- Author Preprint (SPOF-Bench_v0.7.5_Preprint_v4.pdf) and Supplementary Material (SPOF-Bench_v0.7.5_Supplementary_v4.pdf): 21-model evaluation across 13 organizations (10 tool-calling LLMs and 11 System-1 decision models) alongside a classical budgeted Bayesian HMM filter (BayesHMM-EV), five-provider Mode B probability-quality audits, matched-memory ablation, 9-LLM evaluation-awareness audit, and 23-regime scoring sensitivity suite.- Modular Offline Reproducibility Archives (extract all three into the same folder to run scripts/reproduce_tables.py and scripts/run_bayes_hmm_ev_baseline.py):  1. SPOF-Bench_v0.7.5_Code_and_Scripts_v3.tar.gz: Full spof-bench v0.7.5 codebase, 603 pytest tests, BayesHMM-EV solver, and single-command offline verification script.  2. SPOF-Bench_v0.7.5_Frozen_Packs_v3.tar.gz: All four frozen v0.7.x benchmark packs with SHA-256 verification and pack audit reports.  3. SPOF-Bench_v0.7.5_Submissions_and_Baselines_v3.tar.gz: All 33 compact replay-verifiable paper submissions (21 Matched-Budget, 11 Full-Context, and BayesHMM-EV, all verified at 0.000000 maximum replay discrepancy), plus post-submission live-scoreboard additions.- Checksums: SHA256SUMS_ZENODO_V4.txt covering all five artifact files.\nWhat changed in v4 (100% numeric and 0.000000 replay parity with the December 17, 2026 journal submission):- Restores the insolvency indicator in Eq. (4), aligns D3 vendor-migration text/Fig. 1a and Run-off RNG variance discussion with the shipped v0.7.5 codebase, standardizes executed AWR and 43-run accounting, and adds formal BayesHMM-EV (Eqs. S1–S2) and Mode B specifications in the Supplementary Material.- Corrects bibliographic metadata (41/41 Preprint + 1/1 Supplementary citations verified against arXiv, CrossRef, and OpenAlex with zero hallucinations), updates IEEE PSPB §8.2.1 AI-assistance disclosure in Acknowledgments, and syncs public v0.7.5 offline reproduction scripts and CITATION.cff.\nLinks:- GitHub Repository: https://github.com/UAIRI/SPOF-Bench- Live Scoreboard: https://spof-bench.uairi.org- PyPI Package: https://pypi.org/project/spof-bench/",
+      "description": "Archival release v4 of SPOF-Bench (v0.7.5), an open deterministic benchmark for sequential fourth-party operational risk over hidden two-hop and three-hop vendor dependency graphs with hidden Markov core degradation and silent mid-horizon migrations.\nWhat is included in v4:- Author Preprint (SPOF-Bench_v0.7.5_Preprint_v4.pdf) and Supplementary Material (SPOF-Bench_v0.7.5_Supplementary_v4.pdf): 21-model evaluation across 13 organizations (10 tool-calling LLMs and 11 System-1 decision models) alongside a classical budgeted Bayesian HMM filter (BayesHMM-EV), five-provider Mode B probability-quality audits, matched-memory ablation, 9-LLM evaluation-awareness audit, and 23-regime scoring sensitivity suite.- Modular Offline Reproducibility Archives (extract all three into the same folder to run scripts/reproduce_tables.py and scripts/run_bayes_hmm_ev_baseline.py):  1. SPOF-Bench_v0.7.5_Code_and_Scripts_v3.tar.gz: Full spof-bench v0.7.5 codebase, 603 pytest tests, BayesHMM-EV solver, and single-command offline verification script.  2. SPOF-Bench_v0.7.5_Frozen_Packs_v3.tar.gz: All four frozen v0.7.x benchmark packs with SHA-256 verification and pack audit reports.  3. SPOF-Bench_v0.7.5_Submissions_and_Baselines_v3.tar.gz: All 33 compact replay-verifiable paper submissions (21 Matched-Budget, 11 Full-Context, and BayesHMM-EV, all verified at 0.000000 maximum replay discrepancy), plus post-submission live-scoreboard additions.- Checksums: SHA256SUMS_ZENODO_V4.txt covering all five artifact files.\nLinks:- GitHub Repository: https://github.com/UAIRI/SPOF-Bench- Live Scoreboard: https://spof-bench.uairi.org- PyPI Package: https://pypi.org/project/spof-bench/",
       "authors": [
         "Zhu, Zidan"
       ],
       "doi": "10.5281/zenodo.25425501",
       "created": "2026-12-19T19:00:19.631001+00:00",
-      "updated": "2026-12-19T19:02:19.997651+00:00",
+      "updated": "2026-12-20T02:09:06.689394+00:00",
       "publication_date": "2026-12-19",
       "rules": [
         "AI and cultural heritage"
@@ -8053,8 +8053,8 @@
       ]
     }
   },
-  "last_checked": "2026-12-20T01:24:57.554202Z",
-  "feed_updated": "2026-12-20T01:24:57.554202Z",
+  "last_checked": "2026-12-20T02:27:36.027107Z",
+  "feed_updated": "2026-12-20T02:27:36.027107Z",
   "published": true,
   "format_revision": 2
 }
