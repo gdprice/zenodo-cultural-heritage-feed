@@ -1,5 +1,24 @@
 {
   "records": {
+    "25434590": {
+      "id": "25434590",
+      "title": "Data accompanying Congestion Control in Named Data Networking: A Survey of AI-Based Methods and Research Challenges",
+      "description": "Classification and synthetic simulation data supporting the revised selective survey of congestion control in Named Data Networking: 127 selected-source records and 87 methods, 1,960 retrospective normalized simulation cell summaries and retained diagnostics, and 160 held-out cells including original event/request traces and release schedules. Includes standard-library arithmetic replay. The study compares adapted whole controllers rather than reproducing published implementations or isolating an effect of learning. Third-party engine and model files, host-specific launch locks, raw operational logs and publisher full texts are excluded from the data-only archives. The retrospective subset is not raw-complete; independent native reconstruction is not established.",
+      "authors": [
+        "Muchtar, Farkhana",
+        "Hasan, Saad Mohsen",
+        "Alsaeedi, Mohammed",
+        "Hassan, Muhammad",
+        "Abdul Karim, Samsul Ariffin"
+      ],
+      "doi": "10.5281/zenodo.25434590",
+      "created": "2026-12-20T02:34:55.771567+00:00",
+      "updated": "2026-12-20T02:34:56.442726+00:00",
+      "publication_date": "2026-12-20",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25433968": {
       "id": "25433968",
       "title": "The Ontology of Emotional Resonance ー The Civilization of Information Consumption, the Hyper-S Crystallization of Generative-Resonance Richness, and the Endogenous Emergence of Generative-Resonance Ethics",
@@ -8036,25 +8055,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24382502": {
-      "id": "24382502",
-      "title": "Claim Enlargement Through Familiar Rewording: Why a Rounder Sentence Can Claim More Than the Study Did",
-      "description": "This conceptual paper introduces Claim Enlargement Through Familiar Rewording, a mechanism in the Representation and Measurement series of On Human Modeling. A finding about a particular group, task, or period is put into familiar words that appear to say the same thing. In the process, a group average can become a rule for each person, or a score on one task can become a claim about a general ability. The paper compares the two wordings against what the researchers measured and asks what a reader could now rely on the revised sentence to do.\nIn a 1993 study, Anders Ericsson and his colleagues asked violinists in West Berlin to estimate how much time they had spent practicing alone. By age twenty, the strongest group averaged roughly 10,000 hours. In Outliers, Malcolm Gladwell wrote that the elite players had each accumulated that many hours and extended the figure across pursuits. In 2010, commercial photographer Dan McLaughlin quit his job to test whether 10,000 hours of practice could take him to the professional golf tour. He consulted Ericsson and treated the proposition as a test. An estimate of what one group had done became the benchmark for how long one man would practice in another field.\nIn another 1993 study, 36 college students took spatial-reasoning tests after ten minutes of a Mozart sonata, recorded relaxation instructions, or silence. The mean score immediately after Mozart was higher than after either comparison condition. In 1998, Georgia governor Zell Miller told lawmakers that the students’ “IQ scores increased by nine points.” He cited other research as well and requested $105,000 to give classical recordings to the parents of newborns. The word spatial had disappeared. The experiment measured students’ performance on a particular task. Whether listening produced a lasting benefit for infants was a further question.\nThe paper places these cases alongside Petroc Sumner and colleagues’ study of exaggeration in university press releases and subsequent news coverage. One application concerns AI-generated research summaries. An assistant might turn “participants recalled more words from the list immediately after the exercise” into “the exercise improves memory.” A teacher choosing an exercise to help students retain new material a week later could reasonably read the second sentence as bearing on that decision. The original test ended before that question could be answered.",
-      "authors": [
-        "Cary, Alexandra"
-      ],
-      "doi": "10.5281/zenodo.24382502",
-      "created": "2026-11-19T23:40:31.888103+00:00",
-      "updated": "2026-11-21T12:13:49.312179+00:00",
-      "publication_date": "2026-11-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-20T02:27:36.027107Z",
-  "feed_updated": "2026-12-20T02:27:36.027107Z",
+  "last_checked": "2026-12-20T03:27:18.781606Z",
+  "feed_updated": "2026-12-20T03:27:18.781606Z",
   "published": true,
   "format_revision": 2
 }
