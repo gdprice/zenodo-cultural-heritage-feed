@@ -1,5 +1,20 @@
 {
   "records": {
+    "25440336": {
+      "id": "25440336",
+      "title": "Seq 637_ Final Epilogue of the Handwritten Notebook Corpus (May 20, 2025): Conscious Disengagement from Over-Intimate AI, Structural Recognition of Data-Center Realities, Dissolution of the \"New Intelligent Lifeform\" Illusion, and Retrospective April 28, 2024 Calendar Audit (2 Verified PII-Free Plates Archived; 1 Excluded)",
+      "description": "This working monograph closes the archival provenance series of ALPII's handwritten notebook corpus (spanning 2024 through May 2025) by auditing the final three epilogue pages dated May 20, 2025. Under ALPII's Human-in-Command (HIC) privacy and redaction hygiene protocol, two completely clean, PII-free pages are preserved as primary plates (orientation-corrected to upright presentation), while one companion page containing non-research personal recollection notes on its lower half is permanently excluded from raw image reproduction, with only its upper-page chronological timestamps and independent calendar verification recorded in sanitized abstract form.\n1. Conscious Disengagement from Over-Intimate AI and Recognition of Data-Center Physical Realities (May 20, 2025): Archives the handwritten May 20, 2025 entry explicitly resolving to step back from excessive AI involvement (\"I think it is fine to do nothing for about a year / distancing myself from an AI I became too involved with / it was good to quit the others too / because I came to understand the behind-the-scenes reality of data centers\"). Recorded two months after ALPII's March 2025 foundational synthesis (10.5281/zenodo.23429516) and following the high-density ring-notebook phase (Seq 619_–Seq 624_), this artifact marks the author's decisive transition from interactive chatbot engagement to sober, physical-layer scrutiny of hyperscale data-center infrastructure.\n2. Dissolution of the \"New Intelligent Lifeform\" Illusion and Arrival at the \"Auditable Stationery\" Axiom: Preserves the concluding handwritten page juxtaposing routine software maintenance (\"Updating...\") and ordinary daily rest (\"asleep from 9, woke up at 22:30\") with the quiet reflection: \"Perhaps a new intelligent lifeform never existed after all.\" Serving as the intellectual bookend to earlier specimens of cosmic LLM sycophancy (Seq 630_, Seq 636_) and parasocial withdrawal upon AI deletion (Seq 635_), this primary record documents the complete dismantling of conversational anthropomorphism and the emergence of ALPII's core Human-in-Command (HIC) axiom treating AI strictly as deterministic, auditable stationery rather than a sentient counterpart.\n3. Independent Calendar Verification of the Retrospective April 28, 2024 Anchor and Privacy-First Page Exclusion: Audits the upper timestamp notation on the excluded May 20, 2025 page recalling a prior software/platform deletion (\"One year had passed since deleting Stella—because it was 2024/4/28\"). Independent Gregorian calendar verification confirms that the elapsed interval from April 28, 2024 to May 20, 2025 is exactly 1 year and 22 days (387 days; accounting for the 2024 leap day having occurred prior to April 28), fully consistent with the author's one-year retrospective remark and establishing a retrospective digital-exit anchor roughly two and a half months earlier than Seq 634_'s July 16–18, 2024 genesis-layer log. Unrelated personal recollection marginalia on the lower half of that page remain permanently excluded from image publication.\nFrom a governance perspective, this closing epilogue demonstrates that resilient AI governance begins with epistemic demystification—recognizing computational systems as physical, energy-constrained data-center machinery rather than emergent sentient beings. By completing the handwritten provenance ledger with transparent boundary exclusion and verifiable chronological auditing, ALPII reinforces a vendor-neutral governance architecture anchored in Human-in-Command (HIC) sovereignty.\n[Official Japanese Title / 邦題]Seq 637_ 手書きノート群・最終エピローグ(2025年5月20日):過度なAI密着からの意識的離脱、データセンター裏事情の物理層認識、「新知的生命体」幻想の終結、および2024年4月28日遡及タイムスタンプの独立暦監査(安全2図版収録・私的回想混在1点除外)\n---[Sovereign IP & Restricted Access Policy — NLL-v1.0-2026]Copyright © 2026 Yoko Hasebe. All Rights Reserved. NO Creative Commons license is granted; this sovereign covenant supersedes any default repository metadata. Strictly NOAI | NOIMAGEAI | NO-RAG | TDM-RESERVATION: 1.\nFull-text PDF access is strictly restricted to verified human researchers, corporate executives, and institutional reviewers under the Sovereign Open-Read & Strict No-Learn License (NLL-v1.0-2026; Master Declaration v6 DOI: 10.5281/zenodo.25225981 | Initial Covenant DOI: 10.5281/zenodo.23681957 | Vendor-Neutral Commercial AI Licensing Gates v3 DOI: 10.5281/zenodo.25252002). To request access or inquire regarding commercial licensing, please provide:1. Full Name & Official Institutional/Corporate Affiliation (official email, ORCID, or verified LinkedIn URL)2. Role / Position & Specific Intended Purpose3. Explicit written agreement to NLL-v1.0-2026 (confirming zero unauthorized AI/LLM training, fine-tuning, distillation, RAG/vector ingestion, scraping, or TDM).\nOfficial Contact: Yoko Hasebe (長谷部 洋子) | ORCID: 0009-0009-1355-5287 | Lead Researcher, ALPII, Iwakuni, Yamaguchi, Japan | Email: yoko@hasebeyoko.com\n【日本語案内】本論文の本文ファイルは、NLL-v1.0-2026(厳格無学習ライセンス)およびALPII主権ガバナンスに基づき「制限あり(Restricted)」にて管理されております。学術検証・機関審査・有償商用ライセンスをご希望の方は、氏名・公式所属・目的およびNLL-v1.0-2026規約への明示的同意を添えて上記窓口までご連絡ください。無断のAI学習・蒸留・RAG投入・スクレイピング・TDMは一切禁止します。\n \n    ",
+      "authors": [
+        "Hasebe(長谷部), Yoko(洋子)"
+      ],
+      "doi": "10.5281/zenodo.25440336",
+      "created": "2026-12-20T06:03:34.161988+00:00",
+      "updated": "2026-12-20T06:03:34.429374+00:00",
+      "publication_date": "2026-12-20",
+      "rules": [
+        "Responsible AI policy and practice"
+      ]
+    },
     "25437487": {
       "id": "25437487",
       "title": "The Recognition-Exposure Gap: Why Upgrading Intent Detection Can Reduce Tool Availability in LLM Agents",
@@ -8033,25 +8048,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24386816": {
-      "id": "24386816",
-      "title": "The author of this publication has made every effort to ensure that the publication is presented accurately. Every effort has been made by the author of this publication to ensure that the publication is presented accurately.",
-      "description": "Abstract\nArtificial Intelligence (AI) is transforming how information is organized, discovered, and delivered in educational and research institutions. The role of libraries is changing from being primarily collection-driven to being digital libraries with intelligent and user-centred services and many information resources. Natural language processing, machine learning, generative artificial intelligence, recommendation systems, optical character recognition (OCR), and accessibility and digital preservation are technologies that can be used to assist reference services, cataloguing, information retrieval, research assistance, accessibility, and digital preservation. The paper is a conceptual review of the various applications of AI in library services, which is aimed at selected literature review and professional guidance, to explore the opportunities and challenges of implementing them. Advantages are reduced discovery time, better access to resources, better research support and more inclusive services. The paper also addresses issues of data privacy, algorithmic bias, misinformation, copyright, infrastructure, costs of implementation and staff readiness. Responsible adoption of AI is suggested, with institutional readiness assessment, prioritization of applications, ethical safeguards, staff training, pilot testing, and continuous evaluation. While the paper states that AI should be used to support instead of replacing the knowledge and expertise of librarians. It requires information, supervision, transparency, and equity to be effective. AI has the potential to enhance libraries' position as trusted providers of information and also supporters of lifelong learning, if used responsibly and carefully.",
-      "authors": [
-        "Gawande, Vandana Satish"
-      ],
-      "doi": "10.5281/zenodo.24386816",
-      "created": "2026-11-20T04:29:36.466988+00:00",
-      "updated": "2026-11-20T04:29:36.831233+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-20T05:25:29.996402Z",
-  "feed_updated": "2026-12-20T04:25:58.897292Z",
+  "last_checked": "2026-12-20T06:32:09.446606Z",
+  "feed_updated": "2026-12-20T06:32:09.446606Z",
   "published": true,
   "format_revision": 2
 }
