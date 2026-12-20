@@ -1,5 +1,20 @@
 {
   "records": {
+    "25437487": {
+      "id": "25437487",
+      "title": "The Recognition-Exposure Gap: Why Upgrading Intent Detection Can Reduce Tool Availability in LLM Agents",
+      "description": "Tool-rich LLM agents gate tool visibility by intent-detection confidence, exposing a narrow set when confident and a broad set otherwise - an ordering assumed to be monotone in detector quality. This preprint reports a counterintuitive failure of that assumption in a production desktop agent (WeClaw, 125 tools): an LLM-based intent detector raised the recommendation hit rate to 98.2% (491/500 queries, ground truth fixed by construction) yet lowered exposure coverage from 73.0% (the rule detector's native confidence, same pinned engine and configuration) to 42.2% - 154 queries lost coverage and none gained it; in 56.2% of cases the correct tool was named by the detector but never entered the function-calling schema. The paper names this condition the Recognition-Exposure Gap: two decoupled stages - confidence-to-tier mapping and exposure-set construction - that a confidence-shifting upgrade leaves desynchronized, dropping recognized tools. A deterministic replay and a live reachability probe quantify the cost (788 failed round-trips, 499 escalations, 3.7x exposure inflation, 2.6x accumulated model-request time), and a zero-training fix that merges recognized tools into the exposure set closes the gap (first-attempt reachability 42.2% -> 98.4%) while lowering exposure. The condition is defined detector- and framework-independently, and is supported by blind second annotation (Cohen's kappa = 0.987), three-detector replication, and reference implementations of three common exposure strategies within one code base (not framework deployments).\nThis 5 December 2026 version adds a pre-upgrade counterfactual on the same 500 queries: with the rule-native confidence gate 73.0% of correct tools were exposed (365/500) but at a mean of 28.7 schemas per query, and the upgrade cut exposure by 30.8 points (continuity-corrected McNemar chi-square = 152.0, exact p < 1e-45). The 281-query post-upgrade gap is reported separately from this upgrade-induced loss: 149 gap queries lost pre-upgrade coverage, 132 were already uncovered before the upgrade, and 47 stayed in the narrow tier throughout, so tier narrowing is not necessary for the gap itself; the escalation-chain analysis is also rebuilt on the full n=500 set. Relative to version 4, this revision corrects the continuity-corrected McNemar statistic (153.0 -> 152.0; the standard (|b-c|-1)^2/(b+c) form, exact p unchanged) and one paired bootstrap interval (6,962 ms, 95% CI [5,836, 8,091]), separates the general gap from upgrade-induced coverage loss, adds a per-tool loss table (21 of 25 tools lose coverage) and tool-clustered bootstrap sensitivity intervals (coverage difference 30.8 pt, 95% CI [19.8, 42.8]; gap 56.2%, 95% CI [43.2, 68.8]), labels the 1,950 ms replay constant a proxy cost rather than a lower bound, names the live arm a reachability probe measuring accumulated model-request time, redraws Figure 2 so the 56.2% gap is shown as a joint event rather than a difference of marginal rates, and compresses the abstract; no experiment was re-run and every corrected number is re-derived from the same archived per-query outputs. It supersedes the 4 December 2026 version and, before that, the September 2026 pilot study (17 seed queries).\nThis 19 December 2026 revision (v6) is an English-documentation update of the supplementary bundle only: it adds a README.md (overview, dataset and code information, usage instructions, requirements, methodology, citation, license and contribution guidelines) and a CODEBOOK.md (an English data dictionary defining every field of every archived JSON and glossing every Chinese query, tool description, instrument prompt, report label and console string), and translates all comments and docstrings of the eleven analysis scripts into English. Executable string literals - the LLM prompts and system messages actually sent to the models, and the console/report labels kept identical to the archived outputs - are preserved verbatim, because the object of study is colloquial Chinese user input. All 19 data files (10 JSON + 9 TXT) are byte-identical to version 5; no query, prompt, measurement or archived report was altered and no experiment was re-run. The preprint PDF is unchanged from version 5.",
+      "authors": [
+        "Weng, Yonggang"
+      ],
+      "doi": "10.5281/zenodo.25437487",
+      "created": "2026-12-20T04:10:58.267448+00:00",
+      "updated": "2026-12-20T04:10:58.696535+00:00",
+      "publication_date": "2026-12-19",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25434590": {
       "id": "25434590",
       "title": "Data accompanying Congestion Control in Named Data Networking: A Survey of AI-Based Methods and Research Challenges",
@@ -8033,32 +8048,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24384261": {
-      "id": "24384261",
-      "title": "Nephrotoxicity mechanism classification: curated dataset, trained models and natural-product screening results",
-      "description": "Supporting dataset for the manuscript “Application of artificial intelligence to classify the mechanisms of drug-induced nephrotoxicity” (VNUHCM Journal of Health Sciences, manuscript 813, under review).\n\nThe study uses a two-tier workflow: a communicative message passing neural network (CMPNN) predicts binary nephrotoxicity from the molecular graph, then fingerprint-based classifiers assign mechanism groups to the compounds flagged by the first tier.\n\nContents\n\nCurated mechanism dataset: 572 nephrotoxic drugs with seven binary mechanism labels and the literature source supporting each positive label, plus the 227 unique source references.\nSix molecular fingerprint sets for those drugs, and the 1,778-drug dataset used for the binary nephrotoxicity model.\nThe trained models that produced every result reported in the paper, together with the seven models of the first training round and five CMPNN checkpoints.\nThe complete cross-validation grid of 5,868 configurations per mechanism, on both the original and the corrected labels.\nScreening of 227,263 natural-product structures from the LOTUS frozen snapshot of 13 April 2026, including per-compound mechanism predictions for the 60,117 compounds flagged as potentially nephrotoxic.\nThe analysis code that produced these files.\n\n\nModel selection followed a single pre-specified rule applied identically to all seven mechanisms: the highest mean Matthews correlation coefficient across five stratified cross-validation folds on the training set, with the test set touched exactly once. Six mechanisms met the pre-specified threshold of 0.40 and are reported in the paper; the thrombotic microangiopathy model did not and is included as a documented negative result.\n\nNote on label semantics: a label of 0 does not mean the drug is safe. All 572 drugs are reported nephrotoxicants and none carries 0 across all seven mechanisms; a 0 means no report of that particular mechanism was found in the literature reviewed.\n\nSee README.md for the full file inventory, reproduction instructions, and two caveats that affect exact reproduction (SMOTE neighbour ties across BLAS libraries, and the disagreement between predict() and predict_proba() for the SVM models).",
-      "authors": [
-        "Nguyen, Ngoc Thach",
-        "Pham, Nguyen Vinh",
-        "Huynh, Phan Yen Nhi",
-        "Tran, Ha Mai Tien",
-        "Le, Thi Thanh Tuyen",
-        "Phan, Huy Hoang",
-        "Thai, Khac Minh",
-        "Mai, Quang Minh"
-      ],
-      "doi": "10.5281/zenodo.24384261",
-      "created": "2026-11-20T01:59:27.286275+00:00",
-      "updated": "2026-11-20T01:59:27.582182+00:00",
-      "publication_date": "2026-11-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-20T03:27:18.781606Z",
-  "feed_updated": "2026-12-20T03:27:18.781606Z",
+  "last_checked": "2026-12-20T04:25:58.897292Z",
+  "feed_updated": "2026-12-20T04:25:58.897292Z",
   "published": true,
   "format_revision": 2
 }
