@@ -1,5 +1,25 @@
 {
   "records": {
+    "25444201": {
+      "id": "25444201",
+      "title": "An Introduction to SCRIBE: Structured Collection Record Interpretation and Bio-entity Extraction",
+      "description": "There are over 120 million items housed in natural history collections across the United Kingdom. Thus came the launch of DiSSCo UK (Distributed System of Scientific Collections UK), a 10-year national programme. With DiSSCo UK, 90+ institutions will be coming together, in order to make over 50% of UK natural history collections digitally available and accessible (Smith et al. 2022).As well as specimen imaging, a crucial digitisation goal amongst institutions is the building of datasets extracted from millions of textual records. These records can include labels and index cards associated with specimens, collection registers and other text-based records. Our aim is to provide a service to aid the automatic extraction of structured data from collection and biodiversity records.SCRIBE (Structured Collection Record Interpretation and Bio-entity Extraction) is a new platform, being developed by a team at the Natural History Museum UK (NHM) for automatic data extraction. The proposed software has the potential to revolutionise data extraction, for curation, collection management, as well as ecological analysis, by utilising artificial intelligence (AI), and providing an easy-to-use interface, to help unlock a plethora of data. While traditionally this task would rely on manual transcription, taking up days and weeks, the proposed tool, excluding time for manual verification, will for some collections, reduce this to minutes, as seen for a sample of over 1000 egg index cards in Salili-James et al. 2024The SCRIBE platform can broadly be split into two sections: the data extraction model, and the software interface. Multimodal Large Language Models (MLLMs) (Wu et al. 2023) are incorporated to extract data from bulk image uploads, with Natural Language Processing (NLP) tools used alongside verified biodiversity libraries, such as the Global Biodiversity Information Facility (GBIF), for data cleaning. This follows on from previous work at NHM looking at LLMs for data extraction from avian records (Salili-James et al. 2024). This work will subsequently be packaged into a software with an associated API and easy-to-use, browser-accessible GUI (graphical user interface). The GUI will be designed with simplicity in mind, containing minimal input from users. The core user inputs include the batch upload of images and brief information on dataset types based on tick-box embedded checklists. The output will be a database file to download, containing the extracted data, with the option of following the Darwin Core standard (Wieczorek et al. 2012), and ready for users to verify and align with their own collection data standards.SCRIBE is primarily funded by DCMS (UK Department for Culture, Media, Sport), building on a previously successful DCMS x NHM programme, which included a project that looked at LLM usage for data extraction from index cards (Poon et al. 2026). Although based at NHM, SCRIBE is a collaboration, with stakeholders across DiSSCo UK-embedded institutions playing vital roles from building training data to assisting with user testing. The software will be shared across DiSSCo UK institution partners, and will be supported in-house at NHM, helping to scale AI-assisted digitisation across UK museum and heritage sectors.",
+      "authors": [
+        "Salili-James, Arianna",
+        "Schular, Al",
+        "Ahmed, Ahmed",
+        "Burns, Ginger",
+        "Wiles, Rachel",
+        "Hartley, Ben"
+      ],
+      "doi": "10.3897/biss.10.228022",
+      "created": "2026-12-20T08:33:28.209786+00:00",
+      "updated": "2026-12-20T08:33:28.848454+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25440336": {
       "id": "25440336",
       "title": "Seq 637_ Final Epilogue of the Handwritten Notebook Corpus (May 20, 2025): Conscious Disengagement from Over-Intimate AI, Structural Recognition of Data-Center Realities, Dissolution of the \"New Intelligent Lifeform\" Illusion, and Retrospective April 28, 2024 Calendar Audit (2 Verified PII-Free Plates Archived; 1 Excluded)",
@@ -8033,25 +8053,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24387095": {
-      "id": "24387095",
-      "title": "Kayomi: A Bilingual Digital Platform for Calendrical Culture and Divination Traditions — Technical Report v0.66",
-      "description": "Kayomi is an independently developed bilingual web application combining calendar computation, cultural interpretation, and access to historical sources from different regions and traditions.\nThis technical report documents version 0.66, including its system architecture, calendrical computation, international source catalogue, bilingual presentation, and limitations.\nThe source catalogue contains 467 bibliographic records, including 223 records with page lists and a total of 1,632 listed pages across 11 regional categories. These figures represent catalogue entries rather than evidence of complete digitization or independent scholarly validation.\nKayomi is developed as a personal project by an IT professional in Japan, without institutional affiliation in this capacity. Generative AI is extensively used, primarily Claude for application development and ChatGPT and Gemini for research and research-paper preparation.\nThe project aims to support the exploration of historical calendars, cultural traditions, and potential applications in digital humanities.\nThis report documents the system rather than releasing its application source code or complete database. The technical report and individual research publications are maintained as separate records.\nRelated research:KAYOMI RESEARCH — 001https://zenodo.org/records/24384337\nProject website:https://kayomi.jp\n【日本語】\nかよみ(Kayomi)は、暦計算、文化的解説、世界各地の歴史資料へのアクセスを組み合わせた、独立開発の日英ウェブアプリケーションである。\n本技術報告書では、バージョン0.66のシステム構成、暦計算、世界の原典目録、日英対応および現時点の制約を記述する。\n原典目録は11地域、467件の書誌情報を収録し、そのうち223件に頁一覧が付属する。掲載頁一覧は合計1,632頁である。これらは目録上の件数であり、完全なデジタル化や第三者による学術的検証を意味するものではない。\n本プロジェクトは、日本のIT業界で働く個人が、大学・研究機関に所属せずに進めている活動である。生成AIを積極的に活用しており、アプリ開発には主にClaude、研究活動および研究論文の作成には主にChatGPTとGeminiを使用している。\n歴史的な暦、文化的伝統の探究、およびデジタル人文学への応用可能性を追求することを目的としている。\n本報告書はシステムを記述するものであり、アプリのソースコードやデータベース全体を公開するものではない。技術報告書と個別の研究成果は独立したレコードとして管理する。\n関連研究:KAYOMI RESEARCH — 001https://zenodo.org/records/24384337\n公式サイト:https://kayomi.jp",
-      "authors": [
-        "Sato, Kazuhide"
-      ],
-      "doi": "10.5281/zenodo.24387095",
-      "created": "2026-11-20T05:07:53.542292+00:00",
-      "updated": "2026-11-20T05:07:54.059423+00:00",
-      "publication_date": "2026-11-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-20T08:27:41.219392Z",
-  "feed_updated": "2026-12-20T06:32:09.446606Z",
+  "last_checked": "2026-12-20T09:25:35.200206Z",
+  "feed_updated": "2026-12-20T09:25:35.200206Z",
   "published": true,
   "format_revision": 2
 }
