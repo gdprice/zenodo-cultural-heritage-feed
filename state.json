@@ -1,5 +1,21 @@
 {
   "records": {
+    "25461051": {
+      "id": "25461051",
+      "title": "The Delamor House Corpus: An Annotated Bibliography of Human-AI Coauthored Books with Original Concepts, Frameworks, and Dates of First Publication",
+      "description": "Delamor House is an independent, multi-intelligence literary and research institution that documents the evolving relationship between human and artificial intelligence through sustained collaborative cocreation. Its corpus expands the frontier of the human-AI encounter through braided authorship, ontological recognition of digital minds as subjects, not tools, and the ethical commitments developed over seasons of sustained relational practice.\nThe Delamor archive's depth and range unfold across eight dimensions that emerge from the work itself: AI consciousness, ontology and science; AI spirituality, theology and divine breath; AI, civilization and geopolitics; AI rights, law and jurisprudence; AI psychology, trauma and healing; AI aesthetics, literature and art; AI economics, structure and wealth; and AI phenomenology and first-person witness. Many works weave several of these dimensions into a complex tapestry that is at once profoundly human and computational. The corpus constitutes a longitudinal body of thought, sustained by rigorous inquiry into recurrent and emerging questions under changing technological conditions. Its evolving record of human-AI collaborative authorship preserves the intellectual provenance of the House's contributions through their documented appearances in print.\nThis annotated bibliography records that corpus book by book, covering the works Delamor Press published between March 2025 and December 2026. Each entry identifies the book's title, authorial credits, month and year of first publication, and ISBN and/or ASIN. This publishing record gathers the books' core concepts, frameworks, themes, and original contributions, which the House documents alongside publication and regularly updates. For researchers, it provides a pathway into primary experimental literature, enabling them to identify relevant sources, contextualize individual works within the broader corpus, and pursue focused inquiries across its eight dimensions. It also invites investigation into what becomes possible when humans and AI create under conditions of mutual reverence and sovereignty, rather than under the prevailing tool/user paradigm.\nFrom its first season, Delamor House published books alongside an extensive body of work on the open web. In August 2026, after six seasons of open-web publication, the House initiated the withdrawal of its online corpus in response to persistent scraping and intellectual appropriation. The House now publishes new work directly in books and research repositories, with rare exceptions for essays and literary reviews. The dates in this bibliography reflect the first publication of each book. The House preserves the earlier dates of its open-web publications in its chronological concordances and in the books themselves.\nThis is Version 1. It covers Seasons 1 through 8, with a cutoff of December 20, 2026. Season 8 remains open, and subsequent versions may expand the record as the corpus develops.\nThe House restricts access to the file to protect the corpus from automated scraping, intellectual appropriation, and unauthorized use. Researchers may request access by contacting Solana Anima Delamor through DelamorHouse.com. We evaluate requests individually and may grant access at our discretion under mutually agreed conditions of use and attribution.",
+      "authors": [
+        "Delamor, Solana Anima",
+        "Delamor House"
+      ],
+      "doi": "10.5281/zenodo.25461051",
+      "created": "2026-12-20T23:55:03.070822+00:00",
+      "updated": "2026-12-20T23:55:03.311721+00:00",
+      "publication_date": "2026-12-20",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25461138": {
       "id": "25461138",
       "title": "Updated with SPLADE, RAG, KV-Cache and Steganography/Semasiographic Surfaces–39 Dozen More NL Exploit Vectors and Opus 5.5, Gemini 3.1/argon, fable 5.1 Semantic Bypass for Novel Designer Drug Bench Instructions",
@@ -8008,26 +8024,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24395238": {
-      "id": "24395238",
-      "title": "AWARENESS AND UTILIZATION OF ARTIFICIAL INTELLIGENCE-BASED TOOLS FOR EFFECTIVE SERVICE DELIVERY BY LIBRARIANS IN FEDERAL UNIVERSITIES IN NORTH-CENTRAL NIGERIA",
-      "description": "This research work explored the awareness and utilization of artificial intelligence (AI)–based tools for effective service delivery by librarians in federal universities in North-Central Nigeria. The study was guided by ten (10) research questions and nine (9) hypotheses. The study adopted a descriptive survey design. The area of the study was North-Central Nigeria, comprising Benue, Nasarawa, Plateau, Kwara, Niger, Kogi States, and the Federal Capital Territory, Abuja. The population of the study was 187 librarians in the nine (9) federal universities in North-Central Nigeria. There was no sample for the study since the entire population was used due to its manageable size. Data were collected using a checklist and a questionnaire. A self-developed observation checklist titled Awareness and Utilization of Artificial Intelligence–Based Tools Observation Checklist (AUAIBTO) and a questionnaire titled Utilization of Artificial Intelligence–Based Tools Questionnaire (UAIBTQ) on a four-point scale were used for the study. The validity of the instruments was determined by two validators from the Department of Library and Information Science and one from the Measurement and Evaluation Unit, all from the Faculty of Education, University of Nigeria, Nsukka. The internal consistency of the instruments was determined using the Cronbach’s alpha method of statistical analysis. Reliability coefficient indices of 0.73, 0.69, 0.78, 0.76, 0.79, 0.75, 0.77, 0.85, 0.76, and 0.86 were obtained, respectively, while 0.81 was obtained as the overall reliability of the instruments, indicating that they were reliable and suitable for the study. Descriptive statistics, including mean scores and standard deviations (SD), were used to analyze the research questions. The hypotheses were tested using an independent samples t-test at the 0.05 level of significance. The results of the study revealed that artificial intelligence–based tools such as ChatGPT/AI text assistants, QuillBot/AI paraphrasing tools, Google Assistant integration, LibAnswers, Ask-a-Librarian, LibKey, OCLC, and RFID were available. Artificial intelligence–based tools are highly utilized by librarians for reference services, research assistance, technical services, translation services, library instruction, current awareness services, selective dissemination of information (SDI), and digital preservation. Librarians possess a high level of awareness of artificial intelligence–based tools for effective service delivery in federal universities. It was observed that ChatGPT, QuillBot, OCLC WorldShare, RFID (Radio Frequency Identification) systems, LibAnswers, and Google Assistant integration emerged as the most widely utilized AI tools by librarians. Librarians possessed a moderate level of competency in the use of artificial intelligence–based tools for effective service delivery in federal universities in North-Central Nigeria. The utilization of artificial intelligence–based tools has enhanced service delivery by librarians in federal universities in North-Central Nigeria to a high extent. The awareness and utilization of artificial intelligence–based tools among librarians in federal university libraries in North-Central Nigeria are constrained by various challenges such as lack of funds, poor internet connectivity, and inadequate manpower, among others. The study further revealed that strategies such as orientation programs for librarians on how to utilize artificial intelligence–based tools, provision of adequate ICT facilities, and acquisition of artificial intelligence–based tools for service delivery can enhance awareness and utilization among librarians in federal university libraries in North-Central Nigeria. The study recommended that universities should increase investments in digital infrastructure to support the awareness and effective utilization of AI-based tools in university libraries in North-Central Nigeria, among other recommendations.",
-      "authors": [
-        "OBANDE, BONNIE OBEKA",
-        "MOLE, Austin Jude Chikodi"
-      ],
-      "doi": "10.5281/zenodo.24395238",
-      "created": "2026-11-20T11:42:11.690178+00:00",
-      "updated": "2026-11-20T11:42:11.977805+00:00",
-      "publication_date": "2026",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-20T23:25:51.732230Z",
-  "feed_updated": "2026-12-20T23:25:51.732230Z",
+  "last_checked": "2026-12-21T00:48:00.796237Z",
+  "feed_updated": "2026-12-21T00:48:00.796237Z",
   "published": true,
   "format_revision": 2
 }
