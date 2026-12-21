@@ -1,5 +1,22 @@
 {
   "records": {
+    "25491423": {
+      "id": "25491423",
+      "title": "Library Support for Responsible Use of Generative AI in Student Research: Developing a Practical Service Model",
+      "description": "Generative artificial intelligence (GenAI) tools such as ChatGPT, Copilot, and Gemini have rapidly moved from novelty to routine presence in student research; however, many academic libraries lack a coherent service model for guiding their responsible use. This article synthesizes recent library and information science (LIS) literature on GenAI adoption, academic integrity, and AI-literacy frameworks to identify a persistent gap between high-level institutional guidance and the practical, point-of-need support students require. Drawing on this synthesis, the article proposes a tiered, practice-based service model that positions the academic library as a coordinating hub for responsible GenAI use in student research. The model integrates six interlocking components: foundational AI-literacy instruction, course-embedded teaching, individualized research consultations, policy and disclosure support, tool curation and evaluation, and ongoing assessment. The article discusses staffing, training, and equity considerations for implementation and situates the model within the Association of College and Research Libraries' 2025 AI Competencies for Academic Library Workers. The proposed model offers librarians and library administrators a practical and adaptable framework for translating institutional AI policy into day-to-day service delivery while preserving the library's traditional role in fostering critical evaluation, academic integrity, and equitable access to information.",
+      "authors": [
+        "Praveen Naik",
+        "Dr. Meghansh Gautam",
+        "Dr. Vijay Kumar Gautam"
+      ],
+      "doi": "10.5281/zenodo.25491423",
+      "created": "2026-12-21T13:56:52.817175+00:00",
+      "updated": "2026-12-21T13:56:53.657853+00:00",
+      "publication_date": "2026",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25483136": {
       "id": "25483136",
       "title": "Digital Archives, Open Access, And Innovations in Information Management",
@@ -7996,26 +8013,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24417074": {
-      "id": "24417074",
-      "title": "THE ROLE OF DIGITAL TECHNOLOGIES IN UZBEKISTAN'S HOTEL INDUSTRY",
-      "description": "Digital technologies have become an integral part of hotel operations worldwide, reshaping how hotels manage resources, interact with guests, and compete. This study examines the role of digital technologies in Uzbekistan's hotel industry, focusing on their effects on operational efficiency, customer interaction, service quality, and competitiveness. Based on a review of international and local literature, the paper analyses online booking systems, mobile and selfservice check-in, digital room keys, AI-powered chatbots, personalization tools, and data analytics, and considers their contribution to guest satisfaction and loyalty. The findings indicate that digital solutions reduce waiting times, automate routine tasks, minimize human error, and allow staff to concentrate on high-value guest services. However, adoption remains unchanged: small and medium-sized hotels face high costs, limited digital infrastructure, insufficient staff skills, and data security concerns, while existing national platforms are still poorly integrated. The paper concludes with recommendations, including staff training, stronger data protection, guest personalization, affordable digital solutions and financial support for smaller hotels, regular evaluation of digital tools, and a balance between automation and human interaction.",
-      "authors": [
-        "Ikromova, Odina Ulugbek qizi",
-        "Temirova, Malika Ramozon qizi"
-      ],
-      "doi": "10.5281/zenodo.24417074",
-      "created": "2026-11-21T10:57:18.057432+00:00",
-      "updated": "2026-11-21T10:57:18.296498+00:00",
-      "publication_date": "2026-11-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-21T13:26:31.616658Z",
-  "feed_updated": "2026-12-21T13:26:31.616658Z",
+  "last_checked": "2026-12-21T14:26:36.800616Z",
+  "feed_updated": "2026-12-21T14:26:36.800616Z",
   "published": true,
   "format_revision": 2
 }
