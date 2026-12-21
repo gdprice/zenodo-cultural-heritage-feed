@@ -1,5 +1,50 @@
 {
   "records": {
+    "25483136": {
+      "id": "25483136",
+      "title": "Digital Archives, Open Access, And Innovations in Information Management",
+      "description": "Abstract\nThe rapid growth of digital information has transformed the traditional functions of libraries, archives, and information centres. Digital archives have emerged as important infrastructures for preserving scholarly publications, institutional records, cultural heritage, research data, photographs, manuscripts, audio-visual materials, and other forms of digital knowledge. At the same time, the open-access movement has changed the way scholarly information is created, disseminated, accessed, and reused. Together, digital archives and open access have created new possibilities for democratizing knowledge and strengthening research, teaching, innovation, and lifelong learning. However, these developments also create challenges relating to copyright, metadata quality, digital preservation, interoperability, cybersecurity, authentication, financial sustainability, technological obsolescence, and information literacy.This paper examines the relationship between digital archives, open access, and innovations in information management. It discusses the meaning, characteristics, objectives, components, and significance of digital archives and explains major open-access approaches. It further analyses innovations such as institutional repositories, cloud computing, artificial intelligence, machine learning, optical character recognition, linked data, persistent identifiers, research data management, blockchain, automated metadata generation, and FAIR data principles. The paper argues that the modern library must move beyond the traditional role of information custodian and become an active digital knowledge-management and preservation centre. Effective digital information management requires an integrated approach involving technology, professional expertise, standards, policies, copyright management, user education, and long-term preservation strategies. The paper concludes with recommendations for academic libraries, particularly libraries in developing and rural educational environments, to establish sustainable digital repositories and open-access services.\n ",
+      "authors": [
+        "Satturwar, Sandeep S."
+      ],
+      "doi": "10.5281/zenodo.25483136",
+      "created": "2026-12-21T10:07:05.439746+00:00",
+      "updated": "2026-12-21T10:07:05.715546+00:00",
+      "publication_date": "2026-09-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25482376": {
+      "id": "25482376",
+      "title": "Hydro-conformal-geofm: software and derived benchmark tables",
+      "description": "What's New in v1.6.0\nThis release archives the third-round statistical revision evidence, four independent audit scripts, and eight new regression tests accompanying the manuscript (Model rankings and the cost of reducing upland false alarms in satellite mapping of surface water during floods):\n\nNew Derived Statistical Evidence (results/review3/, 15 files):\n177 Primary Contrasts & 103 Model Intervals (bootstrap_*.csv, 6 files): Spatial-block sufficient statistics (12 blocks in Track A, 33 in Track B) enabling exact replay of archived 2,000-draw results plus revised paired 1,000,000-draw (seed 42) and 250,000-draw (seed 2026) bootstrap resamples with unified two-sided tie-inclusive tail areas and family/suite/all-177 Holm adjustments (80/177 within families; 60/177 within suites; Track B neural vs. tree 18/18 within family and 12/18 across all 44 Track B contrasts).\n328 Additional S6a Contrasts (extra_*.csv, 3 files): Sufficient statistics (including 15-bin signed calibration residuals) for 82 model pairs × 4 metrics with full within-tier stability (328/328) and across-tier agreement (327/328).\nS5b Zero-Penalty Tie Audit (split_ties.csv, 1 file): Flags the 3 exact zero-penalty cases among 330 calibration split pairs as ties rather than relying on legacy non-strict beats_* indicators.\nTable S9 Event Influence & False-Positive Footprints (impact_*.csv*, 5 files including impact_budget_chips.csv.gz): Leave-one-event-out wet-chip FNR net-change shares (event 1111013 accounts for 99.05% of the signed net increase), calibration upland denominators (events 437 & 559 = 97.07%), and 36,000 chip-level records of upland vs. full-map false-positive pixels, affected chips, and within-chip 8-connected components at matched calibration caps.\n\n\nFour New Audit Scripts & Eight Regression Tests:\nscripts/audits/{bootstrap_replay,extra_recheck,impact_recheck,split_ties}.py\ntests/test_{bootstrap_replay,extra_recheck,impact_recheck,split_ties}.py (all 11 repository regression tests passing; 115 Python files py_compile clean).\n\n\n\nNote: Earlier 2,000-draw tables in results/stage1b/, stage2/, and jprs_v2_audits/ are retained for historical replay. Raw satellite imagery, trained checkpoints, full prediction tensors, and manuscript/SI PDFs remain excluded.",
+      "authors": [
+        "Ma, Jingyu"
+      ],
+      "doi": "10.5281/zenodo.25482376",
+      "created": "2026-12-21T09:45:07.505142+00:00",
+      "updated": "2026-12-21T09:45:08.922481+00:00",
+      "publication_date": "2026-12-21",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25481633": {
+      "id": "25481633",
+      "title": "Digitalised Archives and AI: Preserving the Past, Empowering the Future",
+      "description": "Abstract\nIn the present digital age, Artificial Intelligence (AI) and emerging technologies are creating new opportunities for preserving and studying historical records. Archives contain valuable documents that help us understand our past. However, many handwritten records, ancient manuscripts, old photographs, and historical documents are difficult to read, preserve, and access. AI can help address some of these challenges and make historical research easier and more effective. This paper aims to explore the growing role of AI and digital technologies in archival departments and their usefulness for historians and history teachers. To understand the importance of digitisation in preserving historical sources and making them easily accessible. It examines the role of Artificial Intelligence in historical research and teaching. It identifies the challenges and limitations of digitisation and AI in preserving historical sources. It aims to explore how traditional historical sources can be preserved with the help of modern technology while maintaining the importance of human knowledge and judgement.",
+      "authors": [
+        "G, Sudha"
+      ],
+      "doi": "10.5281/zenodo.25481633",
+      "created": "2026-12-21T09:29:28.886005+00:00",
+      "updated": "2026-12-21T09:29:30.100779+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25481161": {
       "id": "25481161",
       "title": "The Duration of Dependence: Artificial Intelligence and the Work That Remains in Reserve",
@@ -87,6 +132,21 @@
       "created": "2026-12-21T09:00:15.737305+00:00",
       "updated": "2026-12-21T09:00:16.001179+00:00",
       "publication_date": "2026-09-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25159507": {
+      "id": "25159507",
+      "title": "THE POSSIBLE: The Fundamental Equation of Physical Realization under CONDITION",
+      "description": "THE POSSIBLE presents a theoretical mathematical framework for physical realization under CONDITION, developed around the Fundamental Equation of variational scalar dynamics.\nThis scientific monograph addresses stationary structures, energy balance, structural stability, nuclear and electronic realization, periodic organization, molecular systems, gravitation, cosmology, thermodynamics, antimatter and quantum entanglement.\nThe work integrates analytical derivations, numerical realizations, graphical representations and observable comparisons under explicitly defined mathematical and physical conditions.\nIts foundational purpose is to complement knowledge in the service of humanity, promoting responsible technological development and scientific dissemination in harmony with society\nThe original scientific intuition and conceptual foundations originate with the author. ChatGPT provided mathematical, computational, graphical and editorial assistance under the author’s direction, including manuscript drafting and selected translations.\nDECLARATION OF AUTHORIZATION FOR SCIENTIFIC USE THROUGH ARTIFICIAL INTELLIGENCE\nWilson Arango Giraldo — December 21, 2026.\nI, Wilson Arango Giraldo, as the author of THE POSSIBLE and to the extent of the rights I hold, declare my intention to facilitate scientific study of the published work through artificial intelligence (AI) systems, in the service of knowledge and responsible technological development in harmony with society.\n1. Purpose and scope of authorization\nI grant worldwide, royalty-free, non-exclusive authorization to individuals, institutions and research teams to consult, process, interpret and analyze the public English-language edition, version 1.0, of THE POSSIBLE through AI for non-commercial scientific research. This includes using the published Fundamental Equation, formulations, hypotheses and mathematical developments to derive results, perform calculations and simulations, conduct independent evaluations and explore technological possibilities.\n2. Attribution and scientific communication\nOriginal research results may be communicated and published with identification of the source, author and DOI, distinguishing new contributions from the original work and respecting applicable rights. This authorization does not constitute the author’s endorsement of third-party results or recognition of scientific validity without the corresponding evidence.\n3. Reservation of private scientific and technological assets\nThe authorization is limited to the identified public edition. It excludes unpublished manuscripts and developments, unpublished methods and procedures, laboratories, software, source code, libraries, data, designs, prototypes and other private scientific and technological assets. It grants no access to, transfer of, or permission to disclose such materials.\n4. Relationship to the public license and additional uses\nThis declaration supplements the public edition’s CC BY-NC-ND 4.0 license without altering it or restricting uses already permitted by that license or by law. Ownership is not transferred. AI services may be used as tools within the stated scope, without authorizing their providers to reuse the work for other purposes. No specific permission is granted for commercial exploitation of the work, large-scale model training or fine-tuning, or distribution of protected adaptations. Where the rights holder’s permission is required, such uses must be agreed separately.\nDOI: https://doi.org/10.5281/zenodo.25159507\nWilson Arango GiraldoΣ XXI CENTURY — 2026\n \n ",
+      "authors": [
+        "Arango Giraldo, Wilson"
+      ],
+      "doi": "10.5281/zenodo.25159507",
+      "created": "2026-12-21T08:53:27.020368+00:00",
+      "updated": "2026-12-21T09:51:46.575138+00:00",
+      "publication_date": "2026-12-21",
       "rules": [
         "AI and cultural heritage"
       ]
@@ -7952,73 +8012,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24416304": {
-      "id": "24416304",
-      "title": "Software Supply Chain Security in the AI Era",
-      "description": "Abstract: \nThis review and conceptual paper explores the implications of artificial intelligence on the engineering security problem of software supply chains. Modern software applications are distributed as compiled artifacts with a variety of supporting repositories, build services, package registries, external libraries, configuration, and deployment specifications. Code assistants extend this chain with generative outputs, prompts, context, model endpoints, and occasionally model weights or training data. Such inputs may enable faster development and deeper defensive analysis but carry the risk of attacks via insecure suggestions, hallucinated dependencies, package impersonation, poisoned models, and tampered automated reasoning. This paper surveys relevant standards and research on secure software development, cybersecurity supply-chain risk management, software bills of materials, and provenance. ",
-      "authors": [
-        "Pawar, Prathmesh G.",
-        "Ingale, D. G."
-      ],
-      "doi": "10.5281/zenodo.24416304",
-      "created": "2026-11-21T10:19:52.152152+00:00",
-      "updated": "2026-11-21T10:19:52.661303+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24415798": {
-      "id": "24415798",
-      "title": "ARTIFICIAL INTELLIGENCE FOR STRATEGIC EDUCATIONAL MANAGEMENT IN THE PHILIPPINES: OPPORTUNITIES, CHALLENGES, AND FUTURE DIRECTIONS",
-      "description": "",
-      "authors": [
-        "Magcamit, Raoul",
-        "Pilapil, Ryan"
-      ],
-      "doi": "10.5281/zenodo.24415798",
-      "created": "2026-11-21T09:40:13.664982+00:00",
-      "updated": "2026-11-21T09:42:51.230697+00:00",
-      "publication_date": "2026-07-09",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
-    },
-    "24413983": {
-      "id": "24413983",
-      "title": "The AI-Transformed Library: Challenges and Opportunities in the Digital Era",
-      "description": "Abstract\nAI technologies are rapidly adopting and converging the library system into an unprecedented paradigm shift. Modern libraries are fast transforming from mere physical stores of print books and cataloged records to smart knowledge ecosystems powered by data. This paper examines the multi-dimensional implications of AI in the digital era in the library and information field. It systematically reviews the various technological developments and functional possibilities of AI such as automated metadata production, natural language processing for improved information retrieval, predictive collection management and intelligent reference work. At the same time, it challenges the systemic issues that accompany this technological shift, including algorithmic bias, ethical issues, data privacy concerns, technological obsolescence, high deployment costs, and evolving professional roles of librarians. This paper reviews the existing deployment strategies and proposes practical solutions for the integration of AI into the library's infrastructure, taking into account the ethical, open access, and equal information rights of the institution.",
-      "authors": [
-        "Ingle, Varsha D."
-      ],
-      "doi": "10.5281/zenodo.24413983",
-      "created": "2026-11-21T07:32:00.516150+00:00",
-      "updated": "2026-11-21T07:32:00.930444+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24411008": {
-      "id": "24411008",
-      "title": "Smart Public Libraries in the AI Era: Bridging the Knowledge Divide for Sustainable Development in India",
-      "description": "Abstract\nAs India marches toward its vision of Viksit Bharat @2047 (Developed India by 2047), equitable access to knowledge, education, and digital infrastructure stands as a core requirement for national progress. However, a significant gap known as the \"knowledge divide\" persists between urban centers and rural areas, as well as across socio-economic groups. Public libraries, long valued as trusted public institutions, are undergoing a fundamental transformation to address this issue. This paper examines the evolution of public libraries into \"Smart Public Libraries\" through the adoption of Artificial Intelligence (AI), simple voice-based interfaces, Internet of Things (IoT) devices, and localized digital tools. Written in accessible language, this study explains how AI-driven libraries can eliminate literacy and language barriers, foster community learning, preserve Indian Knowledge Systems (IKS), and directly advance key United Nations Sustainable Development Goals (SDGs) particularly SDG 4 (Quality Education), SDG 8 (Decent Work), SDG 10 (Reduced Inequalities), and SDG 11 (Sustainable Communities). The paper also outlines practical solutions to key operational challenges, including funding gaps, internet connectivity issues in rural areas, and staff training, offering a clear roadmap for policymakers, community leaders, and library professionals.",
-      "authors": [
-        "Shekhawat, Vishalsingh Rameshsimgh"
-      ],
-      "doi": "10.5281/zenodo.24411008",
-      "created": "2026-11-21T04:06:53.737856+00:00",
-      "updated": "2026-11-21T04:06:54.426766+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-21T09:28:48.462717Z",
-  "feed_updated": "2026-12-21T09:28:48.462717Z",
+  "last_checked": "2026-12-21T10:25:37.621147Z",
+  "feed_updated": "2026-12-21T10:25:37.621147Z",
   "published": true,
   "format_revision": 2
 }
