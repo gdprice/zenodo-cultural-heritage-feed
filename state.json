@@ -1,5 +1,20 @@
 {
   "records": {
+    "25472267": {
+      "id": "25472267",
+      "title": "Hydro-conformal-geofm: software and derived benchmark tables",
+      "description": "What's New in v1.4.0\nThis release archives the complete local revision evidence, independent CPU verification suite, and regenerated figures accompanying the revised manuscript (Model rankings and the cost of reducing upland false alarms in satellite mapping of surface water during floods):\n\nDerived Revision Evidence (results/revision/ & results/stage1b|stage2/):\ninventory.json & report.json covering all 103 original benchmark variants (86 runs + 17 three-seed ensembles)\nPer-chip evaluation counts and exact EPSG:3857 → EPSG:6933 equal-area cell totals (chips_*.csv.gz)\nExploratory matched LightGBM feature-check refits (feature_checks.csv)\nSpatial train–validation revisit diagnostics (spatial_pairs.csv, fixed_val.csv, spatial_checks.csv)\nSen1Floods11 per-event label/AEF-year audit (a_labels.csv), Kuro Siwo manifest (b_manifest.csv), repeated-calibration and paired diagnostics (thresholds.csv, paired.csv, and stage conformal v2/rotation CSVs)\n\n\nZero-Dependency Verification & Re-Plotting:\nscripts/audits/verify_tables.py --chips (Python 3.10+ stdlib only) and tests/test_revision_tables.py\nscripts/figures/render_revision.py to deterministically regenerate all 12 figures (Fig1–Fig8, FigS1–FigS3, and Graphical_Abstract_JPRS)\n\n\nUpdated Metadata & Licensing Disclosures:\nUpdated README.md, CITATION.cff, pyproject.toml, and source/data license attribution notices.\n\n\n\nNote: Raw satellite imagery, trained model checkpoints, full prediction tensors, and manuscript PDFs remain excluded from this software archive.",
+      "authors": [
+        "Ma, Jingyu"
+      ],
+      "doi": "10.5281/zenodo.25472267",
+      "created": "2026-12-21T05:10:10.534208+00:00",
+      "updated": "2026-12-21T05:10:10.743121+00:00",
+      "publication_date": "2026-12-21",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25461051": {
       "id": "25461051",
       "title": "The Delamor House Corpus: An Annotated Bibliography of Human-AI Coauthored Books with Original Concepts, Frameworks, and Dates of First Publication",
@@ -480,7 +495,7 @@
       ],
       "doi": "10.5281/zenodo.25408071",
       "created": "2026-12-19T06:44:49.567963+00:00",
-      "updated": "2026-12-19T06:44:49.911032+00:00",
+      "updated": "2026-12-21T05:07:19.337714+00:00",
       "publication_date": "2026-10-31",
       "rules": [
         "AI and cultural heritage"
@@ -1845,7 +1860,7 @@
       ],
       "doi": "10.5281/zenodo.25222233",
       "created": "2026-12-15T04:50:41.782925+00:00",
-      "updated": "2026-12-15T04:50:42.114344+00:00",
+      "updated": "2026-12-21T04:47:31.626583+00:00",
       "publication_date": "2026-10-31",
       "rules": [
         "AI and cultural heritage"
@@ -8009,25 +8024,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24398022": {
-      "id": "24398022",
-      "title": "AI-BASED PERSONALIZED BOOK RECOMMENDATION SYSTEM FOR SCHOOL STUDENTS",
-      "description": " In the modern education system, school libraries play an important role in developing students’ knowledge, reading habits, and intellectual abilities. However, students often face difficulties in selecting books that match their individual interests, age, reading levels, and educational needs. Traditional library systems usually provide general book search options and do not always consider the personal preferences of each student. Artificial Intelligence (AI) offers new opportunities to improve library services through intelligent and personalized recommendation systems.",
-      "authors": [
-        "Abduxalilova Dilbarxon Nasirillo qizi"
-      ],
-      "doi": "10.5281/zenodo.24398022",
-      "created": "2026-11-20T13:45:33.847104+00:00",
-      "updated": "2026-11-20T13:45:34.105284+00:00",
-      "publication_date": "2026-11-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-21T04:29:20.438839Z",
-  "feed_updated": "2026-12-21T04:29:20.438839Z",
+  "last_checked": "2026-12-21T05:28:50.941478Z",
+  "feed_updated": "2026-12-21T05:28:50.941478Z",
   "published": true,
   "format_revision": 2
 }
