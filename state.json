@@ -1,5 +1,20 @@
 {
   "records": {
+    "25526867": {
+      "id": "25526867",
+      "title": "PISA + RAG = STEM Reading Inquiry: Teacher Guide (Public Version 1.0)|PISA+RAG=STEM 閱讀探究教師指引(公開版 v1.0)",
+      "description": "This guide presents the classroom design of \"PISA + RAG = STEM Reading Inquiry,\" a reading program for junior high school students designed by Chang-Ching Wu (Albert C. Wu) at Dongxing Junior High School, Hsinchu County, Taiwan. The course applies the NLP-STAR pedagogical workflow to junior high reading instruction. It addresses three problems in students' use of AI and cultivates five literacies of human-AI collaboration: synthesizing and providing information effectively, discerning the causes behind keywords, understanding the credibility of data sources behind generative AI, interpreting AI-generated answers, and cross-checking with peers to reach coordination. The guide includes the course rationale, an eight-step teacher judgment table, warning signs of drift from literacy goals, assessment principles, and a teacher self-check list. Theoretical basis: Wu, C.-C. (2026). From Generative AI Hallucination to Cognitive Verification: The Design and Methodology of the NLP-STAR Pedagogical Workflow. Paper presented at the 17th International Conference on Digital Archives and Digital Humanities (DADH 2026).\n本指引為「PISA+RAG=STEM 閱讀探究」課程的教師操作指引,課程設計者為吳長青(Albert C. Wu),屬新竹縣立東興國中 115 學年度閱讀推廣計畫。本課程為 NLP-STAR 教學工作流在國中閱讀課程的應用,目標在解決學生使用 AI 的三個問題,培養人機協作的五個素養:有效匯整與正確給予資訊、辨別詞彙背後的形成原因、理解資料來源的可信程度、解讀 AI 的答案、與他人交叉比對並協調歧見。指引內容包括課程定位、八步驟教師判斷表、偏離素養目標的警訊、評量原則與教師自我檢核清單。理論依據:吳長青(2026)。從生成式 AI 幻覺到認知驗證:NLP-STAR 教學工作流的設計與方法論。第十七屆數位典藏與數位人文國際研討會(DADH 2026)論文。",
+      "authors": [
+        "Wu, Chang-Ching"
+      ],
+      "doi": "10.5281/zenodo.25526867",
+      "created": "2026-12-22T13:08:34.979183+00:00",
+      "updated": "2026-12-22T13:08:35.236256+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25524856": {
       "id": "25524856",
       "title": "REEVALUATE Newsletter – Issue #9 | Final Issue | December 2026",
@@ -7976,30 +7991,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24487312": {
-      "id": "24487312",
-      "title": "AI literacy and academic engagement in higher education: the mediating role of foreign language anxiety",
-      "description": "The rapid integration of artificial intelligence (AI) in higher education has raised questions about how technological competencies influence student outcomes, particularly in foreign language learning where anxiety significantly affects performance. This study investigated whether foreign language anxiety (FLA) mediates the relationship between AI literacy (AIL) and academic engagement (AE) among 1,052 English as a foreign language (EFL) learners enrolled in foreign language programs at Al-Azhar University, Egypt. Participants completed three validated instruments: the artificial intelligence literacy scale (AILS), the short-form foreign language classroom anxiety scale (S-FLCAS), and the academic engagement scale (AES). Mediation analysis was conducted using PROCESS Model 4 with 5,000 bootstrap iterations to generate bias-corrected confidence intervals (CI). Correlation analyses revealed that AIL positively correlated with AE (r=.31, p<.001) and negatively with FLA (r=-.35, p<.001), while anxiety demonstrated a significant negative correlation with engagement (r=-.21, p<.001). Mediation analysis confirmed that FLA partially mediated the AIL –engagement relationship, with the indirect effect accounting for 12.2% of the total effect and the direct effect comprising the remaining 87.8%. These findings indicate that AIL enhances AE both directly and indirectly through anxiety reduction, suggesting that institutions should develop comprehensive AIL programs that address both technical skills and the affective dimensions of technology integration in language learning contexts.",
-      "authors": [
-        "Ibrahim, Ashraf Ragab",
-        "Nasreldeen, Mohamed Megahed",
-        "Yakout, Hesham Hussein",
-        "Elsied, Hanan Mohamed",
-        "Eltawela, Mohammed Saad",
-        "Nemt-allah, Mohamed Ali"
-      ],
-      "doi": "10.11591/ijere.v15i4.38082",
-      "created": "2026-11-24T01:40:43.728692+00:00",
-      "updated": "2026-11-24T01:40:44.075472+00:00",
-      "publication_date": "2026-08-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T12:30:32.654194Z",
-  "feed_updated": "2026-12-22T12:30:32.654194Z",
+  "last_checked": "2026-12-22T13:26:28.986504Z",
+  "feed_updated": "2026-12-22T13:26:28.986504Z",
   "published": true,
   "format_revision": 2
 }
