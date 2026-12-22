@@ -1,5 +1,40 @@
 {
   "records": {
+    "25509230": {
+      "id": "25509230",
+      "title": "Decoding Historical Texts: Integrating AI Optical Character Recognition (OCR) and Translation into Augmented Reality Archival Study",
+      "description": "This study examined the integration of Artificial Intelligence (AI)-based Optical Character Recognition (OCR), machine translation, and Augmented Reality (AR) in improving the accessibility, interpretation, and preservation of historical archival documents. Using a literature-based and document-based research methodology, the study reviewed existing academic publications, digital archival records, institutional reports, and technological documentation concerning historical text recognition, automated translation, and immersive digital heritage applications. The study identified recurring challenges in historical document interpretation, including deteriorating physical materials, faded handwriting, outdated vocabulary, linguistic barriers, and limited accessibility to original archival sources. The reviewed literature demonstrated that AI-powered OCR and Handwritten Text Recognition (HTR) can facilitate the conversion of historical documents into searchable digital text, while machine translation can support multilingual interpretation. Furthermore, AR offers opportunities to present translated archival content alongside original historical documents through interactive digital environments. The study established that integrating these technologies provides a promising approach to strengthening archival research, historical education, and cultural heritage accessibility. Nevertheless, accuracy, historical context, translation reliability, digital preservation, and the authenticity of archival materials remain important considerations. Overall, the study concluded that combining AI-based text recognition, translation, and AR can contribute to a more accessible, interactive, and sustainable approach to historical archival study.",
+      "authors": [
+        "Lee Bih Ni"
+      ],
+      "doi": "10.5281/zenodo.25509230",
+      "created": "2026-12-22T01:09:34.305256+00:00",
+      "updated": "2026-12-22T01:09:35.631009+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25508787": {
+      "id": "25508787",
+      "title": "THE EFFECT OF PERCEIVED VALUE AND SERVICE QUALITY ON CUSTOMER LOYALTY THROUGH CUSTOMER SATISFACTION  AS AN INTERVENING VARIABLE ON MOUNT DRINK BRAND  MINERAL WATER PRODUCTS IN BIREUEN DISTRICT",
+      "description": "This study aims to examine the role of customer satisfaction in mediating the influence of perceived value and service quality on customer loyalty in Mount Drink brand mineral water products in Bireuen Regency. All variables in this study were measured using a Likert scale, where the data used in this study was primary data obtained by distributing questionnaires to 300 respondents who had bought or consumed Bottled Water of the Mount Drink brand in Bireuen Regency. The data analysis technique used is path analysis using WarpPLS version 7.0 software. The results of the study show that perceived value and service quality have a positive and significant effect on customer satisfaction of Mount Drink brand Mineral Water in Bireuen Regency. Then, perceived value, service quality, and customer satisfaction have a positive and significant effect on customer loyalty of Mount Drink brand mineral water products in Bireuen Regency. Based on the path analysis, the results were obtained that customer satisfaction was able to mediate the influence of perceived value and service quality on customer loyalty of Mount Drink brand mineral water products in Bireuen Regency.",
+      "authors": [
+        "Dirra Vachira",
+        "Jullimursyida",
+        "Naufal Bachri",
+        "Nurainun",
+        "Ikramuddin",
+        "Heriyana"
+      ],
+      "doi": "10.5281/zenodo.25508787",
+      "created": "2026-12-22T00:41:39.152991+00:00",
+      "updated": "2026-12-22T00:41:39.394369+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25505176": {
       "id": "25505176",
       "title": "GTG-DC2-R2: A Relativistic Geometric Theory of Gravity and Spacetime Deformation — One Physical Metric for Baryons and Light, General Relativity, MOND and AQUAL Limits, RAR–BTFR and Gravitational Lensing Predictions without Dark Matter or Dark Energy",
@@ -7977,46 +8012,10 @@
       "rules": [
         "Responsible AI policy and practice"
       ]
-    },
-    "24411727": {
-      "id": "24411727",
-      "title": "PlantEssentialGenePredictor v1.3.0 model reproducibility package",
-      "description": "Minimal reproducibility package for eight Arabidopsis and rice feature-profile models. The record contains two archives: (1) processed gene-ID labels with fixed train/validation/test splits, frozen 6,751-feature matrices, feature schemas, eight fitted model weights and training code; (2) raw sequence, GO, PPI, genome annotation, domain and expression inputs with processing and feature extraction code. SHA256SUMS.tsv provides checksums.Prediction/evaluation outputs, analysis products, website source and manuscript/proposal materials are excluded. Protein language model checkpoints are not bundled; included scripts identify upstream retrieval. The frozen matrices permit direct reproduction of model fitting.",
-      "authors": [
-        "Tian, Lu-Yao",
-        "Qiu, Ying",
-        "Lei, Lu",
-        "Guo, Peng",
-        "Ye, Yuan-Nong"
-      ],
-      "doi": "10.5281/zenodo.24411727",
-      "created": "2026-11-22T06:31:26.352902+00:00",
-      "updated": "2026-11-22T06:31:26.770437+00:00",
-      "publication_date": "2026-11-22",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24434185": {
-      "id": "24434185",
-      "title": "Who decides and who benefits: Digitised cultural heritage in the age of AI, data spaces and virtual worlds",
-      "description": "Joint position paper of the three Horizon Europe projects funded under topic HORIZON-CL2-2023-HERITAGE-01-03, \"Re-visiting the digitisation of cultural heritage: What, how and why?\": DIGICHer (GA 101132481), REEVALUATE (GA 101132389) and IMPULSE (GA 101132704).\nThe paper draws on evidence the projects have collected since 2024. It considers how heritage institutions, communities and their partners can support responsible digitisation and creative reuse in the age of AI and virtual worlds. Its central message is that responsible reuse depends on connected decisions throughout the collection lifecycle, on who takes those decisions and on who benefits from reuse, supported by interoperable information, institutional skills and sustained resources.\nThe paper sets out 13 recommendations in four blocks: A. Rights and conditions of reuse, B. Interoperable information and infrastructure, C. Reuse in AI and creative work, and D. Institutional capacity and funding. They are addressed to the European Commission, funders, Member States and heritage institutions.",
-      "authors": [
-        "Mačiulienė, Monika",
-        "Rendina, Marco",
-        "Żegleń, Żaneta"
-      ],
-      "doi": "10.5281/zenodo.24434185",
-      "created": "2026-11-22T06:05:15.455491+00:00",
-      "updated": "2026-11-22T06:05:15.811210+00:00",
-      "publication_date": "2026-11-22",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T00:40:45.514033Z",
-  "feed_updated": "2026-12-21T23:25:41.631400Z",
+  "last_checked": "2026-12-22T01:26:07.650721Z",
+  "feed_updated": "2026-12-22T01:26:07.650721Z",
   "published": true,
   "format_revision": 2
 }
