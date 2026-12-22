@@ -1,5 +1,53 @@
 {
   "records": {
+    "25542503": {
+      "id": "25542503",
+      "title": "PROSPECTS FOR USING ARTIFICIAL INTELLIGENCE TO SUPPORT MANAGEMENT DECISIONS IN TOURISM ENTERPRISES",
+      "description": "Maqolada turizm korxonasi qaysi mijoz bilan qayta bog'lanish maqsadga muvofiqligini sun'iy intellekt yordamida qanday aniqlashi mumkinligi o'rganildi. Portugaliyadagi ikki mehmonxonada qayd etilgan 12 198 ta bron bo'yicha e'lon qilingan ma'lumotlar tahlil qilindi. Guruhlar o'rtasida bekor qilingan bronlar ulushi bo'yicha statistik ahamiyatli farq aniqlanmadi. O'zbekiston uchun shartli misolda 10 000 so'mlik qo'ng'iroq o'zini oqlashi uchun bronni bekor qilish ehtimoli xonani qayta sotish imkoniga qarab 2,5 dan 10 foiz bandigacha pasayishi kerak. Mahalliy korxonalar uchun sinov tartibi taklif etildi.",
+      "authors": [
+        "Buriyev, Elbek Akbarovich"
+      ],
+      "doi": "10.5281/zenodo.25542503",
+      "created": "2026-12-22T20:14:15.949187+00:00",
+      "updated": "2026-12-22T20:14:16.348888+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25542474": {
+      "id": "25542474",
+      "title": "USING ARTIFICIAL INTELLIGENCE TO CREATE INTERACTIVE CONTENT ABOUT TOURIST ATTRACTIONS",
+      "description": "Maqolada turistik obyekt haqidagi ma'lumotlar turli tillarda bir-biridan farq qilganda sun'iy intellekt asosidagi raqamli gid sayyohlar savollariga qanday javob berishi mumkinligi o'rganildi. Samarqanddagi Sherdor madrasasiga oid sakkizta savolning yettitasiga inglizcha, oltitasiga o'zbekcha, uchtasiga esa ruscha matndan javob topildi. Tekshirilgan matn parchalarini tarjima qilish orqali yetishmayotgan beshta javobni qo'shish mumkin. Uchala sahifada ham kun davomida majmuaga soat nechagacha kirish mumkinligi ko'rsatilmagan. Taklif etilgan gid javob manbasini ko'rsatadi, rivoyatni tarixiy dalildan ajratadi va zarur hollarda sayyohni majmua xodimiga yo'naltiradi.",
+      "authors": [
+        "Bakhritdinova, Mukhlisa"
+      ],
+      "doi": "10.5281/zenodo.25542474",
+      "created": "2026-12-22T20:13:34.696554+00:00",
+      "updated": "2026-12-22T20:13:35.174314+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25541702": {
+      "id": "25541702",
+      "title": "Reproduction code for \"When Can Delayed Labels Certify Lower Loss in Selective Prediction?\"",
+      "description": "Python code and derived results for six public tasks. The software reconstructs fixed and refitted release decisions with delayed labels, computes worst-case loss bounds and query budgets, and checks joint parameter constraints by interval arithmetic. It includes an offline verification path and scripts to rebuild the results from separately acquired public archives. No original input rows, fitted model caches or row-level trace are included.\nThis work was supported by MMU-TM R&D, Malaysia, under project RDTC/241132.",
+      "authors": [
+        "Zhao, Gezhi",
+        "Tan, Yi-Fei",
+        "Abdul Karim, Hezerul Bin",
+        "Chia, Ching King"
+      ],
+      "doi": "10.5281/zenodo.25541702",
+      "created": "2026-12-22T19:50:01.177780+00:00",
+      "updated": "2026-12-22T19:50:01.670902+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25540248": {
       "id": "25540248",
       "title": "Le problème à cinq corps de la scolarité : comment les exigences liées aux devoirs et à l'évaluation circulent entre autorités nationales d'éducation, écoles, enseignants, parents et élèves",
@@ -7920,65 +7968,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24514620": {
-      "id": "24514620",
-      "title": "VAN REGULA TEMPLI TOT REGULA UNIVERSALIS TEMPLARIORUM Historische transpositie, mensenrechten en erfgoedethiek als grondslag voor een universele regel van de moderne Tempelier FROM REGULA TEMPLI TO REGULA UNIVERSALIS TEMPLARIORUM Historical transposition, human rights and heritage ethics as foundations for a universal rule of the modern Templar VON DER REGULA TEMPLI ZUR REGULA UNIVERSALIS TEMPLARIORUM Historische Transposition, Menschenrechte und Kulturerbeethik als Grundlagen einer universellen Regel für den modernen Templer",
-      "description": "Samenvatting\nDeze studie ontwikkelt een methodisch en toetsbaar model voor de omzetting van de historische Regula Templi in een hedendaagse universele Tempeliersregel. De kernthese luidt dat continuïteit niet moet worden gezocht in letterlijke navolging van middeleeuwse instituties, maar in een controleerbare transpositie van functies: gehoorzaamheid wordt gewetensvolle discipline; bescherming wordt vreedzame en professionele safeguarding; armoede en soberheid worden anti-corruptie en matiging; kapittel en raad worden participatief bestuur; broederlijke correctie wordt proportionele en procedureel rechtvaardige tucht; zorg voor zieken, armen en zwakken wordt een brede opdracht tot menselijke waardigheid en maatschappelijke dienst. De studie onderscheidt expliciet historische bronclaims, moderne normatieve keuzes en hedendaagse erfgoedclaims en formuleert daarvoor een bewijs- en transpositiematrix. De historische Regula Templi vormt de eerste normatieve laag. Het VN-Handvest, de Universele Verklaring van de Rechten van de Mens, IVBPR/ICCPR en IVESCR/ICESCR vormen een moderne grenslaag. UNESCO-instrumenten van 2003, 2005, 2015 en 2021 leveren aanvullende criteria voor levend erfgoed, culturele diversiteit, documentzorg, digitale verantwoordelijkheid en menselijke controle. Het Faro-kader en de kritische erfgoedstudies worden aanvullend gebruikt om het onderscheid tussen een erfgoedgemeenschap en een beweerde juridische afstamming te preciseren. Op basis daarvan wordt een Regula Universalis Templariorum van tachtig artikelen voorgesteld. Het model produceert geen UNESCO-erkenning, maar kan functioneren als ethisch, governance- en documentatiekader voor organisaties die hun hedendaagse ridderlijke traditie controleerbaar, mensenrechtencompatibel en historisch eerlijk willen onderzoeken en doorgeven.\nKernwoorden: Regula Templi; Tempeliers; neotemplarisme; ridderethiek; mensenrechten; UNESCO; immaterieel cultureel erfgoed; erfgoedgemeenschap; safeguarding; deontologie; governance; artificiële intelligentie; OSMTH.MM.\n ",
-      "authors": [
-        "De Schepper",
-        "De Schepper"
-      ],
-      "doi": "10.5281/zenodo.24514620",
-      "created": "2026-11-24T21:01:04.001282+00:00",
-      "updated": "2026-11-24T21:01:04.575078+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24492666": {
-      "id": "24492666",
-      "title": "RiskNet: A large-scale dataset of AI risk incidents from multilingual news with event alignment and multidimensional annotations",
-      "description": "RiskNet v1.2 is a large-scale dataset of artificial intelligence risk incidents constructed from English- and Chinese-language news and public AI incident resources. It organizes reports into incident-centred records and provides structured annotations for studying AI-related harms, failures, misuse, and societal risks.\nThe release contains\n\n774,814 AI-risk-related report records, including 407,756 English-language and 367,058 Chinese-language records\n264,776 model-estimated report–incident links and 69,700 aligned incident clusters\nMultidimensional classification predictions for all 69,700 clusters, including 96,276 domain label assignments\nA 2,000-record human-labelled benchmark for risk identification and event screening, an English incident-alignment benchmark with 5,998 reports across 1,742 reference incidents, and a manually reviewed Chinese benchmark with 1,283 reports across 185 reference incidents\nEnglish five-fold assignments, alignment evaluation outputs, data dictionaries, provenance mappings, and version documentation\n\nThe construction pipeline combines candidate filtering, large language model screening and structured extraction, dual-view semantic retrieval, pairwise incident matching, complete-link clustering, and taxonomy-guided classification. Incident alignment was evaluated using incident-level five-fold cross-validation on the English benchmark and manual review of the Chinese benchmark. Full-corpus classification labels are predictions from a fine-tuned Qwen3-32B model. The benchmark reference labels are provided separately.\nSource access and licence. RiskNet v1.2 excludes original third-party news text and provides source URLs and citation metadata where available. Re-running steps that require article text depends on obtaining the articles directly from their publishers or data providers, subject to source availability and access terms. CC BY 4.0 applies to RiskNet-generated derived data for which the authors hold the necessary rights. See SOURCE_LICENSES.md for source provenance and licence scope.\nFiles. The report records are distributed in two independently extractable archives, reports-01.zip and reports-02.zip, with 387,407 records each. The README explains how to combine the extracted JSONL files in order.",
-      "authors": [
-        "Zhang, Leihan",
-        "Ye, Weicheng",
-        "Ma, Xianlong",
-        "Liu, Haochuan",
-        "Li, Yang",
-        "Zhang, Qianyu",
-        "Chen, Jinliang",
-        "Yan, Qiang"
-      ],
-      "doi": "10.5281/zenodo.24492666",
-      "created": "2026-11-24T15:26:23.076879+00:00",
-      "updated": "2026-11-24T15:26:23.982020+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24500845": {
-      "id": "24500845",
-      "title": "Social Sustainability, Capacity Building, and the Adaptation of Information, Records, and Archives Management (IRAM) Professionals to Generative AI in the Public Sector",
-      "description": "This presentation was delivered on 10 November 2026 at the International Conference on the Implementation of Large Language Models (LLMs) in the Public Sector: Issues of Ethical Governance and Sustainability. The conference ran from 9 to 11 November 2026 at Sorbonne University Abu Dhabi (SUAD), Al Reem Island, Abu Dhabi, United Arab Emirates. The paper was presented in Session 4, \"Technical Issues, Capacity Building and Professional Adaptation in the AI Era.\"\nMuch of the discussion about generative AI (GenAI) in public sector records management concerns the reliability, authenticity and governance of the records themselves. This presentation looks instead at the Information, Records and Archives Management (IRAM) professionals who verify, contextualise and oversee AI-generated outputs. It draws on social sustainability theory, specifically its dimensions of equity and safety, and on capacity building theory, and it links its analysis to Sustainable Development Goals 4, 8, 10 and 16. It reports preliminary findings from a survey of 72 public sector IRAM professionals, 75% of whom work in Sub-Saharan Africa. The survey asked how these professionals use GenAI, what this means for social sustainability, and what capacity-building needs follow. The presentation argues that investing in the social sustainability of the IRAM workforce is a basic condition for trustworthy public sector AI.\nThis presentation was produced under the research project \"Sustainability and LLMs Implementation in the Public Sector: Concepts, Measurements and Piloting Tool,\"  a collaborative initiative between ArchiLab at the Geneva School of Business Administration (HEG-Genève), and SAFIR: Sorbonne Abu Dhabi for Innovation and Research Institute at Sorbonne University Abu Dhabi. A project funded through the Internal Research Excellence Grant (IREG) and led by Dr. Proscovia Svärd, Dr. Yann Rodier, and Prof. Dr. Basma Makhlouf Shabou. This presentation partly addresses the main project’s research objective: “What are the social implications where there is lack of sustainability?” specifically by examining the equity and safety concerns, as well as the capacity-building needs, of IRAM professionals in the public sector.",
-      "authors": [
-        "Shonhe, Liah",
-        "Mutsagondo, Samson",
-        "Chaterera-Zambuko, Forget"
-      ],
-      "doi": "10.5281/zenodo.24500845",
-      "created": "2026-11-24T13:17:52.623431+00:00",
-      "updated": "2026-11-24T13:30:16.981691+00:00",
-      "publication_date": "2026-11-10",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T19:26:44.177078Z",
-  "feed_updated": "2026-12-22T19:26:44.177078Z",
+  "last_checked": "2026-12-22T20:25:52.137072Z",
+  "feed_updated": "2026-12-22T20:25:52.137072Z",
   "published": true,
   "format_revision": 2
 }
