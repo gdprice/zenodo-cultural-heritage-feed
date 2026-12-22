@@ -1,5 +1,37 @@
 {
   "records": {
+    "25519568": {
+      "id": "25519568",
+      "title": "Intelligent Academic Library Services: A Framework for Resilient Access, Responsible AI, and User-Centred Knowledge Support",
+      "description": "Academic libraries are increasingly being required to enable seamless access to knowledge across print collections, electronic resources with licences, institutional repositories, learning platforms, and the new AI tools. However, simply because digital services are expanding does not mean that access to those services is equitable, that they are trustworthy, that they respect privacy and that they can be continuously used. This conceptual paper outlines a practical user-centered service coordination framework, Resilient and Responsible Library Service Framework (R2LSF), for coordinating user needs, collection availability, digital infrastructure and ethical governance. The framework focuses on five interdependent capabilities: demand-aware service planning, unified discovery and access, responsible AI-assisted service, privacy-based security, and ongoing service evaluation. R2LSF does not view technology as a solution in itself, but rather sees the role of the librarian, institutional policy, and user education as integral parts of the design of the service. The paper provides a roadmap for progressive rollout, identifies action-oriented metrics and governance protections against algorithmic inaccuracies, accessibility issues, vendor reliance, and unsuitable monitoring. The framework is a concept and needs to be tested in pilot institutions to prove its effectiveness. Provides academic libraries with a structured framework for enhancing reliability and user experience and retaining professional accountability. \nKeywords: Academic libraries, responsible artificial intelligence, digital access, service resilience, user experience, privacy, library management",
+      "authors": [
+        "Chore, Nitesh Vasantrao"
+      ],
+      "doi": "10.5281/zenodo.25519568",
+      "created": "2026-12-22T08:53:10.073732+00:00",
+      "updated": "2026-12-22T08:53:10.843495+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
+    "25518925": {
+      "id": "25518925",
+      "title": "Role of Artificial Intelligence Skills among Librarians for Professional Identity and Job Satisfaction in the Management Institutes of Bangalore",
+      "description": "Purpose. Artificial intelligence (AI) is changing the work of academic librarians, but little is known about how librarians’ AI skills relate to their sense of professional identity and their job satisfaction. This paper builds a framework for studying these links among librarians in the management institutes of Bangalore.Design/methodology/approach. The paper reviews recent studies on AI in libraries, librarians’ AI literacy, professional identity and job satisfaction. From this review it develops a conceptual model, six testable hypotheses and a survey design using established measurement scales.Findings. Recent surveys show a readiness gap: many librarians see value in AI but lack confidence and training to use it. Studies of professional identity show that librarians accept AI more readily when it supports, rather than replaces, their judgement. The proposed model treats AI skills as a driver of professional identity, which in turn is expected to shape job satisfaction. Institutional support is proposed as a condition that strengthens these links.Originality/value. Few studies combine AI skills, professional identity and job satisfaction in one model, and none appears to focus on management institute libraries in India. The paper offers a ready-to-test framework for this setting and practical guidance for library leaders planning AI training.",
+      "authors": [
+        "Mr. Umesh P",
+        "Dr. Vasanthakumar M"
+      ],
+      "doi": "10.5281/zenodo.25518925",
+      "created": "2026-12-22T08:31:12.318487+00:00",
+      "updated": "2026-12-22T08:31:12.698582+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25482633": {
       "id": "25482633",
       "title": "RadiologyConsultAI – Full Fusion V6: Humerus Fracture Detection and Anatomical Localization in Radiographs Using Deep Learning and Model Fusion",
@@ -9,7 +41,7 @@
       ],
       "doi": "10.5281/zenodo.25482633",
       "created": "2026-12-22T08:26:34.728939+00:00",
-      "updated": "2026-12-22T08:26:35.290190+00:00",
+      "updated": "2026-12-22T08:30:02.295697+00:00",
       "publication_date": "2026-12-21",
       "rules": [
         "AI and cultural heritage"
@@ -7966,45 +7998,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24466191": {
-      "id": "24466191",
-      "title": "Methodology of Creative Transformation: The Case of the AI-Created Anime Video \"ARIA\"",
-      "description": "This paper explores the application of Generative Artificial Intelligence (AI) in creative transformation, specifically focusing on the creation of an AI-generated anime video titled 'ARIA'. The work emphasizes the integration of cultural authenticity with technological advancements in visual art. Key concepts guiding this study include creative transformation, AI anime creation, cultural authenticity, and technological integration in visual arts. Submitted for consideration at the conference 'Artificial Intelligence in the Age of Transformation: Opportunities and Challenges,' this work stems from expertise in Information Security and the cultural initiative 'Project Ertan Iliyaz & Friends'. The paper, titled 'Methodology of Creative Transformation: The Case of AI-Created Anime,' documents the creative process of transforming cultural concepts from Kosovo into artistic products by integrating AI tools such as Midjourney, Glam Lab, and CapCut. It aims to provide a reference model for artists seeking to merge cultural traditions with modern technology. This practical study analyzes the creative production process of the first official anime video 'ARIA' utilizing AI tools. Through a three-phase approach involving conceptualization with, refinement with Glam Lab, and editing with CapCut, it demonstrates how transformative technology can synthesize cultural elements from Kosovo into modern visual art forms. Particular focus is placed on the challenge of preserving cultural authenticity during the automated generation process. The study proposes innovative solutions for incorporating traditional motifs within digital environments. The results indicate that combining Generative Adversarial Network (GAN) algorithms (or similar generative techniques employed by the tools) with manual artistic video inputs can create works that retain a significant percentage (quantified as 78% in the initial abstract) of the original cultural characteristics while achieving substantial reductions in production time (quantified as 92% in the initial abstract). The study concludes by proposing a reference model for AI-driven creativity, enabling the integration of transformative technology into cultural processes without compromising artistic identity.Published in: Book of Proceedings: International Conference Artificial Intelligence (AI) in the Age of Transformation: Opportunities and Challenges, AAB College, Prishtina.",
-      "authors": [
-        "Iliyaz, Ertan"
-      ],
-      "doi": "10.5281/zenodo.24466191",
-      "created": "2026-11-23T13:15:55.632307+00:00",
-      "updated": "2026-11-23T13:15:56.000064+00:00",
-      "publication_date": "2025-05-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24428166": {
-      "id": "24428166",
-      "title": "Spartina drone segmentation (Bay of Brest, France): labelled drone image tiles, trained models and code",
-      "description": "This record accompanies the proceeding paper \"Mapping Invasive Spartina alterniflora on Unseen Estuaries from Drone Imagery: Spatial Generalisation of Semantic Segmentation Models (Bay of Brest, France)\", presented at the 6th International Electronic Conference on Remote Sensing (ECRS 2026). It provides the labelled tile dataset, the trained models and the processing code used in that study, so that the results can be reproduced and the models reused on new drone flights.\n1. Labelled tile dataset\nThe dataset contains 9193 tiles of 512 × 512 pixels at a ground sampling distance of 3 cm, cut from drone orthophotos of five campaigns in estuarine salt marshes of the Bay of Brest (Brittany, France). All flights were made at low tide. The orthophotos were resampled to a common 3 cm grid (pixel averaging when the native pixel was finer, bilinear interpolation otherwise).\nCampaign (date; orthophoto pixel size; sensor; tiles; share of labelled pixels as Spartina / other halophytic vegetation / other surfaces):- Le Faou (10 July 2024; 3.25 cm; RGB; 4037 tiles; 10.5 / 16.6 / 72.9 %)- Daoulas (29 April 2025; 2.45 cm; RGB; 2923 tiles; 21.0 / 14.4 / 64.5 %)- Mengleuz (30 April 2025; 2.0 cm; RGB; 506 tiles; 28.8 / 32.8 / 38.4 %)- Pédel (6 June 2026; 3.04 cm; RGB; 665 tiles; 42.0 / 16.6 / 41.4 %)- Pont-Callec (15 July 2026; 2.46 cm; MicaSense Altum-PT multispectral, reduced to an 8 bit RGB composite; 1062 tiles; 9.7 / 5.1 / 85.2 %)\nReference labels were drawn from field surveys and photo-interpretation. Class codes: 1 = Spartina alterniflora, 2 = other halophytic vegetation, 3 = other surfaces (bare mud, channels, structures), 255 = not labelled. The tiles hold 2.2 × 10^9 labelled pixels (92% of the tile area; 16.9% Spartina, 15.4% other halophytic vegetation, 67.6% other surfaces). A tile was kept when at least 5% of its pixels were labelled.\nEach tile is a NumPy .npz file with four arrays: image (RGB, uint8), label (class codes, uint8), dem_rel (surface elevation relative to the median elevation of the tile, float16, NaN where missing) and dem_median (median elevation of the tile, float32). Tiles are grouped in one zip archive per campaign (tiles_<campaign>.zip). Unzip all archives in the same folder: the paths inside match the column tile_file of tile_index.csv.\nAccompanying tables:- tile_index.csv: one row per tile (campaign, site, date, tile position, spatial block, footprint in EPSG:2154 (RGF93 / Lambert-93), pixel counts per class, elevation and image statistics).- folds.csv: split of the tiles into training, validation and test for the four leave-one-site-out folds (held-out sites: Pont-Callec, Pédel, Mengleuz, Daoulas; Le Faou always in training) and for fold 5 (production, all sites). Validation tiles are spatial blocks of 6 × 6 tiles (92 m), separated from training tiles by a one-tile buffer.- labels_clean_shapefiles.zip: cleaned reference polygons, one shapefile per campaign.- fold_blocks.csv / fold_blocks.gpkg, fold_summary.csv, fold_audit.csv, tile_summary.csv, semivariogram.csv: quality control of the tiles and folds.\nFull orthophotos are not included.\n2. Trained models\nPyTorch checkpoints (segmentation_models_pytorch) of the five configurations evaluated in the paper, each for the four leave-one-site-out folds:- models_unet_resnet34_standard.zip: U-Net, ResNet34 encoder, standard augmentation- models_unet_resnet34_strong.zip: U-Net, ResNet34 encoder, strong radiometric augmentation- models_unet_resnet34_rgb_dem_standard.zip: U-Net, ResNet34 encoder, RGB plus relative elevation (4 channels), standard augmentation- models_upernet_convnext_tiny_strong.zip: UPerNet, ConvNeXt-Tiny encoder, strong radiometric augmentation- models_segformer_mit_b2_strong.zip: SegFormer, MiT-B2 encoder, strong radiometric augmentation- models_production_segformer_mit_b2_strong.zip: SegFormer trained on all five campaigns (production model)\nEach run folder holds the checkpoint kept for the best validation score (exponential moving average of the weights, decay 0.999), the configuration file (arguments, settings, normalisation statistics), the training history and curves, and the test metrics with and without batch normalisation adaptation (AdaBN), including the per-tile confusions used for the block bootstrap confidence intervals. Summary tables of the test results are provided as CSV files (test_summary*.csv, test_differences*.csv, adaptation_effect.csv). Checkpoints must be loaded with torch.load(..., weights_only=False); only load files from a source you trust.\n3. Code\nspartina_drone_toolbox.zip contains the Python scripts for label auditing and cleaning, tiling, fold construction, training, test evaluation with block bootstrap intervals and AdaBN, inference on whole orthophotos of any resolution (predict_orthophoto.py) and polygonisation of the class maps. requirements.txt lists the library versions. Parts of the code were written with the assistance of a generative AI tool (Claude, Anthropic) and were reviewed, run and checked by the authors.\nSee README.md for the complete file list and formats.",
-      "authors": [
-        "Le Guillou, Adrien",
-        "Brehier, Manon",
-        "Ammann, Jérôme",
-        "Collin, Antoine",
-        "Dauvergne, Xavier",
-        "Stephan, Pierre"
-      ],
-      "doi": "10.5281/zenodo.24428166",
-      "created": "2026-11-23T12:30:07.480867+00:00",
-      "updated": "2026-11-23T12:30:07.997373+00:00",
-      "publication_date": "2026-11-21",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T08:28:54.718792Z",
-  "feed_updated": "2026-12-22T08:28:54.718792Z",
+  "last_checked": "2026-12-22T09:28:10.393336Z",
+  "feed_updated": "2026-12-22T09:28:10.393336Z",
   "published": true,
   "format_revision": 2
 }
