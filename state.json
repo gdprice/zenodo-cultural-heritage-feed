@@ -1,5 +1,20 @@
 {
   "records": {
+    "25482633": {
+      "id": "25482633",
+      "title": "RadiologyConsultAI – Full Fusion V6: Humerus Fracture Detection and Anatomical Localization in Radiographs Using Deep Learning and Model Fusion",
+      "description": "This research software and associated research artifacts were developed as part of master's research at Vilnius Gediminas Technical University (VILNIUS TECH).\nThe project investigates deep learning methods for humerus fracture detection and anatomical localization in radiographs. The proposed Full Fusion V6 method integrates heterogeneous classification ensembles, object detection, anatomical segmentation, anatomy-guided Grad-CAM localization, and anatomical zone fusion.\nResearch components\n\n\nFracture classification using multiple deep learning architectures.\n\n\nFracture detection using YOLOv8, YOLO11, YOLO26, and Faster R-CNN.\n\n\nAnatomical segmentation of the humerus.\n\n\nExplainable localization using Grad-CAM.\n\n\nMulti-model ensemble optimization and anatomical zone fusion.\n\n\nExperimental evaluation, comparative analysis, and methodological sensitivity analysis.\n\n\nRadiologyConsultAI, an ASP.NET Core and FastAPI research prototype.\n\n\nPrepared research archives\n\n\nSYSTEM.zip — 27 trained model weight files required by the final system.\n\n\nRESEARCH_EXTRA.zip — 75 additional trained model weight files.\n\n\nRUNTIME_EXTRA.zip — supplementary runtime artifacts.\n\n\nDATASETS_TRAINING.zip — training and validation images.\n\n\nDATASETS_TEST.zip — test images and prepared TEST50 images.\n\n\nANNOTATIONS.zip — fracture detection and anatomical segmentation annotations.\n\n\nSCIENTIFIC_RESULTS.zip — scientific tables, figures, results, and generation scripts.\n\n\nREPRODUCTION_SUPPORT.zip — reconstruction manifests, configurations, and reproducibility resources.\n\n\nThe locally prepared archives comprise approximately 13.669 GiB and support the reconstruction of 34 dataset configurations, including seven classification, nineteen detection and anatomical segmentation, and eight test dataset configurations.\nReproducibility\nArchive integrity, SHA256 checksums, dataset reconstruction, selected numerical reproduction procedures, and automated system installation have been verified locally.\nComplete historical retraining, comprehensive functional validation, and independent clinical validation have not been established.\nLicensing and availability\nOriginal project software is intended to be distributed under AGPL-3.0-only. Original scientific materials are intended to be distributed under CC BY 4.0 where the required rights are held.\nThird-party datasets, annotations, pretrained models, and derived model weights remain subject to their applicable licensing conditions. Availability of individual archives is subject to redistribution rights and privacy requirements.\nDisclaimer\nThis project is an academic research prototype. It is not a clinically validated medical device and must not replace professional medical diagnosis.",
+      "authors": [
+        "Smolskij, Tomaš"
+      ],
+      "doi": "10.5281/zenodo.25482633",
+      "created": "2026-12-22T08:26:34.728939+00:00",
+      "updated": "2026-12-22T08:26:35.290190+00:00",
+      "publication_date": "2026-12-21",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25516570": {
       "id": "25516570",
       "title": "Living Heritage and Community-Based Practice: Places, Conservation, Futures",
@@ -7986,25 +8001,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24461628": {
-      "id": "24461628",
-      "title": "QSG Foundations for the GPU Industry - Hardware Roadmap to QSG-Native Chiplets + NO-GO report",
-      "description": "We present a self-contained, falsifiable hardware roadmap for Quantum State Geometry (QSG) built atop existing AI accelerator architectures. QSG models computation as the trajectory of a density-matrix state $\\rho_Q$ across a curved statistical manifold equipped with a metric tensor $g_{ij}$. We isolate three computable geometric invariants---the first Betti number $b_1$, the state purity $\\mathrm{Tr}(\\rho^2)$, and the metric $g_{ij}$---and demonstrate that each corresponds directly to a structural bottleneck in contemporary graphics processing units (GPUs). To resolve these bottlenecks, we propose three specialized functional units: a Density-Matrix Unit (DMU), a Topology Unit (THU), and a Metric Unit (MGU). We structure their deployment across three evidence-gated phases: first as software libraries on NVIDIA Blackwell and AMD Instinct GPUs, second as specialized chiplets on hybrid-bonded packaging with HBM4, and third, contingent on empirical validation, as one of three physical substrates (analog in-memory, topological Majorana, or photonic geodesic). Explicit quantitative benchmarks and falsification criteria are established for every architectural claim. Speculative cosmological sectors of QSG (entangled gravitomagnetic fields $B_{\\mathrm{ent}}$ and $X_{\\mathrm{eff}} = -1$) are strictly excluded from the hardware roadmap and retained solely as astrophysical falsifiers.\nNO-GO report:\nQuantum State Geometry (QSG) proposes that the parameter space of a neural network is better treated as a curved Riemannian manifold --- the space of quantum states --- and that hardware should natively compute the geometry of that manifold. The QSG GPU v1 proposal narrows this idea to three computable primitives: (1) the Quantum State Geometry / Fisher metric $g_{ij}$ and natural gradient, (2) purity $\\mathrm{Tr}(\\rho^2)$ and the purity boundary, and (3) Betti numbers $(b_0,b_1,b_2)$ and Betti hardness. This paper reports the Phase 1 falsification of those three primitives on classical hardware (RTX 5060 Ti 16\\,GB + CPU GUDHI). Purity passes (24-step lead, correlation $-0.99$ vs.\\ null $0.02$). Tiled $16\\times16$ natural gradient passes on steps (26 steps vs.\\ 66 for tuned Adam, 3/3 seeds), with wall-clock untested. Betti fails on real checkpoints: $b_1$ is flat ($11 \\to 9$) while loss drops $200\\times$, and the hard task has \\emph{lower} $b_1$ (6) than the easy task (8--9), inverted from prediction. We therefore issue a \\textbf{NO-GO for Full Phase 2 (NGC + PBC + THC)}. Phase 2-lite (NGC + PBC, no THC) is plausible but not approved, pending a wall-clock test. Phase 3 (full QSG GPU + photonic core) is also NO-GO, as it requires Phase 2 to pass. Phase 1 did its job: it stopped a silicon build on a failed signal while preserving the two signals that survived. \n \n \nAuthor Disclaimer All underlying concepts, frameworks, and core research directions are the original work ofthe author. Generative AI tools were used strictly for assistance in manuscript drafting, code generation, and figurepreparation. All theoretical formulations and mathematical proofs included herein are unverified AI-generated draftsshared as preliminary proposals for discussion and community review.Author Disclaimer 2 This document constitutes a computer-architecture roadmap and falsifiable research proposal.Quantitative performance figures represent engineering targets rather than guaranteed specifications. No claim ismade that Quantum State Geometry phenomena beyond the three computable primitives defined in Section 2 havebeen experimentally verified.",
-      "authors": [
-        "Lau, Peter HF"
-      ],
-      "doi": "10.5281/zenodo.24461628",
-      "created": "2026-11-23T10:21:28.711690+00:00",
-      "updated": "2026-11-23T10:21:29.169802+00:00",
-      "publication_date": "2026-11-23",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T07:26:12.313664Z",
-  "feed_updated": "2026-12-22T07:26:12.313664Z",
+  "last_checked": "2026-12-22T08:28:54.718792Z",
+  "feed_updated": "2026-12-22T08:28:54.718792Z",
   "published": true,
   "format_revision": 2
 }
