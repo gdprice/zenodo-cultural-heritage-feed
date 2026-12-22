@@ -1,5 +1,53 @@
 {
   "records": {
+    "25524856": {
+      "id": "25524856",
+      "title": "REEVALUATE Newsletter – Issue #9 | Final Issue | December 2026",
+      "description": "REEVALUATE Newsletter – Issue #9 | Final Issue | December 2026\nThree Years of REEVALUATE: What We Built, What We Learned, and Where to Find It All\nThis ninth and final issue of the REEVALUATE Newsletter looks back at three years of the project: its main achievements, the tools and pilots, the lessons learned, and the resources that stay available after the project ends on 31 December 2026.\nKey highlights include:\n\nMain achievements: a connected framework of digital Enablers and the REEVALUATE Marketplace, three completed pilots, free training resources, policy guidance and open research.\nThree pilots: Fashion & Gaming (MoMu), Olympic Heritage & Music (Olympic Museum of Thessaloniki and Ethnologisches Museum, Staatliche Museen zu Berlin) and Virtual Tourism in Aquileia (Fondazione Aquileia).\nREEVALUATE MOOC: a free, self-paced online course with eight modules, from the decision to digitize to safe creative reuse.\nREEVALUATE Webinar Series: twelve webinars by the project partners on the tools, the pilots, responsible AI and policy.\nLessons learned: five shared lessons on digitization methods, context, participation, trust and institutional capacity.\nPolicy and dissemination: 23 policy recommendations, a joint position paper with DIGICHer and IMPULSE, the Final Event in Aquileia, and conferences across Europe.\nWhere to find it all: the project website, Marketplace, MOOC, webinars, policy work and Zenodo community, and what happens next in 2027.\n\nOriginally published: 22 December 2026, via the REEVALUATE LinkedIn Newsletter.\nOriginal publication: https://www.linkedin.com/pulse/reevaluate-newsletter-issue-9-final-reevaluate-project-3zdjf/\nProject: REEVALUATE – Horizon Europe, Grant Agreement No. 101132389.\nThis project has received funding from the European Union Horizon Research and Innovation programme under grant agreement No 101132389.",
+      "authors": [
+        "Hypertech (Greece)",
+        "Ververidis, Christopher"
+      ],
+      "doi": "10.5281/zenodo.25524856",
+      "created": "2026-12-22T11:53:06.995377+00:00",
+      "updated": "2026-12-22T11:53:07.273900+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
+    "25524777": {
+      "id": "25524777",
+      "title": "The Inheritance of Exclusion: Artificial Intelligence and the First Choice of a Later Participant",
+      "description": "On January 21, 2026, arXiv, the open research archive through which scientists circulate their work before journal publication, changed the conditions under which a researcher could submit a first paper. A qualifying institutional email address, previously sufficient for automatic endorsement, would thereafter require accompanying authorship of a paper already held in the archive. Researchers unable to satisfy both conditions would need an established arXiv author willing to endorse them. Authors who had obtained permission under the earlier requirements retained it. The change followed substantial growth in the volume of material submitted for consideration. arXiv received 9,869 submissions in September 2016, 20,569 in September 2024 and 40,363 in September 2026. Submissions in artificial intelligence grew more than sixfold in two years. In October 2026, arXiv identified AI-assisted writing among the developments contributing to the increasing demands placed upon its moderators.\nThe Inheritance of Exclusion: Artificial Intelligence and the First Choice of a Later Participant examines the conditions under which a decision made by existing participants may legitimately determine the opportunities available to someone who arrives after it. Its governing proposition is that the standing of an inherited requirement depends in considerable part upon whether a later participant can obtain consideration of evidence she is capable of producing independently. An institution may permit a newcomer to demonstrate her qualifications, specify the evidence it will accept and provide a procedure through which she may request admission while leaving every person capable of examining that evidence free to disregard the request. The newcomer can consequently remain excluded without anyone having decided that she should be.\nThe distinction between an established author and a first-time submitter extends beyond their respective publication histories. An author approved under an earlier requirement retains the ability to submit work after that requirement has changed. Through the exercise of an existing permission, she can accumulate the record upon which subsequent permissions may depend. A newcomer encounters the revised requirement before acquiring the opportunity to establish such a record. Where prior participation supplies evidence of qualification for further participation, the decision governing first admission acquires consequences extending across the participant's subsequent career.\nThe paper examines the evidentiary weight of an empty record. A researcher may have no work on arXiv because she has never attempted to submit, because her work has previously been examined and found unsuitable or because she has been unable to obtain the consideration necessary to begin establishing a record. These circumstances can produce the same observable absence while supporting substantially different conclusions about her qualifications. A record of admission contains information about the characteristics of those who entered and the requirements through which they passed. Its silence concerning those who remained outside cannot independently establish what they were capable of contributing.\nDrawing upon the Matrix of Encounter within The Matrix of Human Purpose, the paper compares the position of an author approved before the January 2026 change with that of a researcher seeking admission afterward. The established author brings a recognized history and possesses the means to extend it through her own work. The newcomer may bring a completed paper, the knowledge required to produce it and evidence of its relevance to the field. The remaining condition lies partly under another person's control. A researcher with an institutional affiliation, an established collaborator or a former adviser may satisfy that condition through relationships developed in the ordinary course of her education or employment. An independent researcher may have to obtain the assistance of someone she has never met.\nPersonal endorsement provides a route through which an applicant lacking the requisite publication history can establish her suitability to submit. An eligible endorser may know the applicant or examine the proposed paper to determine whether it belongs in the relevant field. One favorable endorsement is sufficient. Eligibility to endorse depends upon authorship of a specified number of papers submitted within a period extending from three months to five years before the request. No individual author is required to respond. An express refusal is recorded privately between the author and the archive's administrators. From the applicant's position, an unfavorable judgment following examination and the absence of any examination can leave substantially the same evidence of what occurred. An unanswered request supplies neither a reason the applicant can address nor a decision she can challenge.\nThe allocation of responsibility becomes particularly consequential where the qualifications required of established participants themselves expire. An author may retain permission to submit while losing the ability to endorse others as her earlier publications fall outside the qualifying period. Her publication history remains intact, although its authority for that particular purpose has diminished. Through her continuing permission to submit, she can establish a new qualifying record. The newcomer who has yet to obtain endorsement depends upon someone else's qualifying history before she can begin her own. The two participants encounter different conditions for acquiring the same evidence of continuing participation.\nUnited States medical device regulation supplies a comparison in which an earlier admission can also determine the requirements facing a subsequent entrant. Under the Food and Drug Administration's 510(k) pathway, a manufacturer generally establishes substantial equivalence to a legally marketed device serving as a predicate. The arrangement permits prior knowledge of a device's characteristics and risks to inform the examination of later products. A device sufficiently unlike its predecessors may lack a suitable predicate even where its risks can be managed through the safeguards applicable to lower-risk or moderate-risk devices. The De Novo classification process provides a means of presenting evidence concerning the new device itself. Once a request has been accepted for review, responsibility for examining that evidence and communicating a determination rests with the agency.\nThe paper examines 1,709 entries on the FDA's December 2026 list of AI-enabled medical devices, covering decisions through September 30, 2026. Of these, 1,647 carried application numbers associated with the 510(k) pathway, forty with De Novo classification and twenty-two with premarket approval, including four supplements to previously approved devices. Approximately 96.4 percent of the listed entries therefore followed the pathway involving comparison with an existing device. The figures count listed entries rather than distinct devices, and the FDA identifies its list as incomplete. The distribution cannot establish how many prospective applicants abandoned development or declined to submit because they saw no practicable route to authorization. A small proportion of De Novo entries may reflect the difficulty of obtaining admission through that pathway, the prevalence of devices possessing suitable predecessors or some combination of those circumstances.\nThe relationship between two devices for detecting diabetic retinopathy illustrates how the admission of an unprecedented contribution can change the conditions of entry for those who follow. In April 2018, the FDA granted a De Novo request for IDx-DR, a system that examines images of the eye for signs of the disease. In August 2020, the agency cleared EyeArt through the 510(k) pathway, with IDx-DR identified as its predicate. The manufacturer of the earlier device had supplied evidence concerning a product for which no suitable predecessor existed. Through the successful examination of that evidence, it supplied a subsequent manufacturer with a predecessor. The first admission altered the evidentiary conditions governing the next.\nThe comparison between scholarly circulation and medical device regulation concerns the assignment of responsibility for considering an entrant who lacks the ordinarily required history. A scholarly archive and a public regulator possess different purposes, resources and obligations. Personal endorsement involves a preliminary judgment concerning participation in a scientific field. Regulatory examination of a medical device carries responsibilities for patient safety and requires substantially different evidence. Both arrangements nevertheless provide an alternative means of establishing eligibility where the ordinary historical requirement cannot be met. Their important difference concerns what happens after the entrant has assembled the evidence. An established author may choose whether to examine a request. An agency that has accepted a De Novo request for review bears responsibility for deciding it. The applicant's entitlement to an answer leaves the outcome of that examination open.\nThe paper develops four conditions through which the standing of an inherited requirement can be examined. Acquisition concerns whether the entrant can produce the evidence required to establish her qualifications. Consideration concerns whether someone bears responsibility for examining what she produces. Recognition concerns whether favorable evidence can alter her eligibility. Revision concerns whether she possesses a means of questioning the requirement itself. Each condition addresses a separate limitation upon participation. An institution may accept a completed demonstration as sufficient evidence and nevertheless leave the applicant indefinitely dependent upon finding someone willing to examine it. A rotating group of volunteer endorsers, a limited procedure for unanswered requests or scheduled consideration of outstanding applications could assign responsibility for examination while preserving existing standards of scholarly moderation.\nArtificial intelligence changes the relationship between the capacity to produce research and the relationships traditionally associated with its production. The expense of preparing a paper may decline while the expense of obtaining access to an established scholarly community remains substantial. Requirements developed under circumstances in which research was ordinarily conducted within institutions may acquire different consequences as the means of investigation become available to people working independently. The October 2026 introduction of a limit of two submissions per submitter per calendar month illustrates a related distinction. Collaborating authors can distribute responsibility for submission among themselves. A researcher working alone must personally submit every paper she produces. A formally uniform restriction can therefore operate differently according to the relationships available to the participant.\nThe prospective use of artificial intelligence in admission and moderation introduces a further problem. A system trained upon the records of previously admitted participants may learn with considerable accuracy which characteristics have historically accompanied admission. Those records also reflect the conditions under which earlier participants obtained access and the absence of contributions that never received consideration. An automated system designed to identify resemblance to established contributors can preserve the consequences of earlier exclusions while improving its accuracy against historical decisions. The paper proposes directing assistance toward placing a contribution before someone capable of judging it on its merits. Predicting the future importance of an unfamiliar contribution would introduce another difficulty, since much of its value may become apparent only through the work that others undertake after encountering it.\nThis working paper develops a conceptual account of the authority of inherited decisions over the first opportunities of later participants. The comparison draws upon published arXiv requirements, submission statistics, United States medical device regulations and FDA authorization records. It establishes neither the prevalence of unanswered endorsement requests nor the number or quality of contributions that existing arrangements may have prevented from entering circulation. Its distinctive contribution is the separation of permission to seek admission, the capacity to produce qualifying evidence, the institutional responsibility to consider that evidence and the opportunity to question the conditions inherited from earlier participants. A researcher may have completed the work, demonstrated its relevance and satisfied every requirement within her own power while remaining outside because nobody was responsible for reading it. What others might have built upon that work cannot be established from the record of those admitted before her. An old decision keeps its standing by keeping a way in.",
+      "authors": [
+        "Cary, Alexandra"
+      ],
+      "doi": "10.5281/zenodo.25524777",
+      "created": "2026-12-22T11:47:14.107002+00:00",
+      "updated": "2026-12-22T11:47:14.882651+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
+    "25393270": {
+      "id": "25393270",
+      "title": "Challenges For The Adoption Of Artificial Intelligence (AI) Technologies For Information Service Delivery In University Libraries In Jigawa State",
+      "description": "",
+      "authors": [
+        "Sani Yusuf Kazaure; Dr. Ibrahim Idi Ahmad & Hassan Ayuba"
+      ],
+      "doi": "10.5281/zenodo.25393270",
+      "created": "2026-12-22T11:43:52.162931+00:00",
+      "updated": "2026-12-22T11:43:53.494415+00:00",
+      "publication_date": "2026-12-18",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25523240": {
       "id": "25523240",
       "title": "Information Literacy in the Age of Generative AI A Mediation Model for Higher Education Libraries",
@@ -700,7 +748,7 @@
       ],
       "doi": "10.5281/zenodo.25455810",
       "created": "2026-12-20T15:43:43.564602+00:00",
-      "updated": "2026-12-21T12:33:58.015645+00:00",
+      "updated": "2026-12-22T11:51:25.790089+00:00",
       "publication_date": "2026-12-20",
       "rules": [
         "AI and cultural heritage",
@@ -7948,56 +7996,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24479966": {
-      "id": "24479966",
-      "title": "ZAMONAVIY KUTUBXONALARDA SUN'IY INTELLEKT TEXNOLOGIYALARINI JORIY ETISH ISTIQBOLLARI",
-      "description": "Mazkur tezisda axborot-kutubxona muassasalari faoliyatini raqamlashtirish jarayonida sun’iy intellektdan foydalanishning nazariy va amaliy jihatlari tahlil qilinadi. Elektron katalog, bibliografik ma’lumotlarni qayta ishlash, semantik qidiruv, individual tavsiya tizimlari va virtual yordamchilar imkoniyatlari yoritiladi. Shuningdek, sun’iy intellektni inklyuziv kutubxona xizmatlari bilan uyg‘unlashtirish hamda foydalanuvchilarning axborotga teng kirishini ta’minlash masalalari ko‘rib chiqiladi.",
-      "authors": [
-        "Choriyeva Dildora Tursoat qizi",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "doi": "10.5281/zenodo.24479966",
-      "created": "2026-11-23T19:40:59.284724+00:00",
-      "updated": "2026-11-23T19:40:59.634003+00:00",
-      "publication_date": "2026-11-23",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24450380": {
-      "id": "24450380",
-      "title": "MesoHeat-AI: code, outputs and frozen inputs for the station verification of ECMWF AIFS and IFS forecasts of extreme afternoon heat in Mesopotamia, 2024–2026",
-      "description": "Code, released outputs and frozen inputs of MesoHeat-AI, a station-based verification of the ECMWF Artificial Intelligence Forecasting System (AIFS) against the Integrated Forecasting System (IFS) for 12 UTC 2 m temperature and extreme afternoon heat over Iraq and the surrounding Mesopotamian lowlands, May–September 2024–2026.\nThe record holds five zip files. MesoHeat_code.zip holds the analysis code (24 files), the README and the licence. MesoHeat_outputs.zip holds the 152 released outputs (score tables, figures and table files) with their inventory. The three MesoHeat_inputs_*.zip files hold the 2,558 input files (2.49 GB) as used: the forecast extracts and the archives of the downloaded forecast subsets, ERA5, the SYNOP and METAR reports and the map data. Unpacked into one folder, they form the project layout with the inputs in data/. README.md describes the layout, the pipeline and the replay check, which reruns the analysis from the inputs and compares every output with the inventory. SHA256SUMS.txt lists the SHA-256 hash of every other file of the record.\nLicences: the code is released under the MIT licence and the outputs under CC BY 4.0. The input data keep the terms of their sources. The forecast files contain modified ECMWF open data (© 2024–2026 European Centre for Medium-Range Weather Forecasts, CC BY 4.0). The ERA5 files contain modified Copernicus Climate Change Service information (2026); neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. The station reports come from NOAA NCEI (ISD and GHCNh) and the Iowa Environmental Mesonet, and the map data from Natural Earth (public domain).",
-      "authors": [
-        "MesoHeat-AI authors"
-      ],
-      "doi": "10.5281/zenodo.24450380",
-      "created": "2026-11-23T18:58:34.802009+00:00",
-      "updated": "2026-11-23T18:58:35.477393+00:00",
-      "publication_date": "2026-11-23",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24476590": {
-      "id": "24476590",
-      "title": "THE DECLARED-ABSENCE META-RULE EMERGENCE THEORY",
-      "description": "This paper presents the Declared-Absence Meta-Rule Emergence Theory (DAMRET), a proposed general framework for examining what happens when a system explicitly declares the absence, negation, or cancellation of an identifiable component, condition, criterion, boundary, standard, metric, or constraint.The central proposition is that the absence of a component at the system level does not imply the absence of the declaration concerning that component. The declaration itself becomes an existent representation at the meta-level and, within the framework proposed here, establishes the declared absence as a default meta-level rule governing how that component is to be regarded within the declaration's scope.The theory distinguishes three fundamental stages: object-level absence, the declaration of that absence, and the emergence of the declaration as a meta-level default rule. It then examines how the resulting rule may influence the subsequent operation of the system.The principal contribution proposed by DAMRET is the unified treatment of declared absence as both an existent meta-level event and a default meta-level rule. Its mathematical architecture uses formal logic, set-theoretic notation, Boolean state representation, function-based modeling, and state-transition structures.A relational absence-declaration case is retained as the primary illustrative case throughout the theoretical architecture. Physical boundary removal, computational systems, information processing, network structures, and institutional systems are considered as comparative domains rather than as substitutes for the primary case.The paper distinguishes mathematical definitions and formal consequences from proposed theoretical postulates and domain-dependent empirical hypotheses. In particular, it does not assume that every declaration controls every system output, that removal of every filter creates an identity function, or that all systems necessarily undergo structural capture.The framework is presented as a theoretical proposal. No empirical dataset, experimental result, or completed proof of universal applicability is claimed.Keywords:Declared Absence; Meta-Level Presence; Meta-Rule Emergence; Dynamic Inversion; Default Mechanism; Constraint Negation; Formal Logic; System Dynamics; Cross-Disciplinary Systems",
-      "authors": [
-        "Shan, Shamiul Hoque"
-      ],
-      "doi": "10.5281/zenodo.24476590",
-      "created": "2026-11-23T18:04:26.905939+00:00",
-      "updated": "2026-11-23T18:04:27.184591+00:00",
-      "publication_date": "2026-11-23",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T11:25:34.271413Z",
-  "feed_updated": "2026-12-22T11:25:34.271413Z",
+  "last_checked": "2026-12-22T12:30:32.654194Z",
+  "feed_updated": "2026-12-22T12:30:32.654194Z",
   "published": true,
   "format_revision": 2
 }
