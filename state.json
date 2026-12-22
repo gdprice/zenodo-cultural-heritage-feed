@@ -1,5 +1,20 @@
 {
   "records": {
+    "25536474": {
+      "id": "25536474",
+      "title": "Worst-Case Review Costs for Network Alert Triage with Large Language Models Under Indirect Prompt Injection (replication package)",
+      "description": "Replication code, derived data, model response stores and technical appendix for network alert triage on SALAD and AIT-ADS. The study measures how indirect prompt injection changes escalation decisions and review costs.Version 2026.12.22 adds the revised technical appendix, paired policy analyses and an exploratory comparison of log sources and classifier thresholds. Section S11 uses the same 600 AIT-ADS alerts for 4,800 clean decisions with one source of log text and 2,496 reference checks. Aggregate frequencies and verification scripts are included. The eight original response archives are unchanged.Extract PITSA.zip and responses_01.zip through responses_08.zip into one directory. The separate technical_appendix.pdf is identical to the copy inside PITSA.zip. See README.md, DATA.md and REPRODUCIBILITY.md for download checksums, input provenance and instructions. Code is licensed under MIT. Source dataset terms and attribution apply.",
+      "authors": [
+        "Le, Tran Duc"
+      ],
+      "doi": "10.5281/zenodo.25536474",
+      "created": "2026-12-22T17:12:23.650905+00:00",
+      "updated": "2026-12-22T17:12:24.375450+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25534184": {
       "id": "25534184",
       "title": "PISA + RAG = STEM Reading Inquiry: Teacher Guide (Public Version 1.1)|PISA+RAG=STEM 閱讀探究教師指引(公開版 v1.1)",
@@ -101,7 +116,7 @@
       ],
       "doi": "10.5281/zenodo.25524777",
       "created": "2026-12-22T11:47:14.107002+00:00",
-      "updated": "2026-12-22T14:02:21.964786+00:00",
+      "updated": "2026-12-22T16:59:03.899205+00:00",
       "publication_date": "2026-12-22",
       "rules": [
         "AI and cultural heritage",
@@ -7963,26 +7978,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24493558": {
-      "id": "24493558",
-      "title": "AI-Driven Leadership in Smart Libraries: A Framework  for Library 5.0",
-      "description": "Libraries have moved through several “versions” in the professional imagination: from the collection-centred library, through the participatory and semantic library, to the smart library of sensors, data and artificial intelligence. A further idea is now taking shape, sometimes called Library 5.0, in which intelligent technology is expected to serve human purposes, human judgement and community well-being rather than efficiency alone. This paper asks what kind of leadership such a library needs. It argues that the central leadership task is not to adopt as much AI as possible, but to decide carefully where machines should work, where people must stay in charge, and how the two can strengthen each other. Drawing on an integrative review of research on library development models, leadership theory, human–AI collaboration and AI governance, together with reflection on practice in Indian college libraries, the paper proposes the HUMAN framework for AI-driven library leadership. Its five pillars are human-centred purpose, understanding data, machinehuman collaboration, accountable governance, and nurturing people and community. The framework is supported by five propositions, a task-allocation matrix for deciding what to automate, a five-level maturity model and a simple set of decision gates for AI adoption. Implications are discussed for library leaders, institutions, LIS education and policy in India.",
-      "authors": [
-        "Chindhe, Suvarna Mahesh"
-      ],
-      "doi": "10.5281/zenodo.24493558",
-      "created": "2026-11-24T08:20:58.363872+00:00",
-      "updated": "2026-11-24T08:20:58.703088+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-22T16:27:04.675740Z",
-  "feed_updated": "2026-12-22T16:27:04.675740Z",
+  "last_checked": "2026-12-22T17:26:07.420537Z",
+  "feed_updated": "2026-12-22T17:26:07.420537Z",
   "published": true,
   "format_revision": 2
 }
