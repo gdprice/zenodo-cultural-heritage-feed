@@ -1,5 +1,20 @@
 {
   "records": {
+    "25523240": {
+      "id": "25523240",
+      "title": "Information Literacy in the Age of Generative AI A Mediation Model for Higher Education Libraries",
+      "description": "Generative Artificial Intelligence (GenAI) and Large Language Models (LLM) are revolutionizing H.E. by dramatically changing the way students find, combine, and verify academic information. Conversational AI tools enable text summarization and multilingual translation in unprecedented speeds, but also pose serious epistemic risks, such as “hallucinating” citations, algorithmic bias, shallow reading habits, and unintentional academic dishonesty. This conceptual paper proposes a redirection of the academic library reference and information literacy services to two fundamental professional aspects of AI use: Algorithmic Literacy and Ethical AI Mediation. The proposed framework goes beyond teaching learners any single element of bibliographic instruction and helps academic librarians to help students develop five interdependent competencies: epistemic awareness, scholarly prompt structuring, citation forensics and lateral verification, ethical attribution, and copyright-privacy stewardship. These dimensions are converted into a practical matrix of service redesign and a workflow for pedagogical rollout that can be followed with a zero budget in undergraduate and postgraduate colleges with different digital infrastructure requirements. The study is conceptual / analytical in nature, and does not present primary findings from survey or statistical measurements. Instead, it builds on current Library and Information Science (LIS) research, ACRL information literacy standards, and the UNESCO policy guidelines to provide practical governance ideas, faculty-librarian partnership matrices and evaluation markers for formative assessment. \n ",
+      "authors": [
+        "Kunal Diliprao, kukade"
+      ],
+      "doi": "10.5281/zenodo.25523240",
+      "created": "2026-12-22T10:57:58.394856+00:00",
+      "updated": "2026-12-22T10:57:59.181059+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25522452": {
       "id": "25522452",
       "title": "on consciousness and perception of reality",
@@ -7979,26 +7994,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24472795": {
-      "id": "24472795",
-      "title": "Supplementary data and reproduction script for \"Explainable Machine Learning for Compressive Strength Prediction of Geopolymer Concrete: A Systematic Review of Methods, Interpretability, and Research Gaps\"",
-      "description": "Supplementary data and analysis code for the systematic review \"Explainable Machine Learning for Compressive Strength Prediction of Geopolymer Concrete: A Systematic Review of Methods, Interpretability, and Research Gaps\" (Md Mahfujur Rahman Rakib and Ramisa Atiya Rahman; manuscript under revision at Archives of Computational Methods in Engineering).\n \nThe review is reported according to PRISMA 2020. It synthesises 93 extracted primary studies published between 2020 and September 2026. A further 67 eligible records were identified but not extracted, so every count describes the extracted set.\n \nFiles\n \nESM_1.xlsx (Online Resource 1). One row per included study: bibliographic details, precursor system, dataset size and provenance, models compared, best model with reported metrics, validation protocol, explainability method, validation code, top-three ranked features, reference number and DOI, with the harmonised codings on which the counts in the review rest. Sheet Fig8_data holds the checked per-study values plotted in Fig. 8.\n \nESM_2.xlsx (Online Resource 2). Sheet S2_Excluded lists 234 entries for records excluded, removed or not extracted, each with its reason, in seven stages (A to G): post-extraction refinement, final author verification, confirmatory full-text screening, confirmatory title and abstract screening, eligible but not extracted, confirmatory records already assessed at the primary stage, and one study removed after retraction. Sheet S2_Screening reproduces the title and abstract screening record of the 829 records of the primary search: the judgement on each of the four criteria, the screening decision, and what became of each record. Abstracts are not reproduced.\n \nESM_3.xlsx (Online Resource 3). Appraisal of the 93 studies against the thirteen-item validation and reporting protocol proposed in the review (eleven Tier 1 items, two Tier 2 items), with the coding rules.\n \nESM_4.xlsx (Online Resource 4). Outputs of the numerical experiments on synthetic data reported in Sections 3 and 6.7 of the review: comparison of ranking methods, the compositional (closure) constraint, stability of feature rankings, redundant ratio inputs, and the selection-optimism bound.\n \nESM_5.xlsx (Online Resource 5). Per-study audit of where the hyperparameter search was scored, for the 30 included studies that perform one, with a supporting quotation for every verdict.\n \ndemonstration.py. Generates the synthetic datasets and runs the experiments of Sections 3 and 6.7 (the source of ESM_4).\n \nreproduce_counts.py. Regenerates the counts reported in the review from ESM_1 to ESM_5 and compares each with the value printed in the manuscript (173 values). Requires Python 3 and openpyxl. Usage: place the script in the same folder as the five workbooks and run \"python reproduce_counts.py\".\n \n\nChanges in this version\n \nVersion 10 corrects cross-references inside the files so that they match the revised manuscript: the equation number in ESM_5, a section number in ESM_3, two method cells in ESM_1, and the figure, table and section labels printed by reproduce_counts.py, which also gains one check (174 values). No data value or count changed. Since version 9, ESM_2 includes the screening record of the primary search (sheet S2_Screening), and four records of Stage F were corrected against it.\n\n \nLicence: CC BY 4.0.",
-      "authors": [
-        "Md Mahfujur Rahman, Rakib",
-        "Ramisa Atiya, Rahman"
-      ],
-      "doi": "10.5281/zenodo.24472795",
-      "created": "2026-11-23T16:23:53.492699+00:00",
-      "updated": "2026-11-23T16:23:53.930174+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T10:27:41.758833Z",
-  "feed_updated": "2026-12-22T10:27:41.758833Z",
+  "last_checked": "2026-12-22T11:25:34.271413Z",
+  "feed_updated": "2026-12-22T11:25:34.271413Z",
   "published": true,
   "format_revision": 2
 }
