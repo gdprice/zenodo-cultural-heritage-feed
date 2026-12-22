@@ -1,5 +1,20 @@
 {
   "records": {
+    "25536876": {
+      "id": "25536876",
+      "title": "Mathematics from Observation: RA, KA, Two Zeros and the Emergence of Objects",
+      "description": "We build mathematics from a single primitive act, observation: an observer reads the gap between two places, with a size and a gaze. Taken seriously, this act forces a number system with two distinguishable zeros, +0 and −0, and two new objects: RA, the complete number, and KA, absolute nothing. RA and KA are the two answers of the first act, existence holding everything or holding nothing, and once direction is born they and the two zeros form a single orbit under turning and the mirror of 1. Division is total: 5 / [+0] = RA, 5 / [−0] = KA and +0 / [+0] = +0, and a division with leftover always recovers the divided number. Equality is not assumed but defined as three observations that must agree, a − a, a − b and b − b; we prove that this test coincides with identity and separates the two zeros, which the usual test a − b = 0 cannot do. Negative numbers are not born with the numbers but with direction. Subtraction is an addition, a − b = a + [−b], and the bracket is a true operation: it opens a new origin, walks the path inside it and gives back one number, and a minus in front of it flips the direction of everything inside. All of ordinary arithmetic holds: every calculation that never divides by zero returns the classical value, and the system only adds what ordinary arithmetic does not record, the side from which a zero is reached and the behavior of RA and KA, always where one of the four numbers that observe themselves unchanged is involved. The core is machine-checked in Lean 4 without external libraries. From the same act we construct the dot, loops, roots, the logarithm and e; judgement, logic and sets; and a geometry with three primitives, the point, the line and the perfect arc, in which a straight line is the circle centered at RA and every observer with a last look has its own π. Archimedes’ two-mean walk is shown to be forced, not chosen, by a start at RA. The operations organize into one branch of nested observations, φ⁽¹⁾ to φ⁽¹⁷⁾, from existence to intelligence, governed by a birth rule. We state a Law of Object Emergence, by which every object except existence is emitted by an operation, and derive from it that intelligence is the observation of a vision, independent of the material that performs it, so that the emergence of artificial intelligence is the normal continuation of the branch. Every principle of the framework is listed with its status and proof, and the paper states precisely which results are new and which belong to earlier authors. The deposit contains the article (PDF), its LaTeX source with the eight figures, and the Lean 4 supplement RAKA.lean with its build files (Lean 4.14.0, core library only, no sorry).",
+      "authors": [
+        "Aouadene, Sofiane"
+      ],
+      "doi": "10.5281/zenodo.25536876",
+      "created": "2026-12-22T17:38:49.689369+00:00",
+      "updated": "2026-12-22T17:38:50.119205+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25536474": {
       "id": "25536474",
       "title": "Worst-Case Review Costs for Network Alert Triage with Large Language Models Under Indirect Prompt Injection (replication package)",
@@ -7961,27 +7976,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24496798": {
-      "id": "24496798",
-      "title": "Developing History Education in the Context of Digital Pedagogy: Pedagogical Opportunities of Artificial Intelligence and Innovative",
-      "description": "This article examines the theoretical and methodological foundations of digital pedagogy in the modern education system, the main reason is that the pedagogical opportunities offered by innovative technologies in history teaching, and the development trends of digital learning ecosystems. Particular attention is paid to the role of digital archives, virtual and augmented reality (VR/AR), geographic information systems (GIS), and artificial intelligence technologies in acquiring historical knowledge, developing historical thinking, and strengthening students’ analytical skills. The article also explores the prospects for integrating digital technologies into humanities education, their contribution to improving the effectiveness of the educational process, existing challenges and potential risks, as well as effective mechanisms for addressing them. Furthermore, it substantiates prospective models of history education in the context of digital transformation, changes in the roles of teachers and learners, and innovative directions in the development of future education.",
-      "authors": [
-        "Munirakhon R. Mukhitdinova",
-        "Nurmukhamadiyev Jakhongir",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "doi": "10.5281/zenodo.24496798",
-      "created": "2026-11-24T10:45:44.009777+00:00",
-      "updated": "2026-11-24T10:45:44.363780+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T17:26:07.420537Z",
-  "feed_updated": "2026-12-22T17:26:07.420537Z",
+  "last_checked": "2026-12-22T18:28:53.537307Z",
+  "feed_updated": "2026-12-22T18:28:53.537307Z",
   "published": true,
   "format_revision": 2
 }
