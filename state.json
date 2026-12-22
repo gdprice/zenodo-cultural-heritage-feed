@@ -1,5 +1,20 @@
 {
   "records": {
+    "25510958": {
+      "id": "25510958",
+      "title": "Replication code for: Cross-Archive Non-Transport and Generative AI Boundary Work: A Three-Layer Reanalysis of Headline Packaging and Disclosure",
+      "description": "OverviewNewsrooms optimize headlines for clicks and label generative AI, yet downstream carry-over remains uncertain. We reanalyze three unit-isolated public archives: 105,551 Upworthy packages in 22,743 US A/B tests (2013-2015), 91,460 US and UK survey ratings from 4,966 participants (2023-2024), and 663,173 Canadian Globe and Mail opinion comments across 7,797 articles (2012-2016). Along Bridge A, an identical headline vector pairs a total causal click effect in US Upworthy with observational associations in Canadian broadsheet comments, with no common unit. In Upworthy pure-headline trials, negative wording and numerals lift clicks, whereas questions, exclamations, and complexity deter clicks and length gains diminish toward 22 words. In SOCC, controlling for post-exposure comment length and style puts all eight cues inside equivalence bounds; omitting them leaves six cues equivalent, numerals null, and rare exclamations (0.46% of articles) negatively linked to constructiveness (-0.128 SD). Nested replies are roughly two-fifths shorter than top-level posts, and slower replies are longer. Along Bridge B, blunt AI labels lower accuracy beyond practical thresholds in Study 1 (US, -0.239 and -0.235). In Study 2 (US and UK), arm-versus-Control contrasts remain undecided under two-way clustering, while light assistance outperforms full automation relatively (small-cluster uncertainty across G_h = 12 AI headlines). Removing regression to the mean yields no reliable single-session trust shift, though wide intervals leave small effects undecided. Our lightweight toxicity classifier failed on crowd and expert labels (AUC 0.52-0.53), keeping toxicity exploratory, whereas institutional coders agreed substantially on binary toxicity (α = 0.771) and matched aggregate crowd prevalence (21.5% vs. 21.96%). These cross-archive findings indicate that click-effective US viral cues do not broadly carry over to Canadian broadsheet constructiveness, rather than testing within-audience causal decoupling.ReuseReleased under mit. Please cite this record alongside the associated article.",
+      "authors": [
+        "Gong, Yina"
+      ],
+      "doi": "10.5281/zenodo.25510958",
+      "created": "2026-12-22T02:42:14.867895+00:00",
+      "updated": "2026-12-22T02:42:15.175777+00:00",
+      "publication_date": "2026-12-22",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25510247": {
       "id": "25510247",
       "title": "Hydro-conformal-geofm: software and derived benchmark tables",
@@ -7997,25 +8012,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24437070": {
-      "id": "24437070",
-      "title": "The archive.txt of Mother Gaia",
-      "description": "This working paper presents itself as a natural-philosophical and consciousness - theoretical examination of the material storage of the past and its significance for human cognition. Starting with the metaphor of a geological archive, the textinvestigates how physical traces of Earth's history - from early coral structures to fossils and amber inclusions, all the way to sedimentary layers -make the concept of a deep past even possible for a thinking consciousness. Incorporating cultural-historical myths (such as the Pygmalion narrative and the biblical creation from clay) as well as ancient legal texts ( Hammurapi, Ten Commandments), the paper traces a line of development: from the unconscious imprint of nature, through the consciouscultural inscription in stone, to the digital storage of information in silicon. At its core is the thesis that stored data—whether in rock or on modern storage media - remains, in itself, \"dead information\" that only comes alive through the interpretation ofcognitive entities (both human and artificial intelligence). In conclusion, the article warns against dogmatic ossification of the mind and argues that historical archives should be understood as orientation within the horizon of experience, but not as rigidinstructions for action for the future.",
-      "authors": [
-        "Thiele, Manfred"
-      ],
-      "doi": "10.5281/zenodo.24437070",
-      "created": "2026-11-22T08:41:47.829086+00:00",
-      "updated": "2026-11-22T08:41:48.243053+00:00",
-      "publication_date": "2026-11-22",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-22T02:28:59.591218Z",
-  "feed_updated": "2026-12-22T02:28:59.591218Z",
+  "last_checked": "2026-12-22T03:28:03.462698Z",
+  "feed_updated": "2026-12-22T03:28:03.462698Z",
   "published": true,
   "format_revision": 2
 }
