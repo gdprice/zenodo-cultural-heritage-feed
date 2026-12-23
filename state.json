@@ -1,5 +1,51 @@
 {
   "records": {
+    "25556057": {
+      "id": "25556057",
+      "title": "Artificial Intelligence in Library Services: Transforming Academic Libraries for Sustainable Future",
+      "description": "Artificial Intelligence (AI) is among the most significant technologies of the present information age. It is changing the way the academic library works by introducing intelligent systems, automated processes, smart information retrieval and personalized user services. Academic libraries serve in the interests of teaching, learning, research and the dissemination of knowledge. Digitalization of information and shifting demands of library users, however, has led to the need for more sophisticated technology solutions. AI can be used to streamline library administration, access to information, technical tasks, and reference services. The library today is embracing technologies like Machine Learning (ML), Natural Language Processing (NLP), Robotics, Chatbots, Optical Character Recognition (OCR), and Generative AI, which are becoming more applicable and significant in library environments. AI systems can help with cataloguing, classification, indexing, digital preservation, collection development and support. AI can also play its part in the sustainable development of libraries by the efficient use of resources, in order to cut down on paper usage, to make it possible to access digital resources and to optimize the productivity of the libraries. Meanwhile, issues like data privacy, copyright, algorithmic bias, financial investment, and professional training must be taken into account. This paper will explore the use, potential, problems and possibilities of AI in the academic library service. It underscores the need to be responsible in using AI to build accessible, creative, and sustainable academic libraries. \n ",
+      "authors": [
+        "Shende, Suraj B."
+      ],
+      "doi": "10.5281/zenodo.25556057",
+      "created": "2026-12-23T07:10:55.109304+00:00",
+      "updated": "2026-12-23T07:10:55.443511+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25555675": {
+      "id": "25555675",
+      "title": "Information Literacy in Higher Education: Developing Critical, Ethical and Lifelong Learning Skills",
+      "description": "Abstract:\nIn today's world of information overload, speed, and quality, information literacy has emerged as an essential skill in the education of students. In higher education, students need to not just find information, but to recognise and articulate an information need, to search strategically, to assess the credibility and relevance of information, and to communicate evidence-based conclusions in an ethical manner. In this paper, the concept of information literacy and its importance in higher education, the key theoretical constructs, the connection with academic success and lifelong learning, and the problems encountered by learners, educators and institutions will be discussed. It claims that information literacy should not be considered a single library orientation or a limited technical ability. Instead, it should be incorporated into learning materials, research work, online learning and institutional policies. \nCurriculum Mapping, inquiry-based assignments, collaboration between librarians and faculty, digital and media literacy instruction, inclusive teaching and authentic assessment are discussed in a practical way. It also raises awareness on the issue of misinformation, algorithmic bias, respect of privacy, copyright, plagiarism and ethical use of generative artificial intelligence. The paper concludes that a sustained and inclusive information literacy programme, which involves learning in a discipline-sensitive manner, has the potential to enhance independent learning, research quality, academic integrity and informed citizenship. Therefore, it is important that Institutions make information literacy a part of Higher education with clear learning outcomes, professional development, available resources and continuous assessment.\n ",
+      "authors": [
+        "Rajesh, Dayaram"
+      ],
+      "doi": "10.5281/zenodo.25555675",
+      "created": "2026-12-23T06:59:56.355011+00:00",
+      "updated": "2026-12-23T06:59:56.702316+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25555097": {
+      "id": "25555097",
+      "title": "Research in Library and Information Science: Trends, Themes and Emerging Directions: A Literature Review",
+      "description": "Abstract\nLibrary and Information Science (LIS) has changed a lot in the last two decades. It once focused on collections and cataloguing. Today it also covers data, scholarly publishing, information behaviour and artificial intelligence. This review looks at recent studies that map LIS research. It asks how the field has grown, which topics keep coming back, and which new ones are rising. Academic libraries, information literacy, bibliometrics and LIS education form the core. Research from the Global South is growing, but collaboration is still weak. The newest work focuses on generative AI, research data management, open science and open access. Most of the evidence comes from bibliometric studies. Few empirical studies on AI in libraries exist.\n ",
+      "authors": [
+        "Patil, Rupali Nivasrao",
+        "Khaparde, V. S."
+      ],
+      "doi": "10.5281/zenodo.25555097",
+      "created": "2026-12-23T06:42:19.647162+00:00",
+      "updated": "2026-12-23T06:42:20.067100+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25551545": {
       "id": "25551545",
       "title": "Libraries and Artificial Intelligence",
@@ -7928,62 +7974,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24555100": {
-      "id": "24555100",
-      "title": "IPR Management in Academic Libraries: Emerging Technologies and Innovation",
-      "description": "Abstract\nThe transition from print-based academic services to interconnected digital knowledge ecosystems has transformed intellectual property rights (IPR) management into a strategic responsibility for college libraries. Beyond acquiring books and journals, libraries facilitate access to licensed databases, digital learning objects, software, institutional research outputs, patent information and artificial intelligence (AI)-assisted discovery. This paper examines conventional and emerging IPR challenges in college and engineering libraries, with particular attention to copyright, fair dealing, licensing, open access, research integrity, digital rights management, generative AI, blockchain-enabled provenance, text and data mining, and research commercialization. A qualitative narrative review and policy-based conceptual analysis of selected Indian legislation, national policy and international guidance inform the discussion. A proposed six-part library IPR governance framework integrates rights assessment, technological controls, responsible access, knowledge creation, user capacity-building and continuous evaluation. The analysis identifies persistent tensions between copyright compliance, educational access and innovation, including uncertain AI training permissions, misleading assumptions about plagiarism scores, inequitable e-resource restrictions and inadequate ownership documentation for institutional repositories. It argues that librarians should act as knowledge-rights facilitators and partners in campus innovation rather than solely as compliance monitors. Practical policy measures and research directions are offered for institutions seeking responsible, inclusive and sustainable digital knowledge services. This is a conceptual study; no primary survey or empirical outcome is claimed.\n ",
-      "authors": [
-        "Deshmukh, Pratiksha U.",
-        "Nasne, Shital R"
-      ],
-      "doi": "10.5281/zenodo.24555100",
-      "created": "2026-11-26T09:22:33.138046+00:00",
-      "updated": "2026-11-26T09:22:33.746825+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24554043": {
-      "id": "24554043",
-      "title": "Indian Knowledge Systems (IKS), The Indian Library Service, And Future Prospects",
-      "description": "Abstracts \nIndian Knowledge Systems (IKS) are the Indian intellectual, cultural, scientific, and philosophical heritage, that have evolved and been passed on through generations through oral tradition, manuscripts, literature and practical knowledge. Libraries have a major role in conserving, storing, recording and sharing this rich heritage. The incorporation of IKS in library services offers the chances to enhance cultural preservation, scholarly research, knowledge management, and access to traditional resources. The paper examines the importance of the Indian Knowledge Systems in library and information science, specifically focusing on the role of library services in preserving and popularizing the traditional knowledge in India. It considers the significance of gathering, listing, categorizing, preserving, and cataloguing manuscripts, rare books, historical records, and sources of indigenous knowledge. The paper also presents the possibility of digital libraries, institutional repositories, artificial intelligence, optical character recognition, and multilingual information retrieval systems as having the potential of enhancing access to traditional knowledge. Moreover, it talks about how IKS is applied to libraries by creating special collections, digitization, exhibitions, seminars, workshops, and partnerships with educational and cultural organizations. The development of the right information management practices, improvement of their technological competency, and ethical recording and sharing of traditional knowledge are the significant role of library professionals. Digital preservation, interdisciplinary research, manuscript studies, cultural heritage management, and better access to knowledge resources in Indian languages are the future of IKS in library services. Nevertheless, successful execution necessitates proper funding, professional development, technology, and institutional cooperation. It is found in the paper that incorporation of Indian Knowledge Systems in the modern library services can enhance preservation of Indian intellectual knowledge, facilitate education and research, and secure the continuity of traditional knowledge to the succeeding generations.\n ",
-      "authors": [
-        "Bonde, Rajkumar G."
-      ],
-      "doi": "10.5281/zenodo.24554043",
-      "created": "2026-11-26T08:45:39.860777+00:00",
-      "updated": "2026-11-26T08:45:40.439501+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24551086": {
-      "id": "24551086",
-      "title": "Code and processed data for the AI-CTM hybrid O3 forecasting framework",
-      "description": "The public repository contains the core code for data preprocessing, model training, inference, evaluation, and interpretation; the trained Day-1, Day-2, and Day-3 checkpoints; the forecast-cycle lists; and the processed and aggregated data supporting the performance, spread-error, mixture-of-attention, and attribution analyses. Complete station-level observations and raw operational chemical transport model and meteorological forecast archives are not publicly redistributed owing to data-sharing restrictions.",
-      "authors": [
-        "Zhu, Mingming",
-        "Cao, Wudi",
-        "Zhang, Si",
-        "Ding, Junnan",
-        "Zhao, Yilin",
-        "Wu, Lin",
-        "Wang, Zifa"
-      ],
-      "doi": "10.5281/zenodo.24551086",
-      "created": "2026-11-26T07:02:44.166319+00:00",
-      "updated": "2026-12-16T00:29:03.515977+00:00",
-      "publication_date": "2026-11-26",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T06:34:32.713323Z",
-  "feed_updated": "2026-12-23T04:28:23.861030Z",
+  "last_checked": "2026-12-23T07:28:09.293238Z",
+  "feed_updated": "2026-12-23T07:28:09.293238Z",
   "published": true,
   "format_revision": 2
 }
