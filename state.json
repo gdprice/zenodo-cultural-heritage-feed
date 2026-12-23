@@ -1,5 +1,48 @@
 {
   "records": {
+    "25572084": {
+      "id": "25572084",
+      "title": "Open Agent Attestation (OAA): verifiable evidence for AI governance",
+      "description": "Many organisations are not permitted to send confidential, sensitive or personal data to AI models outside their control, or to particular models. They must stop it, and they must be able to prove to a customer, an auditor or a regulator that it did not happen. OAA specifies both: a gateway between agents and models masks personal data, refuses what must not leave and routes each request only to a permitted model, and it signs every decision, so that a third party can verify offline what was masked, what was refused, which model answered and exactly what was sent to it.Open Agent Attestation (OAA) is a set of open specifications for signed, independently verifiable records of what AI agents and governance gateways did. Agents sign the controls they applied, bound to the exact request. The gateway between agents and models signs every decision into a hash-chained ledger, attaches a signed receipt to every governed model response, and signs snapshots of the configuration in force. A customer, an auditor or a regulator checks the gateway's evidence offline with the gateway's public key; an agent's attestation, a launcher's voucher or a guard's verdict is checked with its own signer's public key, where the token was kept.This record archives the core specifications, version 1.4 (00 conventions, canonical JSON and header names, 01 decision records, 02 posture attestation, 03 receipts, 04 request attestation, 05 sandbox vouchers, 10 governance profiles, 11 customer guards, 12 retention, 13 evidence packs, 14 witnesses and complete records, 15 the signer apart from the gateway, 16 the ledger as a Merkle tree with checkpoints, cosignatures and the witness protocol in the C2SP formats, 17 the COSE envelope), the transport profiles as implemented (06 encrypted channel, 07 agent tokens, 08 SMCP with profile versions 1 (SMCP v3) and 2 (SMCP 4.0), 09 inference tunnel), the security considerations, the cross-language test vectors, the single-file offline verifier and a reference witness.Version 1.5 lets the governance statement name the policy that governs the caller: its hash for every caller, and the policy document itself for a credential allowed to read it. It fixes the document a receipt's policy_hash is of, the policy object with every default filled, so that a holder can recompute the hash and hold a receipt against the statement under the same configuration and version. Nothing in version 1.4 changes incompatibly.Version 1.4 lets the receipt of a refusal name the policy it was decided under, the detectors that ran when a personal-data rule blocked the request, and how the caller was identified, so that a refusal can be checked against the policy document as an answer can; a refusal that names bytes sent to a provider is rejected. Nothing in version 1.3 changes.Version 1.3 adds, all optionally: the ledger as an RFC 9162 Merkle tree with checkpoints and cosignatures in the C2SP formats used by transparency-log witnesses, with inclusion and consistency proofs; keys committed in advance and a procedure for a compromised key; a COSE_Sign1 envelope with the header of a SCITT Signed Statement; and neutral OAA- header names. Nothing in version 1.2 changes. Release 1.3.1 adds the logo and changes no specification.",
+      "authors": [
+        "Keller, Kevin"
+      ],
+      "doi": "10.5281/zenodo.25572084",
+      "created": "2026-12-23T15:21:25.853095+00:00",
+      "updated": "2026-12-23T15:21:26.177334+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "Responsible AI policy and practice"
+      ]
+    },
+    "25548126": {
+      "id": "25548126",
+      "title": "BenchNano Models: code, configurations, trained weights and results",
+      "description": "Code, configurations, trained weights and experimental results of BenchNano, a two-stage vision pipeline with a layered provenance architecture for microplastic and nanoplastic analysis in scanning electron microscopy (SEM) images. Federal University of Rio Grande (FURG, Brazil), Technological University of Uruguay (UTEC, Uruguay) and State University of Maringá (UEM, Brazil).\nThis deposit contains the code, data splits, weights and results behind the tables of the article BenchNano: a stage-resolved artificial intelligence system prototype for micro- and nanoplastic analysis in scanning electron micrographs (manuscript under review). The fully fine-tuned size classifiers and the polymer-classifier adapters are not included; their predictions and metrics are. Code repository: https://github.com/Nanoplastic/benchnano_models.\nAbout the Project\nSEM images of microplastics and nanoplastics contain dense fields of small particles with heterogeneous morphology, which makes automated particle-level analysis difficult. This project evaluates a two-stage pipeline on the MiNa (Microplastics and Nanoplastics) dataset:\n\nBenchNano Detector (based on YOLO26L) locates particles in a complete SEM micrograph and predicts one of four polymer labels (PE, PP, PS, PET).\nBenchNano Classifier (SmolVLM-500M-Instruct fine-tuned with LoRA) classifies each candidate particle as MICROPLASTIC or NANOPLASTIC from the image crop and a fixed instruction. It receives neither the physical scale nor the reference diameter.\n\nEach particle keeps a record of its source image, predicted box, polymer label, size regime and evaluation status (D, P, S and E), so every error can be attributed to the stage that produced it.\nMain Results\nTen controlled repetitions (seeds 0 to 9), mean ± standard deviation on the locked test split (15 micrographs). Detector and end-to-end results use all 4,610 reference particles; size-regime accuracy uses 208 reference-box crops.\n\n\n\nStage\nMetric\nResult\n\n\nBenchNano Detector\nPrecision\n59.8% ± 6.9%\n\n\nBenchNano Detector\nRecall\n49.4% ± 3.3%\n\n\nBenchNano Detector\nmAP@0.5\n40.0% ± 5.6%\n\n\nBenchNano Detector\nmAP@0.5:0.95\n12.1% ± 2.3%\n\n\nBenchNano Classifier, LoRA\nSize-regime accuracy\n92.9% ± 1.3%\n\n\nBenchNano Classifier, full fine-tuning\nSize-regime accuracy\n92.8% ± 1.1%\n\n\nStrict end-to-end pipeline\nE = D · P · S\n34.5% ± 6.0% (bootstrap 95% CI 27.7% to 44.9%)\n\n\n\nContents\n\nbenchnano_models.zip: snapshot of the public repository (commit c8f53e49) without images, plus per-seed predictions, revision re-evaluations and test labels.\ncodigo_executado.zip: the scripts that were run to produce the reported numbers (original identifiers).\npesos.zip: trained weights: the 10 detector seeds, the size-regime LoRA adapters and the compared models (including the retrained Faster R-CNN, identified as such).\nparticao_dados.zip: micrograph-level split (image_splits.csv) and crop lists.\nconfiguracoes.zip: seeds, hyperparameters and software versions.\nSHA256SUMS_*.txt: checksums of the archives and of every file inside them.\n\nSee README.md for setup and for how to reproduce each table.\nData and licenses\nThe MiNa images and crops are not included. Download them from https://doi.org/10.5281/zenodo.23627019 (CC BY 4.0). Code is released under MIT, YOLO-based weights under AGPL-3.0, and material derived from MiNa under CC BY 4.0. The LoRA adapters apply to SmolVLM-500M-Instruct (Apache-2.0), and the R-CNN models use torchvision (BSD-3-Clause).",
+      "authors": [
+        "Evangelista, M.A.",
+        "da Silva, T.V.",
+        "de Jesus, L.S.",
+        "dos Santos, A.S.C.",
+        "da Silva, T.M.C.",
+        "Flores, E.S.",
+        "Barros, P.A.B.",
+        "de Vargas Guterres, B.",
+        "Poersch, L.H.",
+        "Wasielesky Jr., W.F.B.",
+        "Pimentel Júnior, J.L.",
+        "Dora, C.L.",
+        "Malheiros, M.G.",
+        "Pias, M.R."
+      ],
+      "doi": "10.5281/zenodo.25548126",
+      "created": "2026-12-23T15:04:18.507430+00:00",
+      "updated": "2026-12-23T15:04:19.069528+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25567831": {
       "id": "25567831",
       "title": "Recovering 32-Element Multisets from Their Ten-Sums: A Computer-Assisted Resolution of the Moser Pair (32,10)",
@@ -307,13 +350,13 @@
     "25539159": {
       "id": "25539159",
       "title": "Archives",
-      "description": "\n\n \n\n\n\n\n\n\n\n\n\n\nFor the untamed spirit of our youth—unforgiven by time, no longer bound to one place, and now free to ride the infinite horizons of the universe.\n\n\n",
+      "description": " \n\n\n\nFor the untamed spirit of our youth—unforgiven by time, no longer bound to one place, with no name, and now free to ride the infinite horizons of the universe.\n\n\n",
       "authors": [
         "Paganessi, Martin"
       ],
       "doi": "10.5281/zenodo.25539159",
       "created": "2026-12-22T23:11:07.446446+00:00",
-      "updated": "2026-12-23T13:52:33.682157+00:00",
+      "updated": "2026-12-23T15:14:51.522208+00:00",
       "publication_date": "2026-12-22",
       "rules": [
         "AI and cultural heritage"
@@ -7945,41 +7988,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24531501": {
-      "id": "24531501",
-      "title": "AI and University Libraries in Research and Innovation: Transforming Academic Knowledge Systems",
-      "description": "Artificial Intelligence (AI) is one of the most impactful technologies of this information age and is having a strong impact on the daily operations of Higher Education Institutions and Academic libraries (Russell & Norvig, 2021). University libraries were traditionally viewed as a place for books and other scholarly resources, with the duties of acquisition, organization, preservation, and dissemination. But, the rapid advances in technology, digital scholarship, open science and the growth of research ecosystems have transformed university libraries into intelligent knowledge hubs and system of support for research innovation (Borgman, 2007; Pinfield, Cox, & Smith, 2014).\nArtificial Intelligence (AI) technologies like machine learning, natural language processing, robotics, AI-powered expert systems, computer vision, predictive analytics, and deep learning are transforming academic library services and research support mechanisms. Information retrieval, digital archiving, metadata generation, cataloguing, plagiarism detection, user help and research analytics are all enhanced by AI technologies. In the current era, libraries in the university are evolving into smart libraries which offer intelligent, personalized, user-centred and data-driven services to students, faculty members and researchers (Yu & Breivold, 2020).\nThis paper reflects a critical analysis of the changing role of AI in the university libraries and how it has been contributing to the research and innovation systems in the university libraries in Higher Education Institutions. The paper examines the conceptual links between AI, libraries, research support and knowledge production. It also explores the significant use of AI in academic libraries such as smart information retrieval systems, automated cataloguing systems, recommender systems, digital preservation, chatbots, predictive analytics, and robotics. Furthermore, the paper assesses the usefulness of AI applications for enhancing the efficiency of operations, access, research productivity, scholarly communication, and innovation ecosystems.\nAdditionally, the paper identifies critical issues in implementing AI, such as financial constraints, ethical concerns, algorithmic biases, privacy and security concerns, technological skill deficits, infrastructure limitations, and resistance to technological change. Ethical and legal concerns are addressed in Library Systems using AI, such as privacy, transparency, accountability and intellectual property rights. The evolving nature of the role of the librarian as an information specialist, digital curator, research facilitator, and technology mediator in the AI era in the academic setting is also explored.\nThe paper presents a synthesis of findings from the literature reviewed, the experience of university libraries around the world, and current technological trends, and finds that AI holds great promise for transforming university libraries into innovative and intelligent academic environments that can promote research excellence, interdisciplinary collaboration, knowledge dissemination, and digital learning. But to achieve effective implementation of AI, it is crucial to establish ethical governance, ongoing professional education, build digital infrastructure, provide institutional backing, and foster a harmonious relationship between humans and machines.",
-      "authors": [
-        "Jagtar Singh",
-        "Manpreet Kaur"
-      ],
-      "doi": "10.5281/zenodo.24531501",
-      "created": "2026-11-27T16:11:39.073613+00:00",
-      "updated": "2026-11-27T16:11:39.676708+00:00",
-      "publication_date": "2026-11-07",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24591062": {
-      "id": "24591062",
-      "title": "Delayed-Choice Quantum Eraser, Post-Selection, and Artificial Intelligence: Theoretical Proofs and Reproducible Verification Suite",
-      "description": "Complete deterministic verification suite (12 experiments, 10 Python scripts, 9 raw JSON archives, 12 publication-grade figures, and Google Colab GPU notebook) accompanying three original research articles on Quantum Overfitting Amplification and Q-DSR_nu, the Contextuality-Signaling Dichotomy in Autoregressive LLMs, and Minimax Post-Selection Auditing (SIPS_infinity) with Welch-Superposition Membership Inference Duality.",
-      "authors": [
-        "Pierret, Fabien"
-      ],
-      "doi": "10.5281/zenodo.24591062",
-      "created": "2026-11-27T14:04:57.107107+00:00",
-      "updated": "2026-11-27T14:04:57.327650+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T14:27:31.381939Z",
-  "feed_updated": "2026-12-23T14:27:31.381939Z",
+  "last_checked": "2026-12-23T15:25:38.849196Z",
+  "feed_updated": "2026-12-23T15:25:38.849196Z",
   "published": true,
   "format_revision": 2
 }
