@@ -1,5 +1,50 @@
 {
   "records": {
+    "25561891": {
+      "id": "25561891",
+      "title": "CAN ARTIFICIAL INTELLIGENCE COMPENSATE FOR RISING UNIT COSTS? A THRESHOLD ASSESSMENT OF ITS ECONOMIC EFFICIENCY AT ALMALYK MMC",
+      "description": "Record revenue can hide a deterioration of costs in a mining company, and the effect of artificial intelligence (AI) is easily lost in such figures. This article separates price, volume and cost factors in the results of JSC Almalyk Mining and Metallurgical Complex (Almalyk MMC, Uzbekistan) and asks how large an AI effect would have to be to offset the growth of unit costs. Logarithmic mean Divisia index (LMDI) decomposition shows that EBITDA rose by 8,875 billion soum in 2021–2025, of which 6,961 billion came from EBITDA per tonne of ore and 2,907 billion from labour productivity. Cost of sales per tonne of processed ore was stable in dollars until 2024 and increased by 39% in 2025. This created an annual gap of 591 million USD, or 14.2% of revenue. AI at the level reported by Nornickel and Teck would cover 6–10% of the gap. Even a 15% cost reduction, officially announced for one concentrator and extended here to the whole complex, would cover 53%. The Nornickel-level effect equals the result of a 1% change in copper and gold prices and cannot be seen in total profit. AI should therefore be assessed by unit indicators corrected for prices.",
+      "authors": [
+        "Bobojonova, Zarnigor Shokirovna"
+      ],
+      "doi": "10.5281/zenodo.25561891",
+      "created": "2026-12-23T11:02:17.210588+00:00",
+      "updated": "2026-12-23T11:02:17.544688+00:00",
+      "publication_date": "2026-10-20",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25562471": {
+      "id": "25562471",
+      "title": "Sovereign AI for Telecommunications Operators: Compute, Model, Data, and Cryptographic Sovereignty in the Transition to AI-Native 6G",
+      "description": "The deployment of artificial intelligence across telecommunications networks creates a structural sovereignty paradox. Operators that adopt AI-native radio access, edge inference, and agentic orchestration gain substantial efficiency and service differentiation, yet simultaneously deepen dependence on a narrow set of GPU vendors, frontier model providers, and hyperscaler platforms. This companion paper to the KSCCN series examines four interlocking dimensions of sovereign AI for telecom operators: compute sovereignty (domestic edge and sovereign-cloud capacity versus uncontracted stranded GPU assets), model sovereignty (open-weight and domain-fine-tuned models hosted in sovereign caches versus continuous API leakage of network and subscriber data), data sovereignty (localization of call-detail records, channel-state information archives, and training corpora under diverging residency regimes), and cryptographic sovereignty (crypto-agility and architectural resilience against harvest-now-decrypt-later threats on long-lived control and DCI links). Drawing on the 2026 threat landscape, Open RAN disaggregation limits, Global South retrofit constraints, and the interlocking NIST AI RMF, CSRIC IX, EU AI Act, and ISO/IEC 42001 governance stack, the paper sets out practical pathways for operators to retain operational control, reduce single-vendor concentration, and align AI deployment with national infrastructure sovereignty objectives over the 2026–2035 horizon.",
+      "authors": [
+        "Mamun, Syed Muntasir"
+      ],
+      "doi": "10.5281/zenodo.25562471",
+      "created": "2026-12-23T10:51:09.925277+00:00",
+      "updated": "2026-12-23T11:24:06.190771+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25561274": {
+      "id": "25561274",
+      "title": "Бібліотека в умовах цифрової трансформації: від інсайтів та ідей до віральності : зб. тез за матеріалами круглого столу, м. Харків, 3 груд. 2026 р.",
+      "description": "У збірнику представлено тези доповідей учасників круглого столу «Бібліотека в умовах цифрової трансформації: від інсайтів та ідей до віральності», що відбувся 3 грудня 2026 року в Харкові. Висвітлено актуальні питання переосмислення ролі бібліотек у цифровому суспільстві, розвитку інноваційних інформаційних сервісів і вдосконалення професійних компетентностей бібліотечних фахівців. Особливу увагу приділено використанню штучного інтелекту, автоматизації бібліотечних процесів, підтримці відкритої науки, створенню цифрових колекцій та збереженню культурної й наукової спадщини. Розглянуто сучасні підходи до цифрової комунікації, популяризації бібліотечних ресурсів, підвищення їхньої видимості та залучення користувачів. Окреме місце відведено питанням академічної доброчесності, інформаційної безпеки, етики даних і забезпечення балансу між відкритим доступом та захистом інформації. Видання адресоване бібліотечним та інформаційним фахівцям, науковцям, викладачам, здобувачам освіти й усім, хто цікавиться сучасними тенденціями розвитку бібліотечної справи.",
+      "authors": [
+        "Yaroslav Mudryi National Law University"
+      ],
+      "doi": "10.5281/zenodo.25561274",
+      "created": "2026-12-23T10:48:07.820687+00:00",
+      "updated": "2026-12-23T10:48:08.215125+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25561098": {
       "id": "25561098",
       "title": "RESO International Magazine | December 2026 Special Edition: Global Leadership, Holidays Shaping Society, AI Inequality, Human Rights and Environmental Regeneration",
@@ -7937,55 +7982,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "23790476": {
-      "id": "23790476",
-      "title": "From Roles to Relations: Tracing Choreographic Agency in Generative Dance",
-      "description": "",
-      "authors": [
-        "Salgado Llopis, Maria"
-      ],
-      "doi": "10.5281/zenodo.23790476",
-      "created": "2026-11-27T04:39:03.701954+00:00",
-      "updated": "2026-11-27T04:39:04.816693+00:00",
-      "publication_date": "2026-10-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24576093": {
-      "id": "24576093",
-      "title": "AI And the Future of Libraries in Viksit Bharat 2047",
-      "description": "Abstract\n         AI is proving to be a game-changer in the world of library and information services. With the explosion of digital information and intelligent technologies, libraries are undergoing dramatic transformation, a transformation that has traditionally been the domain of the collector, organizer, preserver, and disseminator of knowledge. Artificial Intelligence can improve information retrieval, reference services, cataloguing, metadata creation, collection management, digitization, preservation, and user support. It can help to minimize repetitive tasks, find relevant information more easily, and deliver more personalized and faster services The development of intelligent libraries is of special importance in the context of Viksit Bharat 2047. To build a developed India, there is a need for a robust knowledge infrastructure which enables education, research, innovation, digital inclusion, and lifelong learning. Libraries can play a role in this vision by leveraging Artificial Intelligence in a responsible way to make information more accessible and services more efficient. But privacy, algorithmic bias, information accuracy, digital inequality, professional skills, and financial sustainability are all important considerations. This paper explores the evolution of the role of Artificial Intelligence in libraries and its impact on the vision of Viksit Bharat 2047. It believes that AI should work alongside, not in place of, professional librarians. A combination of intelligent technology and human expertise can help to build inclusive, accessible, innovative, and future-ready libraries.\n ",
-      "authors": [
-        "Adhao, Pramod T."
-      ],
-      "doi": "10.5281/zenodo.24576093",
-      "created": "2026-11-27T03:49:15.380163+00:00",
-      "updated": "2026-11-27T03:49:15.946660+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24575072": {
-      "id": "24575072",
-      "title": "Data Centres Transparency Project: Mapping AI Sovereignties through Civic AI (Australian view)",
-      "description": "This project is designed as a live tracker of the approval, planning and reporting processes surrounding the build out of data centres as a core foundation of AI sovereignty. \nThe intention is to evidence what version of AI sovereignty is being historically-produced in Australia, and the degree to which AI sovereignty competes with conditions supporting Australian democracy.  It uses a Civic AI methodology that introduces agentic workflows with human verification to expand data transparency and information on critical infrastructures and decision-making shaping Australia's future. \nThe live version is at https://datacentres.civicinterplay.io \nData and methodology \nVersion 0.1.0 was an initial snapshot of the project's code repository.\nFrom v0.2.0: the dataset, the datasheet, the method statement, the verification protocol, and the record of which claims survived adversarial checking and which were refuted and corrected.\nFrom v0.3.0: the same set, updated to 27 November 2026, plus rejected_candidates.csv and PRE-REGISTRATION.md.\nWhat's included\n\nsites.csv — tracked sites and projects, one row each. v0.2.0: 126 rows. v0.3.0: 193 rows, of which 23 are [PROPOSED] candidates not yet reviewed.\ncontestation_items.csv — source events (articles, submissions, motions), joined to sites. v0.2.0: 32. v0.3.0: 120.\nrejected_candidates.csv — from v0.3.0: 19 candidate rows checked and rejected, kept as a record of false positives. In v0.2.0 these rows were in sites.csv, marked [REJECTED].\ndata-dictionary.md — every column defined, including what a blank means\nREADME.md — the datasheet: coverage, caveats, and how to reuse it\nMETHODOLOGY.md — how the atlas is compiled, verified and corrected\nFACT-CHECKING-GUIDE.md — the working verification protocol\nVERIFICATION-RECORD.md — adversarial verification results, including the claims that were refuted\nDISCLOSURE-AUDIT.md — a completed audit of what Victorian planning records disclose about energy and water\nPRE-REGISTRATION.md — from v0.3.0: the pre-registered scope and protocol for the Queensland and Northern Territory sweep\nCHANGELOG.md — what changed between deposited versions\n\nNotes\nThroughout this dataset a blank field means the question has not been assessed; an explicit \"Unknown\" or \"None\" means it was assessed and nothing was found. The distinction is deliberate and it is what makes an absence citable. capacity_mw is the clearest case: most tracked sites have no capacity figure in any public record, and that absence is itself the finding.\nresource_conditions records whether the legal instrument of approval imposes any obligation on energy or water use, graded only from the instrument itself — never from an impact statement, an assessment report or a media release. governance_flags records findings about how an approval was handled; an absent flag means the row was not assessed on that dimension, not that it passed.\nHow much of it is verified\nClaim-level. 28 claims have been put through adversarial verification, in which independent agents are tasked with refuting each claim from fresh sources: 20 confirmed, 2 plausible, 6 refuted. The refutation rate is 21%. All six refutations were upheld on independent re-check and corrected in the dataset and in published documents the same day. Every claim, its verdict and its failure mode are listed in VERIFICATION-RECORD.md. Separately, the Victorian disclosure audit checked each checkable planning record in its cohort against the exhibited primary documents; that audit and its caveats are in DISCLOSURE-AUDIT.md.\nRow-level.\nThe classified_by column is a stricter and much narrower measure: it marks a row Human-verified only when a person has walked the row as a whole to a primary or official source under the fact-checking guide. On that bar, the classification of rows by version is:\n\nv0.2.0 (126 rows): 1 Human-verified, 45 Human-entered, 21 Agent, 59 no classification.\nv0.3.0 (193 rows): 51 Human-verified, 41 Human-entered, 41 Agent, 60 no classification.\nRows classified Agent have not been reviewed by a person. They are included in the map and sheet counts and labelled as agent-compiled.\nClaim-level checking has covered considerably more ground than the row-level flag records, because verifying one field on a row does not verify the row. Use classified_by and confidence to filter to the level of assurance your use requires, and read VERIFICATION-RECORD.md for what has actually been tested.\n\nUse of AI\nThis project uses AI agents openly and deliberately as part of a Civic AI methodology. \nCivic AI leverages “massive amounts of data contributed by the public, rapidly synthesizes unstructured and structured content from various sensors” with a view to promoting citizen engagement and participation in planning and decision-making, including transparency of governance processes” (Sieber et al., 2025).\nAgents retrieve and search planning documents, draft row entries, and run research sweeps that must return evidence with URLs. Before findings are published, independent agents are tasked with refuting each claim from fresh sources, and claims are graded confirmed, plausible, refuted or unverifiable. Refuted claims are corrected everywhere they appear. Of 28 claims put through that process, 20 were confirmed and 6 refuted — a refutation rate we publish rather than hide, because it is the honest measure of what the method catches. Further human verification of the records is then undertaken. \nCompute use is logged in the repository.\nSieber, R. Brandusescu, A. Sangiambut, S. and Adu-Daako, A. (2025)  \"What is civic participation in artificial intelligence?\", Environment and Planning B, 52(6), 1388–1406.  DOI 10.1177/23998083241296200\nChanges since v0.2.0\nThe full list is in CHANGELOG.md. Changes between 4 October and 26 November 2026 are recorded in the repository's compute log and in each row's notes. The substantive ones:\nThe title now matches this record: Data Centres Transparency Project: Mapping AI Sovereignties through Civic AI (Australian view).Rows marked [REJECTED] moved out of sites.csv into rejected_candidates.csv.Three new status options record projects that ended before they were built: Withdrawn, Refused and Approval revoked.Human-verified rows went from 1 to 51.\nSites in the ACT, Western Australia, South Australia and Tasmania were added (15–16 November 2026).New South Wales rows were checked against the NSW Major Projects portal (27 November 2026). Five sites were added to the map and three new rows created. Fourteen locations were moved to the portal's map pin. Capacity and status were corrected where the portal differed. Three rows (Amazon $20B, Google Cloud, AWS Sydney Region) describe cloud regions or announcements, not sites; they stay in sites.csv without coordinates.\nThe sheets and trends now count only mapped data centres.\nChanges in v0.2.0\nA governance-flag vocabulary was introduced and then reduced from 11 terms to 3. Flags that merely restated the statutory approval route were retired once the planning pathway field carried that information on its own.A First Nations engagement flag was tested and removed. Its six uses were concentrated in Western Australia and the Northern Territory and on mining projects — a record of where an analyst looked rather than where engagement is unclear. Because a flag is silent both when a row passes and when nobody checked it, an empty result could be read as an absence of concern. Every site in this dataset sits on Country. The replacement, when the work is done, is the statutory record — whether a Cultural Heritage Management Plan was required and approved, assessed with the Registered Aboriginal Party for that Country — not our judgement.The planning pathway vocabulary was made state-neutral. \"State significant development\" was previously used but is New South Wales statute, not other states. It now reads \"State assessed\", covering the equivalent route in each jurisdiction, with the local instrument named per row.A new field, resource_conditions, records whether an approval instrument binds energy or water use at all.\nCiting\nCite the concept DOI 10.5281/zenodo.21026429 to resolve to the latest version, or this version's DOI to cite this snapshot specifically.",
-      "authors": [
-        "Barns, Sarah"
-      ],
-      "doi": "10.5281/zenodo.24575072",
-      "created": "2026-11-27T03:02:52.769807+00:00",
-      "updated": "2026-11-27T03:12:05.242035+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T10:27:26.360699Z",
-  "feed_updated": "2026-12-23T10:27:26.360699Z",
+  "last_checked": "2026-12-23T11:25:38.482830Z",
+  "feed_updated": "2026-12-23T11:25:38.482830Z",
   "published": true,
   "format_revision": 2
 }
