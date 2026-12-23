@@ -1,5 +1,20 @@
 {
   "records": {
+    "25567831": {
+      "id": "25567831",
+      "title": "Recovering 32-Element Multisets from Their Ten-Sums: A Computer-Assisted Resolution of the Moser Pair (32,10)",
+      "description": "We prove, by exact finite certificates, that an arbitrary multiset of 32 integers is uniquely determined by the multiset of its sums over ten distinct indices. No restriction is imposed on entry magnitudes, signs or multiplicities. This case is exceptional for the classical power-sum reconstruction method, since the sixth Moser coefficient vanishes.\nThe proof uses residue-conditioned moments, integer-lattice obstructions, and modular rank certificates. Exhaustive necessary reductions at moduli 2, 3, 7, 14, 28, 5, 10, 15 and 30 leave four configurations: one common residue profile and three unequal-profile orbits. At modulus 60, two count implementations each classify 2,036,994,048 raw refinements, represented by 1,018,497,024 shift-normalized records, and find no nonshift matches. Restricted first-moment rank certificates exclude every one of the 70,797,312 canonical common-parent refinements at each of two primes.\nThe theorem extends to characteristic-zero fields and, by complementation, establishes injectivity of the 22-sum reconstruction map on 32 elements. It resolves the (32,10) instance of Question 7.1 in Dmitri Fomin's 2019 survey and provides a negative instance of Question 7.2: a nontrivial Moser polynomial root need not produce a singular pair. No general classification of the Moser root set is claimed.\nThe accompanying reproducibility supplement contains the exact arithmetic source code, complete proof-critical certificate data, a unified replay driver, historical provenance archives, finite arithmetic witnesses, and SHA-256 integrity checks.\nThis is a computer-assisted mathematical preprint. Generative AI tools were used in developing and checking the mathematical arguments, implementing and testing the exact arithmetic programs, and preparing the manuscript and supplement. AI-assisted verification is not represented as human specialist peer review.",
+      "authors": [
+        "Atwell, Casey"
+      ],
+      "doi": "10.5281/zenodo.25567831",
+      "created": "2026-12-23T13:38:16.718504+00:00",
+      "updated": "2026-12-23T13:38:17.075092+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25565610": {
       "id": "25565610",
       "title": "Replication code for: Headline Packaging, Generative-AI Disclosure, and Dissemination Incentive Decoupling: A Scenario Experiment with Public-Archive Benchmarks",
@@ -298,7 +313,7 @@
       ],
       "doi": "10.5281/zenodo.25539159",
       "created": "2026-12-22T23:11:07.446446+00:00",
-      "updated": "2026-12-23T08:31:55.411042+00:00",
+      "updated": "2026-12-23T13:52:33.682157+00:00",
       "publication_date": "2026-12-22",
       "rules": [
         "AI and cultural heritage"
@@ -7961,31 +7976,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24583861": {
-      "id": "24583861",
-      "title": "MedAIN v1.1.0: Seven-Author Reproducibility and Mechanism-Failure Audit in Retinal Segmentation",
-      "description": "MedAIN v1.1.0 — Seven-Author Reproducibility and Mechanism-Failure Audit\nThis release updates the MedAIN research reproducibility repository to reflect the revised seven-author manuscript and its evidence-bounded evaluation of acquisition-sensitivity attenuation in retinal image segmentation.\nWhat's New\n\nUpdated manuscript authorship, affiliations, contact information, and CRediT contributions.\nDesignated Mojtaba Jahanian as the primary corresponding author and Sadia Din as the co-corresponding author.\nUpdated the README and AUTHORS documentation.\nClarified the distinction between acquisition-sensitivity attenuation and external predictive generalization.\nDocumented the negative findings and limitations of the retrospective mechanism-failure analysis.\nPreserved existing research code, results, figures, and historical provenance records.\n\nScientific Scope\nMedAIN does not demonstrate consistent predictive superiority over strong domain-generalization baselines. The research instead investigates the limits of acquisition-sensitivity attenuation and its relationship to segmentation utility.\nSome historical Stage 9B artifacts remain unavailable. Consequently, this release does not claim complete end-to-end reproducibility.\nAuthors\nMehdi Hosseinzadeh; Parisa Khoshvaght; Ayoub Alsarhan; Muhammad Tariq Sadiq; Thantrira Porntaveetus; Sadia Din; Mojtaba Jahanian.\nRepository and DOI\nRepository: https://github.com/Mojtaba-jahanian/MedAIN-Reproducibility\nZenodo Concept DOI: https://doi.org/10.5281/zenodo.23400826\nPrevious archived version: https://doi.org/10.5281/zenodo.23400827\nVersion-specific DOI for v1.1.0: https://doi.org/10.5281/zenodo.24583861\nPublication Status\nThe associated seven-author manuscript is under preparation and has not yet been accepted for journal publication.\nThis release is a research reproducibility archive, not a peer-reviewed publication.",
-      "authors": [
-        "Hosseinzadeh, Mehdi",
-        "Khoshvaght, Parisa",
-        "Alsarhan, Ayoub",
-        "Sadiq, Muhammad Tariq",
-        "Porntaveetus, Thantrira",
-        "Din, Sadia",
-        "Jahanian, Mojtaba"
-      ],
-      "doi": "10.5281/zenodo.24583861",
-      "created": "2026-11-27T09:47:36.954342+00:00",
-      "updated": "2026-11-27T10:01:51.326520+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T13:26:08.250182Z",
-  "feed_updated": "2026-12-23T12:31:35.374372Z",
+  "last_checked": "2026-12-23T14:27:31.381939Z",
+  "feed_updated": "2026-12-23T14:27:31.381939Z",
   "published": true,
   "format_revision": 2
 }
