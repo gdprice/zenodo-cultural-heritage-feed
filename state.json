@@ -1,5 +1,23 @@
 {
   "records": {
+    "25561098": {
+      "id": "25561098",
+      "title": "RESO International Magazine | December 2026 Special Edition: Global Leadership, Holidays Shaping Society, AI Inequality, Human Rights and Environmental Regeneration",
+      "description": "RESO International Magazine – December 2026 Special Edition\nVolume 02 | Special Edition 02 | December 2026\nThe December 2026 Special Edition of RESO International Magazine: The Magazine for Thinkers and Change-Makers explores the relationship between global leadership, social transformation, human experience and contemporary societal challenges.\nPublished under the theme “Global Leadership: The Path You Choose – Holidays Shaping Society,” this special edition brings together interdisciplinary perspectives on social inequality, artificial intelligence, addiction, environmental sustainability, regenerative living and the diverse experiences associated with holidays and contemporary society.\nThe issue features the following contributions:\n\n\nMy Personal Witnessing of the End of an Alcoholic – Dr. Massoud Toussi, M.D. An experiential reflection on alcohol dependence, human dignity, deteriorating relationships, social isolation and the importance of compassion.\n\n\nAddressing Disparities Between the Global North and Global South – Ritu Chopra. An exploration of global inequalities in artificial intelligence, including technological infrastructure, investment, language representation, research capacity, digital dependence and AI governance.\n\n\nRegeneration as a Way of Life – Mark Meer. A perspective on permaculture, regenerative agriculture, water conservation, sustainable living and the relationship between ecological regeneration and social well-being.\n\n\nDecember – The Path You Choose – Gitta Toussi, Executive MBA. A reflection on global holiday experiences, personal transformation, ethical choices, resilience, leadership and the complexities of contemporary human society.\n\n\nThe special edition also features a historical German lemon and pomegranate relish recorded in Marx Rumpolt's Ein new Kochbuch (1581), connecting historical food traditions with cultural heritage and seasonal experiences.\nThematic focus:Global leadership; artificial intelligence and social inequality; Global North–Global South disparities; alcohol dependence and human relationships; environmental regeneration; permaculture; sustainable development; social resilience; cultural diversity; ethical leadership; and social transformation.\nPublication information:\n\n\nPublication: RESO International Magazine\n\n\nIssue: December 2026 Special Edition\n\n\nVolume: 02\n\n\nIssue Number: SE Issue 02\n\n\nPublisher: RESO Research\n\n\nPublication and Distribution Manager: Dr. Surender Kumar\n\n\nEditorial Director: Gitta Toussi\n\n\nWebsite: https://www.resoresearch.org/\n\n\nMagazine webpage: https://www.resoresearch.org/reso-international-magazine\n\n\nZenodo community: https://zenodo.org/communities/theresoreview/records\n\n\nThis publication is intended to encourage interdisciplinary knowledge exchange, critical thinking, global awareness and dialogue on contemporary social, technological, environmental and cultural challenges.\nOpen Access: This edition is digitally archived on Zenodo to support public accessibility, academic discoverability and long-term digital preservation.\nThe views and opinions expressed in individual contributions belong to their respective authors and do not necessarily represent the views of RESO or its editorial team.",
+      "authors": [
+        "Dr. Massoud Toussi, M.D. Author | Entrepreneur | Anesthesiologist Germany",
+        "Ritu Chopra AI Ethics and Governance Advisor USA",
+        "Mark Meer Permaculture Designer Italy",
+        "Gitta Toussi, Executive MBA Transformational Leadership Architect | Strategic Agile Coach & Founder USA"
+      ],
+      "doi": "10.5281/zenodo.25561098",
+      "created": "2026-12-23T10:07:04.493988+00:00",
+      "updated": "2026-12-23T10:07:04.803067+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25558468": {
       "id": "25558468",
       "title": "Open Agent Attestation (OAA): verifiable evidence for AI governance",
@@ -7964,25 +7982,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24563170": {
-      "id": "24563170",
-      "title": "Reproducibility package for the PhD thesis \"Memory Hierarchy in High-Performance Computing and Artificial Intelligence Systems: Analytical Modelling, Performance Prediction, and Benchmarking\"",
-      "description": "Code, input files, run records, console logs and profile data behind the PhD thesis \"Memory Hierarchy in High-Performance Computing and Artificial Intelligence Systems: Analytical Modelling, Performance Prediction, and Benchmarking\" (Academy of Scientific and Innovative Research, AcSIR; CSIR - National Institute for Data Science and AI, Bengaluru). The thesis tests performance and capacity predictions in three studies, with predictions frozen in git tags before the held-out runs:\nStudy 1 (Chapter 3): VASP 6.3.0 on four AMD EPYC systems (7763, 7773X, dual 7543, 9684X): rank-thread split, L3 capacity (resctrl cache-allocation experiment X1), a thread-scaling model against persistence, and a fixed four-threads-per-rank rule. 45 runs (2022) and the 9684X campaign (2026), with OUTCAR, OSZICAR, vasprun.xml, bindings, hardware-counter time series and AMD uProf profiles.\nStudy 2 (Chapter 4): the Memory Capacity Estimation Model (MCEM) for transformer training and inference, validated on an NVIDIA RTX A6000 and an AMD Radeon Pro W7900 (pre-registered phases g1-g4 and a boundary test).\nStudy 3 (Chapter 5): the refbench registry of checkable requirements for AI benchmark records, the GPU ranking-sensitivity campaign (347 configurations) and the registered positive control X4.\nFiles. The zip holds everything that reproduces the thesis results; README.md gives the map, the commands and the checks, and REPRODUCTION-CHECK.md the result of re-running them on an unpacked copy. The vasp2022-* and vasp2026-* archives hold the large console logs and uProf collections; their SHA-256 values are in SHA256SUMS.txt.\nNot included. VASP source code, binaries, build templates and POTCAR files (licensed by VASP Software GmbH). The POTCAR header block that VASP copies into each OUTCAR has been replaced by a marker line. The five inputs come from the VASP 6.3.0 test suite.\nCode: MIT licence. Data, results and documentation: CC BY 4.0.",
-      "authors": [
-        "Brahma, Manmohan"
-      ],
-      "doi": "10.5281/zenodo.24563170",
-      "created": "2026-11-26T15:06:13.242636+00:00",
-      "updated": "2026-11-26T15:11:25.775699+00:00",
-      "publication_date": "2026-11-26",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T09:26:41.564928Z",
-  "feed_updated": "2026-12-23T09:26:41.564928Z",
+  "last_checked": "2026-12-23T10:27:26.360699Z",
+  "feed_updated": "2026-12-23T10:27:26.360699Z",
   "published": true,
   "format_revision": 2
 }
