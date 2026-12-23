@@ -1,5 +1,20 @@
 {
   "records": {
+    "25551545": {
+      "id": "25551545",
+      "title": "Libraries and Artificial Intelligence",
+      "description": "However, the use of Artificial Intelligence (AI) is revolutionizing the librarianship profession in various ways by enhancing library functioning, information management, and service provision. It can make daily tasks easier, faster and more convenient, improve information access and offer user friendly services. This paper looks into the major applications of AI in libraries, such as cataloguing, classification, circulation, Online Public Access Catalogue (OPAC), reference services, collection development, indexing, digital libraries and preservation. It explains the use of technologies like Machine Learning and Natural Language Processing, expert systems, robotics, data mining, and Generative AI in enhancing access to information resources. Additionally, the paper lists the advantages of AI, such as its efficiency, error reduction, resource optimization, and user satisfaction. But issues like funding constraints, low technological capabilities, lack of skilled employees, data privacy, copyright, algorithmic bias and information security are significant concerns. The study highlights the need to empower AI to act as an assistant, not a replacement, for librarians, based on a review of relevant literature. It is clear that a proper infrastructure, professional skills training, a code of conduct, and a cooperative approach are necessary for responsible AI use within the library.\n ",
+      "authors": [
+        "Deshmukh, Minal Diliprao"
+      ],
+      "doi": "10.5281/zenodo.25551545",
+      "created": "2026-12-23T04:12:34.133611+00:00",
+      "updated": "2026-12-23T04:12:34.502744+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25547577": {
       "id": "25547577",
       "title": "Copeland Ontologic Registry and Decision Environment Specification (DES): A Revision-Tracked Architecture for Executable Inquiry, Research Construction, Evidence Governance, and Analytical Reasoning",
@@ -7965,25 +7980,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24547429": {
-      "id": "24547429",
-      "title": "Technology for Promoting Indigenous Knowledge among Youth",
-      "description": "Indigenous Knowledge (IK) is the knowledge, skills, values, and practices developed by communities through interaction with their cultural and natural environments over generations. Indigenous Knowledge is important for preservation of cultural identity and promotion of sustainable development. Yet, it is threatened by globalization, modernization, and the growing influence of digital culture. Younger generation are moving away from the traditional knowledge systems due to changing lifestyles and educational priorities. It is in this context, technology has emerged as a powerful tool for preserving, documenting, disseminating, and revitalizing indigenous knowledge. This conceptual paper discusses the role that technology plays in promoting indigenous knowledge amongst the youth through digital archives, social media, mobile learning applications, artificial intelligence, virtual reality, and online educational platforms. This paper attempt to discuss opportunities and challenges of integrating indigenous knowledge with technological innovations. The study points out that technology can serve as a bridge between traditional wisdom and modern education reinforcing cultural identity and supporting sustainable development. The paper concludes that the effective and ethical use of technology in preserving indigenous heritage for future generations relies on collaboration among educational institutions, governments, technology developers, and indigenous communities are essential for ensuring.",
-      "authors": [
-        "Suokhrie, Dr. Kevizakielie"
-      ],
-      "doi": "10.5281/zenodo.24547429",
-      "created": "2026-11-26T02:23:34.632971+00:00",
-      "updated": "2026-11-26T02:23:35.186332+00:00",
-      "publication_date": "2026-11-21",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T03:29:35.443948Z",
-  "feed_updated": "2026-12-23T02:28:45.450431Z",
+  "last_checked": "2026-12-23T04:28:23.861030Z",
+  "feed_updated": "2026-12-23T04:28:23.861030Z",
   "published": true,
   "format_revision": 2
 }
