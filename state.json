@@ -1,5 +1,71 @@
 {
   "records": {
+    "25557481": {
+      "id": "25557481",
+      "title": "Hybridná vojna ako fenomén medzinárodných vzťahov",
+      "description": "Učebnica pre vysoké školy Hybridná vojna ako fenomén medzinárodných vzťahov systematicky vysvetľuje hybridné pôsobenie, vplyvové a kybernetické operácie a demokratickú odolnosť. V siedmich kapitolách postupuje od moci, konfliktu a vojny cez koncept hybridných hrozieb, neštátnych aktérov a informačné, psychologické a kybernetické nástroje k regionálnym dimenziám a odpovediam v oblasti práva, inštitúcií a odolnosti. Text spája analýzu hrozieb s otázkou, ako sa môže demokratický štát brániť bez oslabenia právneho štátu a slobody prejavu. Obsahuje otázky na zopakovanie, analytické úlohy a seminárne simulácie. Učebnica pre vysoké školy je určená študentom politológie, medzinárodných vzťahov a bezpečnostných štúdií a vychádza ako výstup projektu KEGA č. 014UPJŠ-4/2025.The textbook Hybrid War as a Phenomenon of International Relations offers a systematic account of hybrid activity, influence and cyber operations, and democratic resilience. Its seven chapters move from power, conflict and war to the concept of hybrid threats, non-state actors, informational, psychological, and cyber instruments, regional dimensions, and responses based on law, institutions, and resilience. The text links the analysis of threats with the question of how a democratic state can defend itself without weakening the rule of law and freedom of expression. It includes review questions, analytical tasks, and seminar simulations. It is intended for students of political science, international relations, and security studies and is an output of KEGA project No. 014UPJŠ-4/2025.Recenzenti: prof. PhDr. Ján Liďák, CSc.; doc. PhDr. Rastislav Kazanský, PhD., EMBAGrant: KEGA č. 014UPJŠ-4/2025 \"Internacionalizácia, inovácia a modernizácia modulového vzdelávania v politických vedách\".",
+      "authors": [
+        "Dubóczi, Peter",
+        "Jakabovič, Lukáš"
+      ],
+      "doi": "10.33542/HVA-0596-2",
+      "created": "2026-12-23T07:56:29.311514+00:00",
+      "updated": "2026-12-23T07:56:29.507511+00:00",
+      "publication_date": "2026-12-21",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
+    "25556962": {
+      "id": "25556962",
+      "title": "Artificial Intelligence and Business Analytics for the   Preservation and Commercialization of Traditional Indian Knowledge System",
+      "description": "Traditional Indian knowledge encompasses diverse systems of practice and expertise, including traditional medicine, agriculture, food processing, textiles, crafts, architecture, ecological management and oral traditions. Much of this knowledge is transmitted through practice, community institutions and regional languages, which can make documentation, intergenerational transfer and market access difficult. This paper examines how artificial intelligence (AI) and business analytics may support the ethical documentation, discovery, preservation and responsible commercialization of such knowledge. Using a conceptual, secondary-source review, it connects scholarship and policy material on intangible cultural heritage, India’s Traditional Knowledge Digital Library (TKDL), and digital transformation in small andmedium-sized enterprises. Potential applications include multilingual speech-to-text systems, text mining, knowledge graphs, sentiment analysis, demand forecasting, recommendation systems and traceability tools. The paper argues that technical capability alone is insufficient: community consent, attribution, access controls, benefit-sharing, data quality and human oversight must shape the entire lifecycle. It proposes a community-centred framework linking documentation, validation, analytics, market development and monitoring. Because this is a conceptual review rather than field research, the proposed benefits are hypotheses for future evaluation, not measured outcomes. The study concludes that AI should augment knowledge holders and local enterprises, not replace their authority over cultural knowledge. ",
+      "authors": [
+        "Bakade, Ananya Jayesh"
+      ],
+      "doi": "10.5281/zenodo.25556962",
+      "created": "2026-12-23T07:41:07.397947+00:00",
+      "updated": "2026-12-23T07:41:08.334993+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25556956": {
+      "id": "25556956",
+      "title": "Adamant OS: A Zero-Shell, Zero-Proxy Agent-Native Bare-Metal Cloud Operating System with Capability-Attenuated Namespaces, Merkle Copy-on-Write Storage, and Lean 4 AArch64 Executive Equivalence",
+      "description": "Published in certXiv: https://certxiv.org/abs/certxiv:2612.00177v1 (certxiv:2612.00177v1, Version 1, published on certxiv.org on 23 December 2026). certXiv is the primary publication record; this Zenodo deposit archives the finalized linked distribution edition.certXiv verification results and scope for edition certxiv:2612.00177v1:Sandboxed Reproducibility Replay (PASSED — earned tier TCB-2, Reproducible Compute): An isolated Docker sandbox replay (--network=none, --cap-drop=ALL, read-only filesystem) of verify_adamant_paper.py at commit fc1eac0616065ebc7505e4c5140f197f3b01d111 of tommac/adamant (74 files hashed; SHA-256 Merkle root 8d19958fee7d1d6d9765490bace9be8c97798d56a9bacf44844f7a192447634d) exited 0 (verified in replay job job-e325f898cedf). Verified scope in sandbox: source text audit confirming zero sorry and zero custom axioms across AdamantProof/Arm64Verified.lean (132 theorems) and AdamantProof/OSInvariants.lean (14 theorems); set parity across all 19 BAIFAI .bfc OS modules and 117 executive functions; pinned SHA-256 digest of the self-hosted BAIFAI guest compiler (toolchain/rebuilt.bf, 4542965b...); independent SHA-256 Merkle root reconstruction of the factory ADMNTCOW copy-on-write volume (63f25963539b5f683e6eb8261588bb69311f9ae7ba842501952609915c4efc64); and execution of the decoded AArch64 native<offset> machine instructions across >2,500 boundary and randomized 64-bit test vectors against all 10 specification functions in OSInvariants.lean.Bibliography Audit (PASSED): 18/18 references resolved and title-matched against Crossref and certXiv registry records (0 unresolved, 0 ghost or mismatched citations).Formal Proof Kernel Replay (PASSED — earned tier TCB-0, Kernel-Verified): An isolated single-use GitHub Actions replay (job job-b3185cf8ed2a) on Lean 4 (v4.37.1) at commit fc1eac0616065ebc7505e4c5140f197f3b01d111 (74 files hashed; SHA-256 Merkle root 8d19958fee7d1d6d9765490bace9be8c97798d56a9bacf44844f7a192447634d) ran lake build (exit 0, 9 jobs, zero sorry, standard logical axioms {propext, Classical.choice, Quot.sound} audited by #print axioms) and independent kernel replay lake env leanchecker AdamantProof.Arm64Verified AdamantProof.OSInvariants AdamantProof (exit 0), earning TCB-0 (Kernel-Verified). Note on declaration indexing: certXiv's declaration indexer recorded the first 50 top-level kernel-checked declarations in Arm64Verified.lean (signedLT, zero_iff, shift_mask, binary_correct, select_correct, movk_correct, wide_correct, spill, load_correct, row_correct, rows_correct, function_correct, lookup_correct, linked_correct, and per-procedure checked* theorems), leaving the 10 later-offset/namespaced author claim mappings unlinked in the automated 50-declaration table even though lake build and leanchecker verified all three compiled libraries (146 theorems total; standalone template proof/Arm64.lean is not imported by lakefile.lean).Unavailable / Unverified Checks in the Sandbox: The certXiv sandbox does not boot bare-metal ARM64 UEFI hardware on AWS EC2 Graviton (t4g.nano), execute the 9-stage Unicorn ARM64 W^X emulator (tools/check_emulation.py), or provision live Let's Encrypt ACME v2 certificates; furthermore, the 211,427-token AArch64 assembly hardware abstraction layer (hal/arm64/*.S: UEFI entry, MMU/exception register installation, polling ENA/NVMe DMA rings, and multi-round cryptographic loops) lies outside the Lean 4 theorem boundary.Community Peer Reviews (PENDING): 0 published human community peer reviews at time of deposit.Requested Tier & Automated AI Review Score (separate from verification results): Author-requested tier on certXiv: TCB-0. certXiv automated AI rubric review (rev-91f0b5f693a5, an automated language-model rubric assessment separate from formal or reproducibility checks): queued (queued_cli) at time of deposit.Abstract: Conventional server operating systems retain an interactive human-teletype architecture: remote terminal daemons (sshd on TCP port 22), pseudo-terminals (PTY), command shells (/bin/sh), ambient superuser privileges (UID 0), filesystem-resident cryptographic private keys, and external C reverse proxies (such as Nginx and OpenSSL) layered atop separate filesystems and database processes. When autonomous AI agents replace human administrators as the primary operators of cloud servers, interactive text shells add no expressive capability while introducing command-injection surfaces, non-transactional partial mutations, unstructured screen-scraping diagnostics, and ambient secret exfiltration paths. We present Adamant OS 1.0, a bare-metal 64-bit ARMv8-A cloud operating system and native RFC 8446 TLS 1.3 Beacon server written in the content-addressed Flat-SSA language BAIFAI 2.0 paired with an audited AArch64 hardware abstraction layer (BOOTAA64.EFI, 229,888 bytes; 0 bytes of C, 0 bytes of Rust, 0 bytes of Go, 0 bytes of Linux, no Nginx or reverse proxy, no shell, and no port 22). Humans consume the HTTPS web applications and transactional APIs hosted on Adamant, whereas authorized AI agents operate instances directly over Native TLS 1.3 (:443) through two machine-native control planes: cache-line-sized 64-byte binary ADMNTACP frames (POST /_acp) and a 23-tool Streamable HTTP Model Context Protocol portal (POST /mcp). Re-engineering Bell Labs Plan 9 abstractions without human text, Adamant enforces monotonic rfork namespace attenuation where unmounted subsystems are unnameable (404), a hardware-seeded /factotum signing enclave enabling zero-key-export Let's Encrypt ACME v2 certificate provisioning, dual-ring 256-bit SHA-256 Merkle copy-on-write NVMe persistence unifying static web inodes, versioned Compare-And-Swap key-value tuples, and eight immutable /dump snapshots, and a proof-carrying .bf capsule admission gate. Across 19 BAIFAI modules, all 117/117 executive functions pass deductive totality checking (baifai build-total; 9,274 AArch64 words, bounded stack 976 B) and are verified by 146 pure-kernel Lean 4 (v4.37.1) theorems (132 AArch64 translation-equivalence theorems plus 14 BitVec 64 OS security and recovery theorems) with zero sorry and zero custom or native-reflection axioms. We evaluate Adamant across Lean 4 replay, 9-stage Unicorn ARM64 W^X emulation (8,229 4 KiB pages), and physical AWS EC2 Graviton (t4g.nano) bare-metal UEFI silicon achieving 2.65--3.18 s ARM PSCI hardware reboot recovery, and strictly delineate the trust boundary between the Lean-verified BAIFAI executive and the audited AArch64 assembly HAL.Author accountability and AI-use disclosure: Tom Maciejewski conceived and directed the Adamant OS research and engineering program (a zero-shell, zero-proxy bare-metal cloud operating system written in BAIFAI for autonomous AI operation), defined its security, verification, and cloud qualification requirements, reviewed the artifacts and manuscript, and takes full responsibility for all contents of this record in accordance with Zenodo's generative AI policy. Google Antigravity (powered by Gemini 4 Carbon, gemini-4-carbon) was used substantively to assist with implementing the BAIFAI OS modules and AArch64 HAL, formalizing the 146 Lean 4 (v4.37.1) theorems and verify_adamant_paper.py verification suite, and drafting the LaTeX manuscript; all formal claims, 18 verified references, cryptographic digests, and hardware qualification results are grounded in replayable repository artifacts.Edition: certxiv:2612.00177v1 · Primary Article Link: https://certxiv.org/abs/certxiv:2612.00177v1 · Replay Commit: fc1eac0616065ebc7505e4c5140f197f3b01d111 · SHA-256 Merkle Root: 8d19958fee7d1d6d9765490bace9be8c97798d56a9bacf44844f7a192447634d (Note: certxiv-2612.00177.pdf in this archive is the finalized linked distribution copy adding the clickable page-1 Published in certXiv header linking to https://certxiv.org/abs/certxiv:2612.00177v1; the initial pre-assignment PDF submitted at URL assignment time is archived separately.)",
+      "authors": [
+        "Maciejewski, Tom"
+      ],
+      "doi": "10.5281/zenodo.25556956",
+      "created": "2026-12-23T07:35:26.534361+00:00",
+      "updated": "2026-12-23T07:36:15.263472+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25556679": {
+      "id": "25556679",
+      "title": "UNESCO and IFLA's Vision For AI-Enabled Libraries: Opportunities, Challenges, and Future Prospects in the  Digital Knowledge Society  Policy analysis and illustrative quantitative research design",
+      "description": "Artificial intelligence is revolutionizing library discovery, description, reference services and knowledge management. This paper reflects on the complementary visions of the United Nations Educational, Scientific and Cultural Organization (UNESCO) and the International Federation of Library Associations and Institutions (IFLA) on equitable access, professional capacity, and responsible innovation. The study combines a comparative policy analysis and a proposed cross-sectional survey of 300 library professionals in four institutional categories. An example dataset is used to demonstrate the analytical design, without collected responses. Descriptive statistics, internal consistency, rank correlations, group comparisons and robust multiple regression are computed on the generated item-level records. The mean adoption score is illustratively 3.22 on a five-point scale; policy awareness scores are lower. The correlation between digital competency and adoption is positive (rho = 0.522). The regression explains 50.1% of the variation generated. Such numerical associations are reflections of the assumptions that generate the data and cannot establish real professional behavior. The separately sourced policy and research literature identifies opportunities in intelligent discovery, multilingual access and operational efficiency, as well as concerns about privacy, bias, intellectual property and resource disparities. The study proposes a staged governance framework linking infrastructure, professional competencies, ethical safeguards and inclusive services. Empirical validation requires real fieldwork before conclusions can be drawn for the population.",
+      "authors": [
+        "Dr. S S Devika",
+        "Sunil Kumar",
+        "Dr. Gaikwad Ganesh Sandu",
+        "Naina",
+        "Patel Amit Kumar"
+      ],
+      "doi": "10.5281/zenodo.25556679",
+      "created": "2026-12-23T07:31:08.350922+00:00",
+      "updated": "2026-12-23T07:31:08.813264+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25556057": {
       "id": "25556057",
       "title": "Artificial Intelligence in Library Services: Transforming Academic Libraries for Sustainable Future",
@@ -7914,70 +7980,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24559611": {
-      "id": "24559611",
-      "title": "AI And the Future of Libraries in Viksit Bharat 2047",
-      "description": "Abstract\n         AI is proving to be a game-changer in the world of library and information services. With the explosion of digital information and intelligent technologies, libraries are undergoing dramatic transformation, a transformation that has traditionally been the domain of the collector, organizer, preserver, and disseminator of knowledge. Artificial Intelligence can improve information retrieval, reference services, cataloguing, metadata creation, collection management, digitization, preservation, and user support. It can help to minimize repetitive tasks, find relevant information more easily, and deliver more personalized and faster services The development of intelligent libraries is of special importance in the context of Viksit Bharat 2047. To build a developed India, there is a need for a robust knowledge infrastructure which enables education, research, innovation, digital inclusion, and lifelong learning. Libraries can play a role in this vision by leveraging Artificial Intelligence in a responsible way to make information more accessible and services more efficient. But privacy, algorithmic bias, information accuracy, digital inequality, professional skills, and financial sustainability are all important considerations. This paper explores the evolution of the role of Artificial Intelligence in libraries and its impact on the vision of Viksit Bharat 2047. It believes that AI should work alongside, not in place of, professional librarians. A combination of intelligent technology and human expertise can help to build inclusive, accessible, innovative, and future-ready libraries.\n ",
-      "authors": [
-        "Adhao, Pramod T."
-      ],
-      "doi": "10.5281/zenodo.24559611",
-      "created": "2026-11-26T12:04:47.484338+00:00",
-      "updated": "2026-11-26T12:04:47.942349+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24557017": {
-      "id": "24557017",
-      "title": "Artificial Intelligence and Generative AI in Academic Libraries: An Analysis of Institutional Readiness, Professional Competencies, and Future Prospects in Indian Universities",
-      "description": "Artificial Intelligence (AI) and Generative AI are transforming academic libraries by enabling intelligent information retrieval, automated services, and research support. This study examines their potential applications in Indian university libraries, focusing on institutional readiness, professional competencies, challenges, and future prospects. Based on secondary data, the study adopts a descriptive and analytical approach to review AI developments, INFLIBNET initiatives, emerging AI tools, and digital knowledge infrastructure. The analysis highlights opportunities in library automation, literature discovery, personalised services, and scholarly communication. It also identifies challenges related to infrastructure, funding, professional skills, data privacy, and ethical governance. The study emphasises the need for institutional policies, continuous professional development, and responsible AI adoption to strengthen the efficiency, accessibility, and research-support capacity of Indian university libraries.",
-      "authors": [
-        "Suresh Kumar"
-      ],
-      "doi": "10.5281/zenodo.24557017",
-      "created": "2026-11-26T11:26:45.128428+00:00",
-      "updated": "2026-11-26T11:26:45.719838+00:00",
-      "publication_date": "2026-11-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24557256": {
-      "id": "24557256",
-      "title": "AI And Digital Libraries: A Study of Changing Library Services for Viksit Bharat 2047",
-      "description": "Abstract: -                                                                                                                                                         \nThe nature of library services is changing rapidly with the development of digital technologies and Artificial Intelligence(AI). Digital libraries have made it possible to access information beyond the physical boundaries of a library. The present examines the changing nature of digital library services in the context of Artificial Intelligence and considers their relevance to the vision of Viksit Bharat 2047.The study focuses on major areas such as information search, reference services, collection management, information retrieval, user support, digital preservation and information literacy. It also discusses the study is based mainly on books and reference literature related to digital libraries, artificial intelligence, library automation, information science and knowledge management. The study finds human judgment, professional ethics, privacy, information quality and digital skills remain essential. Indian libraries should adopt AI gradually according to their users needs, available infrastructure and institutional priorities. Such as approach can help libraries contribute effectively to the knowledge-based and sustainable development envisioned under Viksit Bharat 2047. \n ",
-      "authors": [
-        "Patil, Anita P."
-      ],
-      "doi": "10.5281/zenodo.24557256",
-      "created": "2026-11-26T10:35:35.809062+00:00",
-      "updated": "2026-11-26T10:35:36.415131+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24556226": {
-      "id": "24556226",
-      "title": "Exact Reconstruction Depth, Exceptional 3-Adic Roots, and Projective Nilpotent Geometry in Matrix Logarithmic Dynamics",
-      "description": " \nThis preprint develops a computer-assisted classification of reconstruction depth in a finite canonical atlas of 3-adic matrix logarithmic dynamics. The investigation forms part of the FPMT-24 / Reconstruction Theory research programme.\nThe mathematical model is constructed from nonscalar invertible matrices over the finite field F₃, nonzero trace-zero perturbations, and nonzero matrix directions. A deterministic enumeration of 95,680 canonical triples identifies 3,096 return-norm matches and selects 296 active matrix logarithmic response families.\nUniform analytic coefficient bounds and exact finite jet certificates establish a two-branch reconstruction-depth law for all perturbation depths m ≥ 3. The active families are partitioned into two branches containing 216 and 80 triples, respectively.\nAt the exceptional depth m = 2, a complete disjoint cylinder partition identifies 44 critical families. Each exceptional cylinder admits a scalar isometric coordinate and contains a unique common matrix root. Exact rational polynomial identities establish that the 44 exceptional roots reduce to 12 distinct 3-adic root values.\nThe corresponding matrix responses admit a rank-one nilpotent factorization. Their invariant lines realize the four projective directions of the projective line P¹(F₃).\nCombining the finite cylinder classification with the analytic root law yields an exact valuation distribution under normalized Haar measure. The distribution exhibits a geometric tail with ratio 1/3 and an exact expected reconstruction depth of 1059/296.\nThe accompanying JR.27 computational verifier uses only the Python standard library and reproduces the finite classification, exact rational identities, Hensel root certificates, negative certificate tests, and canonical SHA-256 verification records.\nThe publication package includes the mathematical manuscript, LaTeX source, executable Python verifier, machine-readable certificates, reproduction logs, mathematical audit, literature review, and licensing documentation.\nThe results are restricted to the specified canonical model and perturbation depths m ≥ 2. No classification of arbitrary 3-adic lifts, general theorem for m = 1, physical interpretation, or definitive claim of literary priority is made.\nThis is an author-approved, computer-assisted mathematical preprint that has not undergone external peer review.\nPrincipal mathematical results\n\nComplete enumeration of 95,680 canonical matrix triples.\nIdentification of 296 active matrix logarithmic response families.\nExact two-branch reconstruction-depth classification: 216 + 80.\nUniform analytic bounds for higher-order logarithmic coefficients.\nComplete valuation-cylinder classification at perturbation depth m = 2.\nExistence and uniqueness of common matrix roots in 44 exceptional cylinders.\nExact analytic reduction of 44 exceptional roots to 12 distinct root values.\nRank-one nilpotent factorization associated with the four directions of P¹(F₃).\nExact Haar valuation distribution with a geometric tail of ratio 1/3.\nExact expected reconstruction depth E[D] = 1059/296.\nReproducible finite certificates and negative certificate tests.\n\nAll results are formulated within the explicitly defined canonical model.\nAI Assistance Disclosure\nGenerative artificial intelligence was used as a research assistance tool during the development of this work, including mathematical exploration, proof drafting, Python implementation, computational verification, manuscript preparation, and editorial revision.\nThe author reviewed and approved the final manuscript and publication package and retains responsibility for the mathematical claims, interpretation, and publication of the work.\nAI-assisted verification does not constitute independent external peer review.\nCopyright © 2026 Ivo Vajc.\nThe mathematical manuscript and accompanying documentation are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).\nThe accompanying Python source code and computational verification software are licensed under the MIT License.\nPublication of the manuscript and application of both licenses were explicitly approved by the author on 26 November 2026.\n ",
-      "authors": [
-        "Vajc, Ivo"
-      ],
-      "doi": "10.5281/zenodo.24556226",
-      "created": "2026-11-26T10:08:41.936046+00:00",
-      "updated": "2026-11-26T10:08:42.701701+00:00",
-      "publication_date": "2026-11-26",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T07:28:09.293238Z",
-  "feed_updated": "2026-12-23T07:28:09.293238Z",
+  "last_checked": "2026-12-23T08:28:23.304434Z",
+  "feed_updated": "2026-12-23T08:28:23.304434Z",
   "published": true,
   "format_revision": 2
 }
