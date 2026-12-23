@@ -1,5 +1,21 @@
 {
   "records": {
+    "25578204": {
+      "id": "25578204",
+      "title": "Report on Preparation of Discussion Deck for Workshops",
+      "description": "This report documents preparatory research conducted by WP6 (CITY University of London) on issues related to the interface of Intellectual Property (IP) and culinary Intangible Cultural Heritage (cICH), particularly in connection with recipes and dishes. The report documents research on the following perspectives:\n\nResearch on culinary creations (recipes and dish presentations) as protectable subject matter by Intellectual Property Rights (IPRs): Reviewed literature and research discussions intersect Intangible Cultural Heritage (ICH) and IPRs, and acknowledge the underlying tensions between both systems.\nResearch on how, and to what extent, legal protection of culinary subject matter interplays and co-exists with the social norms and the “hospitality” and “sharing and borrowing” culture underpinning the culinary industry: Activities including documenting culinary professionals’ perspectives and views on IP protection of culinary products, particularly in the current context of their increased commodification and, especially, in light of the use of digital and data technologies (especially social media and generative Artificial Intelligence) in the culinary domain.\nResearch identifying possible alternative mechanisms to reconcile IPRs with ICH and sustainability goals.\n\nThe preparatory activities for the discussion deck comprised two components: desk-based research and qualitative research employing semi-structured interviews with culinary professionals. WP6’s findings from both desk-based and qualitative research, along with input from other RELISH WPs, will inform which topics and contents will be prioritised for the discussion deck.\nThe report is a deliverable (D6.1) for the European Union-funded RELISH (Reframing European gastronomy Legacy through Innovation, Sustainability and Heritage) project, which innovates culinary recipes as digital and cultural tools to promote cultural heritage and connect with emerging adults. ",
+      "authors": [
+        "Bonadio, Enrico",
+        "Camarena López, José"
+      ],
+      "doi": "10.5281/zenodo.25578204",
+      "created": "2026-12-23T18:51:59.664141+00:00",
+      "updated": "2026-12-23T18:51:59.935941+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25577695": {
       "id": "25577695",
       "title": "Teaching AI literacy to older adults at a public library: a curriculum design and evidence review",
@@ -7972,26 +7988,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24601995": {
-      "id": "24601995",
-      "title": "ADFR-IoTFlow: A Controlled Benchmark for HTTP Intrusion Detection",
-      "description": "ADFR-IoTFlow contains laboratory Hypertext Transfer Protocol (HTTP) traffic recorded on the client-facing and origin-facing sides of a relay. It provides 24,928 linked transactions from 188 sessions, covering controlled cross-site scripting (XSS) reflection, man-in-the-middle (MITM) response substitution, and scenario-matched benign activity. Each transaction has 17 exported numeric features. The data are partitioned by session into development (12 sessions; 352 transactions), calibration (48 sessions; 6,528 transactions), and evaluation (128 sessions; 18,048 transactions).\nThe dataset provides feature and label tables, session metadata, complete PCAP/EVE records, and transaction mappings, alongside five sanitized packet examples. Supporting software enables packet-to-feature replay, evaluation using the original frozen checkpoints, interval analysis, and a retrospective XSS diagnostic. Preprocessing parameters, calibration thresholds, and reference results support verification of the reported benchmark.\nPaired measurements allow users to trace response changes through the relay and evaluate whether suspicious indicators also occur in legitimate traffic. The benchmark supports controlled comparisons of HTTP intrusion-detection methods under explicit session boundaries and matched benign conditions. Its scope is limited to scripted traffic in one laboratory fixture, and feature vectors can recur across splits. The results do not establish browser execution, generalization to other networks, or stability across training seeds. Complete captures retain laboratory addresses, timestamps, and HTTP content and are distinct from the sanitized examples.",
-      "authors": [
-        "Nugroho, Fifto",
-        "Ab Ghani, Hadhrami"
-      ],
-      "doi": "10.5281/zenodo.24601995",
-      "created": "2026-11-27T23:10:30.793746+00:00",
-      "updated": "2026-12-06T13:33:56.601132+00:00",
-      "publication_date": "2026-11-28",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T18:29:00.281565Z",
-  "feed_updated": "2026-12-23T18:29:00.281565Z",
+  "last_checked": "2026-12-23T19:25:51.481811Z",
+  "feed_updated": "2026-12-23T19:25:51.481811Z",
   "published": true,
   "format_revision": 2
 }
