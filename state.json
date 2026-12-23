@@ -1,5 +1,50 @@
 {
   "records": {
+    "25565610": {
+      "id": "25565610",
+      "title": "Replication code for: Headline Packaging, Generative-AI Disclosure, and Dissemination Incentive Decoupling: A Scenario Experiment with Public-Archive Benchmarks",
+      "description": "OverviewNewsrooms optimize headlines for clicks while introducing generative artificial intelligence (GenAI) disclosures, often assuming that cues driving initial attention or signaling production origin carry over monotonically to epistemic appraisal and public discourse. We test this assumption by pairing a randomized factorial scenario experiment at the Communication University of Shanxi (N = 360 undergraduates across 12 intact classes) with three unit-isolated public archives spanning pre-LLM field click tests (Upworthy), US and UK AI-disclosure surveys, and Canadian newspaper comments (the SFU Opinion and Comments Corpus, SOCC). In treatment-coded primary models, negativity/curiosity-gap packaging doubles unlabeled-arm scenario click odds over neutral framing (odds ratio = 2.07, mirroring the unadjusted marginal click lift) yet leaves perceived accuracy, sharing, comment intention, and media trust shift statistically undecided near zero. Conversely, under neutral packaging, blunt ``AI-generated'' labeling lowers perceived accuracy by -0.409 Likert points, exceeding the ± 0.10 smallest effect size of interest specified prior to estimation. Neutral-arm blunt labeling also lowers sharing willingness and post-exposure trust shift, although neither secondary drop survives within-family false discovery rate control and raw sharing gaps narrow under negativity/curiosity framing. Process-level disclosure (``AI-assisted, human-edited'') carries a significantly smaller credibility penalty than blunt labeling, while equivalence with no label remains undecided. As non-pooled external context, an eight-cue English lexical vector links click-lifting negative wording in pre-LLM Upworthy trials to near-zero observational associations with comment constructiveness in SOCC. Western disclosure surveys similarly show numerically steeper accuracy than sharing drops under blunt tags, with descriptive strong-label accuracy gaps concentrated among false headlines. Bounded by twelve classroom clusters and self-reported scenarios, these results support separating click optimization from credibility evaluation and favoring process-specific editorial provenance.ReuseReleased under mit. Please cite this record alongside the associated article.",
+      "authors": [
+        "Gong, Yina"
+      ],
+      "doi": "10.5281/zenodo.25565610",
+      "created": "2026-12-23T12:08:39.125073+00:00",
+      "updated": "2026-12-23T12:08:45.153766+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25565587": {
+      "id": "25565587",
+      "title": "Headline Packaging, Generative-AI Disclosure, and Dissemination Incentive Decoupling: A Scenario Experiment with Public-Archive Benchmarks",
+      "description": "OverviewNewsrooms optimize headlines for clicks while introducing generative artificial intelligence (GenAI) disclosures, often assuming that cues driving initial attention or signaling production origin carry over monotonically to epistemic appraisal and public discourse. We test this assumption by pairing a randomized factorial scenario experiment at the Communication University of Shanxi (N = 360 undergraduates across 12 intact classes) with three unit-isolated public archives spanning pre-LLM field click tests (Upworthy), US and UK AI-disclosure surveys, and Canadian newspaper comments (the SFU Opinion and Comments Corpus, SOCC). In treatment-coded primary models, negativity/curiosity-gap packaging doubles unlabeled-arm scenario click odds over neutral framing (odds ratio = 2.07, mirroring the unadjusted marginal click lift) yet leaves perceived accuracy, sharing, comment intention, and media trust shift statistically undecided near zero. Conversely, under neutral packaging, blunt ``AI-generated'' labeling lowers perceived accuracy by -0.409 Likert points, exceeding the ± 0.10 smallest effect size of interest specified prior to estimation. Neutral-arm blunt labeling also lowers sharing willingness and post-exposure trust shift, although neither secondary drop survives within-family false discovery rate control and raw sharing gaps narrow under negativity/curiosity framing. Process-level disclosure (``AI-assisted, human-edited'') carries a significantly smaller credibility penalty than blunt labeling, while equivalence with no label remains undecided. As non-pooled external context, an eight-cue English lexical vector links click-lifting negative wording in pre-LLM Upworthy trials to near-zero observational associations with comment constructiveness in SOCC. Western disclosure surveys similarly show numerically steeper accuracy than sharing drops under blunt tags, with descriptive strong-label accuracy gaps concentrated among false headlines. Bounded by twelve classroom clusters and self-reported scenarios, these results support separating click optimization from credibility evaluation and favoring process-specific editorial provenance.ContentsThis record contains 5 files.FileRowsSize (KB)data/DATA_DICTIONARY.csv51data/scenario_experiment_participants_deidentified.csv36067data/scenario_experiment_screened_out_deidentified.csv121data/scenario_experiment_trials_deidentified.csv2,160198ReuseReleased under cc-by-4.0. Please cite this record alongside the associated article.",
+      "authors": [
+        "Gong, Yina"
+      ],
+      "doi": "10.5281/zenodo.25565587",
+      "created": "2026-12-23T12:08:28.085529+00:00",
+      "updated": "2026-12-23T12:08:33.087675+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25565581": {
+      "id": "25565581",
+      "title": "De-identified and normalized dataset for: Cross-Archive Non-Transport and Generative AI Boundary Work: A Three-Layer Reanalysis of Headline Packaging and Disclosure",
+      "description": "OverviewNewsrooms optimize headlines for clicks and label generative AI, yet downstream carry-over remains uncertain. We reanalyze three unit-isolated public archives: 105,551 Upworthy packages in 22,743 US A/B tests (2013-2015), 91,460 US and UK survey ratings from 4,966 participants (2023-2024), and 663,173 Canadian Globe and Mail opinion comments across 7,797 articles (2012-2016). Along Bridge A, an identical headline vector pairs a total causal click effect in US Upworthy with observational associations in Canadian broadsheet comments, with no common unit. In Upworthy pure-headline trials, negative wording and numerals lift clicks, whereas questions, exclamations, and complexity deter clicks and length gains diminish toward 22 words. In SOCC, controlling for post-exposure comment length and style puts all eight cues inside equivalence bounds; omitting them leaves six cues equivalent, numerals null, and rare exclamations (0.46% of articles) negatively linked to constructiveness (-0.128 SD). Nested replies are roughly two-fifths shorter than top-level posts, and slower replies are longer. Along Bridge B, blunt AI labels lower accuracy beyond practical thresholds in Study 1 (US, -0.239 and -0.235). In Study 2 (US and UK), arm-versus-Control contrasts remain undecided under two-way clustering, while light assistance outperforms full automation relatively (small-cluster uncertainty across G_h = 12 AI headlines). Removing regression to the mean yields no reliable single-session trust shift, though wide intervals leave small effects undecided. Our lightweight toxicity classifier failed on crowd and expert labels (AUC 0.52-0.53), keeping toxicity exploratory, whereas institutional coders agreed substantially on binary toxicity (α = 0.771) and matched aggregate crowd prevalence (21.5% vs. 21.96%). These cross-archive findings indicate that click-effective US viral cues do not broadly carry over to Canadian broadsheet constructiveness, rather than testing within-audience causal decoupling.ContentsThis record contains 6 files.FileRowsSize (KB)data/DATA_DICTIONARY.csv41data/validation_comment_coder_ratings_deidentified.csv1,516148data/validation_comment_items_deidentified.csv700111data/validation_headline_coder_ratings_deidentified.csv2,560181data/validation_headline_items_deidentified.csv32040ReuseReleased under cc-by-4.0. Please cite this record alongside the associated article.",
+      "authors": [
+        "Gong, Yina"
+      ],
+      "doi": "10.5281/zenodo.25565581",
+      "created": "2026-12-23T12:07:51.926111+00:00",
+      "updated": "2026-12-23T12:07:56.895246+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25561891": {
       "id": "25561891",
       "title": "CAN ARTIFICIAL INTELLIGENCE COMPENSATE FOR RISING UNIT COSTS? A THRESHOLD ASSESSMENT OF ITS ECONOMIC EFFICIENCY AT ALMALYK MMC",
@@ -476,7 +521,7 @@
       ],
       "doi": "10.5281/zenodo.25541702",
       "created": "2026-12-22T19:50:01.177780+00:00",
-      "updated": "2026-12-22T19:50:01.670902+00:00",
+      "updated": "2026-12-23T12:14:18.090974+00:00",
       "publication_date": "2026-12-22",
       "rules": [
         "AI and cultural heritage"
@@ -7937,55 +7982,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24582984": {
-      "id": "24582984",
-      "title": "Responsible Use of Generative Artificial Intelligence in Academic Libraries: Opportunities, Challenges and the Road to Viksit Bharat @ 2047",
-      "description": "Abstract: \nThe vision of Viksit Bharat @ 2047 is to create a developed India on the basis of Inclusive Growth, Innovation, Quality Education and Sustainable Development. As digital technologies continue to emerge and grow, especially Generative Artificial Intelligence, there are opportunities to enhance academic library services and to fortify access to knowledge. Library users may benefit from AI-powered applications in finding relevant information, getting reference assistance, summarizing academic texts, accessing multilingual resources, and being able to do some preliminary research. Meanwhile, the use of their implementation brings forward interesting questions about the accuracy of produced information, privacy of the data, copyright protection, academic integrity, algorithm bias and the changing job of the library workers. This paper discusses the opportunities and challenges of integrating Generative AI in academic libraries and its significance for India's 2047 vision. This study is qualitative and conceptual in nature and is based on the relevant literature, recommendations from professionals, and policy papers covering artificial intelligence, education, and libraries. The analysis indicates that AI systems, when coupled with the proper infrastructure, trained staff, human oversight, and ethical guidelines, can enhance the accessibility and responsiveness of library services. It also highlights the continuing importance of librarians in guiding users towards credible information and responsible technology use. The paper calls for the development of institutional guidelines for AI use, enhancing AI literacy, protecting the privacy of user data, auditing AI-generated content and ensuring equitable access to digital resources. The paper brings in a conclusion that the careful and ethical use of artificial intelligence can help to reinforce the importance of academic libraries in the higher education sector and contribute to India's vision of becoming digitally empowered, inclusive and knowledge centric nation by 2047.\n ",
-      "authors": [
-        "Deorankar, Ujwala V."
-      ],
-      "doi": "10.5281/zenodo.24582984",
-      "created": "2026-11-27T09:10:21.993618+00:00",
-      "updated": "2026-11-27T09:10:22.476682+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24579641": {
-      "id": "24579641",
-      "title": "ISSUES OF PRESERVING NATIONAL CULTURAL HERITAGE IN THE DIGITAL SPACE",
-      "description": "This article examines the theoretical, methodological, and socio-philosophical aspects of preserving national cultural heritage in the digital space. It analyzes the impact of digital technologies on the preservation, protection, transmission, and popularization of national cultural values in the context of globalization. Particular attention is paid to the role of digital archives, electronic libraries, artificial intelligence, virtual museums, and online platforms in ensuring the continuity of cultural heritage across generations. The study also explores the challenges associated with digital transformation, including the loss of cultural authenticity, information security, digital inequality, and the potential distortion of national historical and cultural values. Furthermore, it emphasizes the importance of integrating traditional cultural preservation mechanisms with innovative digital technologies to strengthen national identity, historical consciousness, and cultural sustainability.",
-      "authors": [
-        "G.A. Rakhimova"
-      ],
-      "doi": "10.5281/zenodo.24579641",
-      "created": "2026-11-27T06:55:04.194112+00:00",
-      "updated": "2026-11-27T06:55:04.623271+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24578448": {
-      "id": "24578448",
-      "title": "Auguste Gilbert de Voisins (1877-1939). Sociologie d'une disparition canonique",
-      "description": "Cette monographie étudie la disparition de la mémoire littéraire d'Auguste Gilbert de Voisins, 1877-1939, couronné en 1926 par le Grand Prix de littérature de l'Académie française, puis absent des dictionnaires généraux. Sa dernière présence scolaire repérée date de 1959, sa dernière réédition chez un éditeur généraliste de 1968. Les traces se multiplient, des dons de 1944 aux fonds de 2022 et de 2024, tandis que les indicateurs de lecture déclinent par paliers entre 1926 et 1959.\nElle forge deux instruments. Le canon en circulation désigne les dispositifs qui maintiennent un auteur à la lecture : manuels, anthologies, dictionnaires, rééditions, critique. Le capital encombrant définit, à titre d'hypothèse, une ressource, fortune, nom, alliance, valorisée dans un état du champ et devenue passive de mémoire dans le suivant. Un modèle à cinq facteurs en découle, proposé comme hypothèse testable : aucun facteur ne suffit seul, et trois explications concurrentes rendent moins bien compte de la chronologie.\nUn codage exploratoire des vingt-sept lauréats du Grand Prix de 1912 à 1939 compte cinq survivants, un cas intermédiaire et vingt et un effacés, dont sept disposent d'un fonds public : la configuration n'est pas propre à Voisins. Croisé avec la survie, le seul marqueur renseigné pour tous, le nom, ne suffit pas à lui seul à expliquer l'effacement, conformément au modèle, où aucun facteur ne suffit seul. Le codage rend le modèle testable sans le valider. La monographie livre un protocole, des tableaux de preuves et une chronologie source, que des chercheurs sans institution peuvent reprendre. Avertissement \nCette monographie repose d'abord sur des archives privées. Le fonds de la librairie Van der Perre, acquis par l'auteur à Bruxelles en 2007, en constitue le socle : fiches, correspondances, catalogues et coupures de presse réunis par des libraires-experts qui ont suivi l'œuvre d'Auguste Gilbert de Voisins pendant plus d'un demi-siècle. À ce fonds s'ajoutent des pièces conservées dans des collections particulières, que des bibliophiles, des collectionneurs et des amateurs ont généreusement communiquées à l'auteur. Ce partage entre bibliophiles, qui a souvent précédé le travail des institutions, a permis de retrouver des documents absents des fonds publics. Ces pièces ont été consultées sur l'original ou sur reproduction, puis confrontées aux fonds publics, notamment ceux de la Bibliothèque nationale de France et de la Bibliothèque de l'Arsenal.\nLes recherches sont menées par l'auteur depuis 2007. Depuis 2026, des outils d'intelligence artificielle, en l'occurrence Claude, développé par Anthropic, l'ont assisté pour la correction de la langue, la reformulation et l'organisation du texte, le contrôle des notes et la recherche documentaire. Les informations obtenues par ce moyen ont été contrôlées par l'auteur sur les sources citées en note. Le choix du sujet, la constitution et l'interprétation du corpus, la construction de l'argumentation et les conclusions relèvent de l'auteur, qui assume l'entière responsabilité du texte.",
-      "authors": [
-        "Gaillet, Eric Richard"
-      ],
-      "doi": "10.5281/zenodo.24578448",
-      "created": "2026-11-27T06:38:55.712447+00:00",
-      "updated": "2026-12-03T10:45:48.920270+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T11:25:38.482830Z",
-  "feed_updated": "2026-12-23T11:25:38.482830Z",
+  "last_checked": "2026-12-23T12:31:35.374372Z",
+  "feed_updated": "2026-12-23T12:31:35.374372Z",
   "published": true,
   "format_revision": 2
 }
