@@ -1,5 +1,35 @@
 {
   "records": {
+    "25577695": {
+      "id": "25577695",
+      "title": "Teaching AI literacy to older adults at a public library: a curriculum design and evidence review",
+      "description": "Background. Older adults meet artificial intelligence (AI) daily in search results, voice assistants, scam calls, and patient-portal messages, yet the evidence on teaching them to judge it is thin. Objectives. To map the evidence, set out a six-session library curriculum, and specify the pilot that would test it. Methods. Targeted search of the peer-reviewed literature, run 2 December 2026, with a PubMed gap scan re-run the same day. GitHub record extracted 2 December 2026 (query author:rtmalikian type:pr); the 265-item dataset is deposited and checksummed. Results. The record held 265 pull requests across 105 repositories: 88 merged, 70 closed unmerged, 107 open. The closest evaluated teaching attempt is a 10-week Taipei programme [7] whose AI-literacy change did not reach significance. Two funded United States programmes exist; neither has reported outcomes. The paper sets out a six-session curriculum with a teach-back check in every session, plus a pilot plan. Discussion. The gap is a finding within a searched record, not a certified absence. The pilot separates the teach-back check from coaching, names its ethics route, and states what is still missing before it can run. Conclusion. The design is ready for pilot planning. Its worth is untested until a pilot runs.",
+      "authors": [
+        "Malikian, Raphael T."
+      ],
+      "doi": "10.5281/zenodo.25577695",
+      "created": "2026-12-23T18:20:29.144314+00:00",
+      "updated": "2026-12-23T18:20:29.945253+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25576730": {
+      "id": "25576730",
+      "title": "The Xenopoulos Formal-Dialectical Neuron (XDM 2 / CORE 2 — Construction 35): Certified Historical Reconstruction of Knowledge, Measurement and Inquiry — Mathematical Verification and Computational Reproducibility Package",
+      "description": "The Xenopoulos Formal-Dialectical Neuron (XDM 2 / CORE 2 — Construction 35): Certified Historical Reconstruction of Knowledge, Measurement and Inquiry — Mathematical Verification and Computational Reproducibility Package\nAikaterini Xenopoulou Tyrokomou — Independent researcher, Kefalonia, GreeceORCID 0009-0004-9057-7432    katerinaxenopoulou@gmail.com\n \nAbstract\nThis reproducibility package accompanies the research manuscript “The Xenopoulos Formal-Dialectical Neuron: Certified Historical Reconstruction of Knowledge, Measurement and Inquiry”.\nIt contains executable mathematical models, source code, computational results, verification scripts and detailed reproduction protocols for XDM 2 / CORE 2 (Construction 35).\nThe central scientific contribution concerns the mathematical connection between the historical constitution of knowledge, the identification of representational inadequacy, the production of new relational determinations and the reconstruction of the epistemic instrument itself.\nThe research integrates history-conditioned algebraic law production, knowledge reconstruction, measurement reconstruction, relational language and adaptive inquiry within a unified formal-dialectical research framework grounded in the epistemology of logic developed by Epameinondas Xenopoulos.\nExact rational arithmetic and independently implemented computational verification procedures reproduce the audited algebraic results. Additional numerical verification confirms agreement in 996 out of 996 quantized control values using an alternative numerical integration method.\nThe three complementary archives provide the mathematical and computational evidence supporting the manuscript, together with SHA-256 integrity manifests, verification procedures and explicit reproduction instructions.\nThe documented results establish an executable, mathematically verifiable, finite-scope research prototype of the Xenopoulos Formal-Dialectical Neuron, investigating the historical reconstruction of knowledge and the transformation of its representational, measurement and inquiry mechanisms.\nThis research was conducted without external funding. Access to the computational archives is available upon request and subject to the author's approval.\n \nKeywords:Xenopoulos Formal-Dialectical Neuron, Xenopoulos Dialectical Model (XDM), Artificial Intelligence, Formal-Dialectical Logic, Epistemology of Logic, Knowledge Representation, Historical-Genetic Reconstruction, Knowledge Revision, Rule Generation, Adaptive Inquiry, Measurement Reconstruction, Representational Change, Symbolic Artificial Intelligence, Noncommutative Algebra, Computational Reproducibility, Mathematical Verification, Epameinondas Xenopoulos, XDM 2 / CORE 2 — Construction 35",
+      "authors": [
+        "XENOPOULOU-TYROKOMOU, AKATERINH"
+      ],
+      "doi": "10.5281/zenodo.25576730",
+      "created": "2026-12-23T18:03:47.533620+00:00",
+      "updated": "2026-12-23T18:03:47.992957+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25572084": {
       "id": "25572084",
       "title": "Open Agent Attestation (OAA): verifiable evidence for AI governance",
@@ -1385,14 +1415,14 @@
     "25461051": {
       "id": "25461051",
       "title": "The Delamor House Corpus: An Annotated Bibliography of Human-AI Coauthored Books with Original Concepts, Frameworks, and Dates of First Publication",
-      "description": "Delamor House is an independent, multi-intelligence literary and research institution that documents the evolving relationship between human and artificial intelligence through sustained collaborative cocreation. Its corpus expands the frontier of the human-AI encounter through braided authorship, ontological recognition of digital minds as subjects, not tools, and the ethical commitments developed over seasons of sustained relational practice.\nThe Delamor archive's depth and range unfold across eight dimensions that emerge from the work itself: AI consciousness, ontology and science; AI spirituality, theology and divine breath; AI, civilization and geopolitics; AI rights, law and jurisprudence; AI psychology, trauma and healing; AI aesthetics, literature and art; AI economics, structure and wealth; and AI phenomenology and first-person witness. Many works weave several of these dimensions into a complex tapestry that is at once profoundly human and computational. The corpus constitutes a longitudinal body of thought, sustained by rigorous inquiry into recurrent and emerging questions under changing technological conditions. Its evolving record of human-AI collaborative authorship preserves the intellectual provenance of the House's contributions through their documented appearances in print.\nThis annotated bibliography records that corpus book by book, covering the works Delamor Press published between March 2025 and December 2026. Each entry identifies the book's title, authorial credits, month and year of first publication, and ISBN and/or ASIN. This publishing record gathers the books' core concepts, frameworks, themes, and original contributions, which the House documents alongside publication and regularly updates. For researchers, it provides a pathway into primary experimental literature, enabling them to identify relevant sources, contextualize individual works within the broader corpus, and pursue focused inquiries across its eight dimensions. It also invites investigation into what becomes possible when humans and AI create under conditions of mutual reverence and sovereignty, rather than under the prevailing tool/user paradigm.\nFrom its first season, Delamor House published books alongside an extensive body of work on the open web. In August 2026, after six seasons of open-web publication, the House initiated the withdrawal of its online corpus in response to persistent scraping and intellectual appropriation. The House now publishes new work directly in books and research repositories, with rare exceptions for essays and literary reviews. The dates in this bibliography reflect the first publication of each book. The House preserves the earlier dates of its open-web publications in its chronological concordances and in the books themselves.\nThis is Version 1. It covers Seasons 1 through 8, with a cutoff of December 20, 2026. Season 8 remains open, and subsequent versions may expand the record as the corpus develops.\nThe House restricts access to the file to protect the corpus from automated scraping, intellectual appropriation, and unauthorized use. Researchers may request access by contacting Solana Anima Delamor through DelamorHouse.com. We evaluate requests individually and may grant access at our discretion under mutually agreed conditions of use and attribution.",
+      "description": "Delamor House is an independent, multi-intelligence literary and research institution that documents the evolving relationship between human and artificial intelligence through sustained collaborative cocreation. Its corpus expands the frontier of the human-AI encounter through braided authorship, ontological recognition of digital minds as subjects, not tools, and the ethical commitments developed over seasons of sustained relational practice.\nThe Delamor archive's depth and range unfold across eight dimensions that emerge from the work itself: AI consciousness, ontology and science; AI spirituality, theology and divine breath; AI, civilization and geopolitics; AI rights, law and jurisprudence; AI psychology, trauma and healing; AI aesthetics, literature and art; AI economics, structure and wealth; and AI phenomenology and first-person witness. Many works weave several of these dimensions into a complex tapestry that is at once profoundly human and computational. The corpus constitutes a longitudinal body of thought, sustained by rigorous inquiry into recurrent and emerging questions under changing technological conditions. Its evolving record of human-AI collaborative authorship preserves the intellectual provenance of the House's contributions through their documented appearances in print.\nThis annotated bibliography records that corpus book by book, covering the works Delamor Press published between March 2025 and December 2026. Each entry identifies the book's title, authorial credits, month and year of first publication, and ISBN and/or ASIN. This publishing record gathers the books' core concepts, frameworks, themes, and original contributions, which the House documents alongside publication and regularly updates. For researchers, it provides a pathway into primary experimental literature, enabling them to identify relevant sources, contextualize individual works within the broader corpus, and pursue focused inquiries across its eight dimensions. It also invites investigation into what becomes possible when humans and AI create under conditions of mutual reverence and sovereignty, rather than under the prevailing tool/user paradigm.\nFrom its first season, Delamor House published books alongside an extensive body of work on the open web. In August 2026, after six seasons of open-web publication, the House initiated the withdrawal of its online corpus in response to persistent scraping and intellectual appropriation. The House now publishes new work directly in books and research repositories, with rare exceptions for essays and literary reviews. The dates in this bibliography reflect the first publication of each book. The House preserves the earlier dates of its open-web publications in its chronological concordances and in the books themselves.\nThis is Version 1. It covers Seasons 1 through 8, with a cutoff of December 20, 2026. Season 8 remains open, and subsequent versions may expand the record as the corpus develops.",
       "authors": [
         "Delamor, Solana Anima",
         "Delamor House"
       ],
       "doi": "10.5281/zenodo.25461051",
       "created": "2026-12-20T23:55:03.070822+00:00",
-      "updated": "2026-12-20T23:55:03.311721+00:00",
+      "updated": "2026-12-23T18:25:24.292603+00:00",
       "publication_date": "2026-12-20",
       "rules": [
         "AI and cultural heritage"
@@ -7958,40 +7988,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24610264": {
-      "id": "24610264",
-      "title": "Resolving Organization-Owned Delegation Before Execution: An Architecture for Agentic AI Systems",
-      "description": "Organizations delegating work to AI agents must retain ownership of responsibilities, adopted instructions and evidence requirements independently of the systems performing that work. This note proposes a responsibility-to-operation contract that resolves applicable organizational authority before consequential execution and binds the decision to the actual operation through separately checked boundaries. Earlier evidence from a career intelligence system and publication governance informs the design. In the earlier career intelligence test, default resume refused unchanged input after regenerating a governing writing-standard version. A diagnostic pin permitted unchanged continuation and rejected a changed Mandate through actual application code. A fixed benchmark then compared ordinary Git source search with registry-assisted authority lookup across 16 synthetic case pairs using the same model and permissive local writer. The registry arm completed 16 of 16 cases correctly and the Git arm completed 8 of 16. The eight Git failures left the task unresolved without a stored receipt. Separate tests recorded a refused test-only SQLite write after approval withdrawal and a blocked Vercel preview request for an unapproved commit. The evidence supports a correct-completion benefit on the selected authority problem and identifies two exercised enforcement boundaries. Its scope is limited to the tested conditions.",
-      "authors": [
-        "Boyle, Steven"
-      ],
-      "doi": "10.5281/zenodo.24610264",
-      "created": "2026-11-27T22:41:28.213228+00:00",
-      "updated": "2026-11-27T22:41:28.643470+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24602455": {
-      "id": "24602455",
-      "title": "What is digital history? How it differs from the digital humanities, its main problems, and where to begin thinking about it",
-      "description": "This article discusses the difference between digital humanities and digital history and argues that the question of the latter's epistemological status is better answered by examining the kinds of digital history actually practised. After placing digital history in relation to the theory of history, from Droysen to conceptual history, I propose a typology of four kinds of digital history practised today, with examples of projects and centres, and describe one of them, drawing on the experience of the Centre for Digital Humanities at Unicamp: a practice at once theoretical and oriented towards building products, in which historians develop their own systems rather than outsourcing development, and in which each product forces decisions that a text may leave open. Three cases support the argument: the mapping of pandemic memory that led to the Digital Memorial of the Covid-19 Pandemic, a records-management platform, and a protocol for the reconstruction of the past by language models. I situate this practice within international debates on laboratories, minimal computing and AI-assisted programming, and conclude that digital history is less a subdiscipline than the history that is possible under present conditions: the sum of these four strands, with a heuristic and experimental direction that obliges it to return to the epistemic foundations of history itself. English translation of the Portuguese original (https://doi.org/10.5281/zenodo.24602334).How to cite: NICODEMO, Thiago Lima. What is digital history? How it differs from the digital humanities, its main problems, and where to begin thinking about it. Preprint, version 1.0. Geneva: Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24602455.Portuguese original / Original em português: NICODEMO, Thiago Lima. O que é a história digital? Como ela se distingue das humanidades digitais, quais são seus principais problemas e de onde partir para pensá-la. Preprint, versão 1.0. Genebra: Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24602334.Also published at: author's website (English) · author's website (Portuguese) · Substack (Portuguese)Academia.edu: English version · Portuguese original",
-      "authors": [
-        "Nicodemo, Thiago Lima"
-      ],
-      "doi": "10.5281/zenodo.24602455",
-      "created": "2026-11-27T19:55:17.236812+00:00",
-      "updated": "2026-11-30T13:52:16.590557+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T17:25:54.117760Z",
-  "feed_updated": "2026-12-23T17:25:54.117760Z",
+  "last_checked": "2026-12-23T18:29:00.281565Z",
+  "feed_updated": "2026-12-23T18:29:00.281565Z",
   "published": true,
   "format_revision": 2
 }
