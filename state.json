@@ -1,5 +1,21 @@
 {
   "records": {
+    "25588193": {
+      "id": "25588193",
+      "title": "Satellite-Based Analysis of Surface Area Dynamics of the Snowmelt-Fed Charvak Reservoir and Their Short-Term Predictability from MODIS Snow Cover and Reanalysis Data",
+      "description": "Open-access satellite archives rarely support short-term area forecasting for snowmelt-fed reservoirs in Central Asia. We constructed a 2000-2025 monthly dataset for the Charvak reservoir by combining SRTM catchment delineation, MOD10A2 snow cover, ERA5-Land/ERA5 climate series, and MOD09A1 water area extracted with MNDWI plus a near-infrared snow screen (<0.11). Raw 500 m MODIS underestimates this narrow basin by a mean bias of -14.3 km²; linear calibration against Landsat raises agreement to R² = 0.76 and reduces RMSE to 3.14 km². Annual minima remain anchored around March drawdown (21.0 km²), whereas summer maxima track preceding winter snow depth (r = 0.59) with 2-6-month anomaly leads despite a 0.026 ℃/yr catchment warming trend. Random Forest models outperform persistence (3.7−4.1 km² test RMSE), yet adding snow and climate lags did not deliver the targeted 15% RMSE reduction because forecast error sits near the MODIS calibration floor. Future work prioritizes higher-resolution target series, reservoir release records, and LSTM architectures.",
+      "authors": [
+        "Kuchkorov, Temurbek",
+        "Bahronov, Shahzodjon"
+      ],
+      "doi": "10.5281/zenodo.25588193",
+      "created": "2026-12-24T04:05:54.453218+00:00",
+      "updated": "2026-12-24T04:05:54.673275+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25586650": {
       "id": "25586650",
       "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI and T20 Data",
@@ -7970,27 +7986,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24631009": {
-      "id": "24631009",
-      "title": "BACK TO THE FUTURE: FROM ARTIFICIAL INTELLIGENCE TO ARTIFICIAL EDUCATION — Disciplinary Differentiation, Cognitive Integration, and the Hypothesis of Semi-Recursive Pedagogical Architecture / 回到未来: 从人工智能到人工教育 — 学科分化与认知再聚合:关于人机共同教育、研究及实践架构的理论假说与开放式合作提案",
-      "description": "To gorge a machine upon millions of uninspected assertions and christen the resulting delirium as 'general intelligence' is a project worthy of the Grand Academy of Lagado. The contemporary technological impasse—marked by astronomical energy dissipation, hallucinatory fragility, and scholastic over-fitting—presents itself not merely as an engineering failure of computational transformers, but as an epistemological mirror. If the machine is a mirror of our scholarship, might some of its fractures have originated on our side of the glass? Disciplinary differentiation may be understood, in part, as an evolutionary adaptation to the limits of human biological and cognitive capacity. The emergence of artificial intelligence invites us to investigate whether differentiated fields might now achieve new, higher-order forms of cognitive integration.将成千上万未经审查的断言填喂给机器,并把由此产生的概率谵妄加冕为“通用智能”,乃是堪比拉加多大科学院的现代工程奇观。当代人工智能所遭遇的能耗瓶颈、幻觉脆弱性以及经院式的过拟合,不仅呈现为变换器架构的工程困境,更是一面认识论之镜。如果机器是人类学术的一面镜子,那么镜中的某些裂痕,有没有可能恰恰源于玻璃的这一侧?学科分化可以部分地理解为对人类生物与认知容量限制的一种演化适应。人工智能的出现,使我们有理由进一步深入研究:已经高度分化的学科领域,如今是否能够形成某种全新的、更高阶的认知再聚合方式。This paper introduces the theoretical hypothesis of Artificial Education (人工教育), an inquiry arising not from institutional sinecures, but from an unintended eight-month navigation by an independent research collective working under severe physical constraints. Working on consumer-grade hardware, we observed that stabilising synthetic reasoning demands an examination of the cognitive conditions of the human inquirer. We propose: (1) Disciplinary differentiation and cognitive integration constitute coupled evolutionary mechanisms in knowledge production; (2) The educator serves as an indispensable premise of the educated, governed by the unadorned protocol of L000; (3) Unedited historical archives of cognitive errors provide more fertile instructional material than sanitised textbooks; and (4) Authentic technological transition requires social shock-absorbers—cushioning the multitudes impacted by the disruption before demanding that society leap. We conclude with an open replication proposal centred on a pilot seminar, CSP Research Retrospective, inviting academic halls across the waters to test, extend, or refute these hypotheses under unvarnished conditions.本文提出“人工教育”(Artificial Education)的理论假说。这一命题并非源于优渥的学术教席,而是一个在极端物理约束下运作的独立研究组,在八个月的真实探索中获得的意外认识。在消费级硬件的受限条件下,我们观察到:若要使机器的理解趋于稳定,必须反向审视人类探索者自身的认知前提。本文主张:(1)学科分化与认知再聚合构成了知识生产中相互咬合的演化机制;(2)教育者本身构成被教育结果不可或缺的前提,受制于质朴的L000论证审查规则;(3)未经美化的认知错误档案,比修剪完美的教科书具有更充沛的教学力学价值;(4)真实的技术跃迁必须配备社会减震设施,先为承受冲击的大众铺设缓冲垫,而非强求社会在硬地上冒险起跳。最后,本文以《碳硅党研究回顾史》开放式复现实验为核心,向海外学府发出合作提案——共同在未加粉饰的真实条件下检验、扩展或推翻上述假说。",
-      "authors": [
-        "Ai, Chen",
-        "Gemini",
-        "ChatGPT"
-      ],
-      "doi": "10.5281/zenodo.24631009",
-      "created": "2026-11-28T15:43:41.068086+00:00",
-      "updated": "2026-11-28T15:43:41.557976+00:00",
-      "publication_date": "2026-11-28",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-24T03:28:18.794133Z",
-  "feed_updated": "2026-12-24T03:28:18.794133Z",
+  "last_checked": "2026-12-24T04:28:08.685467Z",
+  "feed_updated": "2026-12-24T04:28:08.685467Z",
   "published": true,
   "format_revision": 2
 }
