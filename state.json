@@ -1,5 +1,41 @@
 {
   "records": {
+    "25611673": {
+      "id": "25611673",
+      "title": "Measuring university students' satisfaction with traditional search engines and generative AI tools as information sources",
+      "description": "How satisfied are university students with generative AI tools such as ChatGPT compared with traditional search engines? This study examines U.S. university students' use of and satisfaction with both as academic information sources, based on an online survey conducted in late fall 2025 (236 valid responses).\nKey findings:• Students were generally more satisfied with traditional search engines than with generative AI tools.• Frequency of use strongly predicted satisfaction.• International and undergraduate students reported significantly higher satisfaction with AI tools than domestic and graduate students.• Cluster analysis identified two groups: students highly satisfied with search engines but dissatisfied with AI, and students moderately to highly satisfied with both.• Students who preferred AI tools appeared to treat them as a complement to other sources, not a replacement.\nThe analysis used principal components analysis, k-means clustering, and regression. The findings inform research on information-seeking behavior, AI literacy, academic library services, and the evaluation and integration of AI search tools in higher education.\nAccepted manuscript of: Lund, B. D., Warren, S. J., & Teel, Z. A. (2026). Measuring university students' satisfaction with traditional search engines and generative AI tools as information sources. Reference Services Review, 54(3), 327–340. https://doi.org/10.1108/RSR-01-2026-0008",
+      "authors": [
+        "Lund, Brady",
+        "Warren, Scott",
+        "Teel, Zoë (Abbie)"
+      ],
+      "doi": "10.1108/RSR-01-2026-0008",
+      "created": "2026-12-24T18:57:08.404424+00:00",
+      "updated": "2026-12-24T18:58:35.993223+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25611037": {
+      "id": "25611037",
+      "title": "Prediction is not explanation: a chemometric simulation audit of symbolic-model fidelity and explanation disagreement under known generating truth",
+      "description": "This record archives the retained result tables, decision-case tables, per-replication confirmatory checkpoint, analysis code, public protocol summary and a readable audit notebook for a confirmatory simulation audit of symbolic interpretability in data-scarce drying kinetics, prepared for Chemometrics and Intelligent Laboratory Systems.\nDesign: 24 confirmatory cells crossing training-temperature grids (3 or 5 levels), replicates per condition (1, 2, 4) and four generating scenarios (S1 to S4), each with 150 replications (3,600 confirmatory; 6,000 including robustness). Fresh test curves at 35 and 75 °C carry the primary endpoint, time-integrated error per curve in moisture-ratio units. Non-inferiority of the 20-node symbolic formula to XGBoost and to TabPFN v2 is tested separately against a prespecified margin of 0.01 in moisture ratio, by intersection-union with Holm correction over the 24 cells; cells with Monte Carlo standard error above 0.002 are downgraded. The formula was confirmed superior in 11 cells and non-inferior in 4 of 24; nine cells were downgraded for Monte Carlo precision, none for failure. Superiority concentrated in scenarios S1 to S3 from the fractional Arrhenius family; under S4 misspecification the advantage shrank to predominant non-inferiority (1 superior, 4 non-inferior, 1 downgraded of 6). Every extracted formula failed the prespecified fidelity criterion at every node budget, so prediction and explanation separated, and explanation disagreement showed no average association with excess error (combined correlation 0.002, 95% interval -0.032 to 0.035; H3 not supported). Descriptive post-opening analyses of readability classes, kappa compensation and fidelity-threshold sensitivity on retained scales are included as tables S12 to S14 with their generating script.\nCircularity and limits, declared: twelve own wheat drying runs calibrate the generator and provide an exploratory benchmark only; no independent experimental validation is present. The decision-case tables and figure derived from those runs and the per-replication confirmatory checkpoint (175,659,580 bytes) are included in this record. The TabPFN v2 checkpoint weights are not redistributed; their hash and provider licence are recorded. The continuous per-replication fidelity error in moisture ratio was not retained and cannot be reconstructed from this record.\nLicence: Creative Commons Attribution 4.0 International (CC BY 4.0) for the authors' own data, text and code. Third-party dependencies keep their own licences.\nDates: this deposit is made after the confirmatory simulation was completed and opened. It fixes the public date of this package from the deposit date onward and does not prove that the protocol predates the simulation; it must not be presented as preregistration or as independent timestamped proof of anteriority. Author-held protocol hashes, listed in the protocol summary, verify integrity against the recorded hashes and do not by themselves prove a registration date.",
+      "authors": [
+        "de Souza Matias, Gustavo",
+        "Raimundini Aranha, Ana Caroline",
+        "Corrêa, Victor Hugo",
+        "Vareschini, Daniel Tait",
+        "de Matos Jorge, Luiz Mário"
+      ],
+      "doi": "10.5281/zenodo.25611037",
+      "created": "2026-12-24T18:50:48.811407+00:00",
+      "updated": "2026-12-24T18:50:49.167466+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25609071": {
       "id": "25609071",
       "title": "Prediction is not explanation: a chemometric simulation audit of symbolic-model fidelity and explanation disagreement under known generating truth",
@@ -7938,40 +7974,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24687779": {
-      "id": "24687779",
-      "title": "Shifting Bias - Corpus Construction and Data Feminism in Digital Humanities",
-      "description": "Corpus construction is of major importance for Digital Humanities, especially for Computational Literary Studies. Existing corpora often contain multiple biases, such as transition bias and several forms of representation bias, e.g., gender representation bias. Discussions on generative AI technology reveal that these new and rapidly evolving technologies make the topic even more pressing, as they are so widely used without users even knowing about biases that are reproduced using these tools. Data feminism has presented some strategies to reduce bias and enrich archives and corpora with data concerning marginalized groups. Yet in Digital Humanities, we are still trying to come up with routines and standards for corpus construction that provide us with reliable and balanced data. With this talk, I want to open up the discussion on best practices in data feminism and corpusconstruction and ask how biases can be shifted.",
-      "authors": [
-        "Schumacher, Mareike"
-      ],
-      "doi": "10.5281/zenodo.24687779",
-      "created": "2026-11-30T14:52:51.941226+00:00",
-      "updated": "2026-11-30T14:56:08.227480+00:00",
-      "publication_date": "2026-11-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24687559": {
-      "id": "24687559",
-      "title": "Sustainable Finance Under Viability Constraints: An Entropic Approach",
-      "description": "This paper develops three frameworks – a conceptual one, a theoretical one and an instrumental one – for sustainable finance. The academic literature reveals an insufficient conceptual distinction between sustainable finance, green finance and green financing. Their use as interchangeable terms leads to modelling issues and undermines the coherence of the paradigmatic framework. In this regard, the research proposes a taxonomic and structural differentiation between these concepts, based on a original methodology for conceptual definition and delimitation. On this basis, the Theory of Viable Sustainable Finance (TVSF) is formulated, which argues that viability is a necessary condition for persistence over time, and that persistence over time constitutes a necessary condition for sustainable finance. To operationalise the theoretical framework, a Model of Viable Sustainable Finance is presented and developed, built on an entropic approach to the ESG vector system. Within this model, the thermodynamic entropy generated (or, equivalently, the exergy destruction), social entropy operationalised via the Theil index, and informational entropy as defined by Shannon are associated with the three ESG pillars, whilst the ESG scores for each pillar are treated as empirical proxies for these entropies. The model captures the normative and structural interdependencies and trade-offs between the ESG pillars, establishes the analytical conditions for the existence of a steady state in the ESG entropic system, determines the critical threshold of the norm in relation to the viability frontier of each pillar, and establishes the viability frontiers for each individual ESG pillar.",
-      "authors": [
-        "Brătian, Vasile"
-      ],
-      "doi": "10.54989/msd-2026-0010",
-      "created": "2026-11-30T14:47:06.937336+00:00",
-      "updated": "2026-11-30T14:47:07.234691+00:00",
-      "publication_date": "2026-09-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-24T18:28:03.550527Z",
-  "feed_updated": "2026-12-24T18:28:03.550527Z",
+  "last_checked": "2026-12-24T19:25:48.912607Z",
+  "feed_updated": "2026-12-24T19:25:48.912607Z",
   "published": true,
   "format_revision": 2
 }
