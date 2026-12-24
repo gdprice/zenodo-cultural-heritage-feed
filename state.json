@@ -1,5 +1,20 @@
 {
   "records": {
+    "25605635": {
+      "id": "25605635",
+      "title": "Nonlinear Dynamics and Safety of Multi-Agent Artificial Intelligence: Collective Hallucinations, Bifurcations, Stochastic Stability, and Dynamic Requirements Engineering",
+      "description": "This research monograph develops a nonlinear dynamical framework for collective hallucination and safety in multi-agent artificial intelligence. The three-state phenomenological model distinguishes factual quality, agreement, and the prevalence of false information.\nThe mathematical analysis addresses backward bifurcation, saddle-node transitions, bistability, hysteresis, global deterministic recovery, critical transition thresholds, Hopf bifurcation, stochastic stability, first-passage probabilities, finite-population Markov-chain approximations, network reduction, rate-induced tipping, safety–identifiability trade-offs, optimal intervention, and dynamic requirements engineering.\nEdition 4.1 (December 2026, 146 pages) substantially extends the previously deposited Version 3.02. It contains 139 theorems, 22 propositions, 18 corollaries, 179 proofs, and 24 scientific illustrations. This edition incorporates a final scientific and linguistic editorial revision, standardized mathematical notation, audited bibliographic and internal references, and an updated computational reproducibility framework.\nThe accompanying computational supplement contains executable Python scripts, numerical data, scientific figures, exact certificate verification procedures, and documented dependencies.\nThe mathematical model has not yet been empirically calibrated using real large language model experiments. The numerical simulations and synthetic copying models constitute model-based computational investigations rather than empirical validation of real LLM systems.\nThis record archives the author's research monograph. The bibliographic metadata and abstract are publicly available, while access to the full manuscript and LaTeX source remains restricted pending consideration for formal academic publication. This edition has not undergone external publisher peer review.",
+      "authors": [
+        "Tsitskishvili, Revaz"
+      ],
+      "doi": "10.5281/zenodo.25605635",
+      "created": "2026-12-24T15:53:39.774805+00:00",
+      "updated": "2026-12-24T15:53:40.062280+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25599385": {
       "id": "25599385",
       "title": "Asymmetric Evidentiary Defenses and Future Power-Shift Anchors Under Hegemonic International Governance",
@@ -7953,29 +7968,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24681546": {
-      "id": "24681546",
-      "title": "Navigating the Digital Linguistic Landscape: Opportunities and Challenges of Social Media for English Language Acquisition Among Generation Z Learners",
-      "description": "The proliferation of social media platforms has profoundly transformed the ways in which Generation Z learners engage with English language learning in contemporary digital environments. Platforms such as TikTok, Instagram, YouTube, and X increasingly function as informal yet influential language-learning spaces that provide learners with continuous exposure to authentic English communication, multicultural interactions, and user-generated content. This paper examines the opportunities and challenges associated with social media engagement in English language acquisition among Generation Z learners through the lens of Sociocultural Theory, which emphasizes the role of social interaction and mediated communication in language development. The discussion identifies four interrelated dimensions that shape language learning outcomes in digital environments: digital engagement as a catalyst for English language development, digital dependency and cognitive challenges in language learning, linguistic transformation in social media environments, and the relationship between social media, identity formation, and communicative competence. Existing research suggests that meaningful engagement with social media can enhance vocabulary acquisition, grammatical awareness, intercultural understanding, communicative confidence, and creative language use through authentic interaction and contextualized exposure to English language practices. However, excessive reliance on digital platforms may also contribute to learning distractions, cognitive overload, passive learning habits, overdependence on translation technologies, non-standard language use, and difficulties distinguishing between formal academic English and informal digital discourse. These findings demonstrate that social media is neither inherently beneficial nor detrimental to language learning; rather, its educational value depends on the nature of learners' engagement and the extent to which digital practices are integrated with purposeful language-learning strategies. The paper argues that effective language education in the digital era requires the development of both linguistic competence and digital literacy to enable learners to navigate increasingly complex communication environments while maintaining proficiency in standard English.",
-      "authors": [
-        "Nur Azila Mohd Noor",
-        "Nur Irdina Safia Mohd Kamal",
-        "Nadiahtul Syafiqah Mohd Khairi",
-        "Hairul Azhar Mohamad",
-        "Muhammad Haziq Abd Rashid"
-      ],
-      "doi": "10.5281/zenodo.24681546",
-      "created": "2026-11-30T11:11:45.784158+00:00",
-      "updated": "2026-11-30T11:11:46.720487+00:00",
-      "publication_date": "2026-11-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-24T15:26:10.726953Z",
-  "feed_updated": "2026-12-24T14:25:46.829138Z",
+  "last_checked": "2026-12-24T16:27:08.999200Z",
+  "feed_updated": "2026-12-24T16:27:08.999200Z",
   "published": true,
   "format_revision": 2
 }
