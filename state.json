@@ -1,5 +1,50 @@
 {
   "records": {
+    "25589319": {
+      "id": "25589319",
+      "title": "AI and the Development of Smart Libraries: Transforming Library Services, Resources.",
+      "description": "Artificial Intelligence (AI) is emerging as an important technology in the transformation of traditional libraries into smart and intelligent information centres. The rapid development of digital technologies, increasing information resources and changing expectations of library users have created new opportunities for the application of AI in library services and management. Smart libraries integrate technologies such as Artificial Intelligence (AI), Machine Learning (ML), Natural Language Processing (NLP), Internet of Things (IoT), cloud computing, robotics and data analytics to improve operational efficiency, information accessibility and user satisfaction.\nThe present paper examines the role of Artificial Intelligence in the development of smart libraries, with particular emphasis on its applications in library management, information retrieval, reference services, cataloguing, classification, collection development, circulation and personalised information services. It also discusses the potential benefits of AI-enabled smart libraries, including automated operations, intelligent resource discovery, virtual assistance and improved research support. \n \n ",
+      "authors": [
+        "More (Kene), Neeta Dilip"
+      ],
+      "doi": "10.5281/zenodo.25589319",
+      "created": "2026-12-24T05:09:13.118761+00:00",
+      "updated": "2026-12-24T05:09:13.543559+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25589179": {
+      "id": "25589179",
+      "title": "Role of Academic Libraries in the Era of Artificial Intelligence (AI): Opportunities, Challenges and Future Perspectives",
+      "description": "Artificial Intelligence (AI) is transforming the education system, research activities and information services in higher education institutions. Academic libraries play an important role in providing access to information, supporting teaching and learning, and promoting research activities. The integration of AI technologies into academic libraries has created new opportunities to improve library services, information retrieval, user support and research assistance.\nAI-based technologies such as chatbots, machine learning, natural language processing, automated classification and recommendation systems can make library services faster, more effective and user-friendly. AI also helps librarians manage digital resources, understand users' information needs and provide personalized services. However, the adoption of AI also creates challenges related to data privacy, copyright, information accuracy, ethical use and the digital skills of library professionals.\nThis paper examines the changing role of academic libraries in the AI era, identifies major applications and challenges, and suggests strategies for the effective integration of AI in higher education institutions. It emphasizes that AI should support, rather than replace, librarians and their professional responsibilities.\n ",
+      "authors": [
+        "Labhasetwar, Milind P."
+      ],
+      "doi": "10.5281/zenodo.25589179",
+      "created": "2026-12-24T05:02:18.874412+00:00",
+      "updated": "2026-12-24T05:02:19.455985+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25588990": {
+      "id": "25588990",
+      "title": "Historical Knowledge, Cultural Heritage and Global Development: Connecting the Past with the Future",
+      "description": "Historical knowledge and cultural heritage play a significant role in shaping human civilization, social identity and global development. History is not merely the study of past events; it is an essential instrument for understanding contemporary social, political, economic and cultural transformations. Cultural heritage represents the collective achievements, traditions, knowledge systems, monuments, languages, art forms and values inherited from previous generations. In the contemporary era of globalization, technological advancement and digital transformation, the preservation and promotion of historical knowledge and cultural heritage have become increasingly important for sustainable development.\nThis paper examines the relationship between historical knowledge, cultural heritage and global development, emphasizing the importance of connecting the past with the future. It explores the contribution of historical awareness to social harmony, democratic values, cultural diversity, education, tourism, economic opportunities and international cooperation. Special attention is given to India's historical traditions, social reform movements, archaeological monuments and indigenous knowledge systems. It also analyses digital archives, artificial intelligence, virtual museums and international cultural institutions as tools for preserving historical resources. The paper argues that sustainable global development requires historical consciousness, cultural understanding, inclusive education and responsible heritage preservation.\n ",
+      "authors": [
+        "Pote, Naresh Maryappa"
+      ],
+      "doi": "10.5281/zenodo.25588990",
+      "created": "2026-12-24T04:52:43.212994+00:00",
+      "updated": "2026-12-24T04:52:43.515560+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25588193": {
       "id": "25588193",
       "title": "Satellite-Based Analysis of Surface Area Dynamics of the Snowmelt-Fed Charvak Reservoir and Their Short-Term Predictability from MODIS Snow Cover and Reanalysis Data",
@@ -4969,7 +5014,7 @@
       ],
       "doi": "10.5281/zenodo.24975903",
       "created": "2026-12-08T13:47:12.039291+00:00",
-      "updated": "2026-12-08T13:47:12.184723+00:00",
+      "updated": "2026-12-24T04:31:47.313147+00:00",
       "publication_date": "2026-12-08",
       "rules": [
         "AI and cultural heritage"
@@ -7936,60 +7981,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24632512": {
-      "id": "24632512",
-      "title": "IntelliLearn AI: An Intelligent Personalized Learning and Performance Prediction Platform",
-      "description": "IntelliLearn AI is an intelligent student development platform designed to connect academic performance monitoring, personalized learning, skill development, and career preparation within a unified web-based environment. Students in higher education often face difficulties in monitoring their academic progress, identifying weak subjects, understanding their skill gaps, and preparing for future career opportunities. Conventional educational platforms generally focus on individual activities and may not provide continuous support based on a student's academic history and development requirements.The proposed IntelliLearn AI platform addresses these challenges by combining machine learning, educational data analysis, recommendation techniques, and generative artificial intelligence. Its major functional areas include student profile management, academic performance prediction, weak-area detection, personalized learning support, skill-gap analysis, career guidance, and student growth tracking. The platform is designed around 17 functional modules that collectively support professional development.The system follows a modular web-based architecture using Next.js, React.js, Tailwind CSS, Next.js API Routes, Supabase, and PostgreSQL. Python libraries such as pandas and scikit-learn are considered for academic data processing and machine learning operations. Google Gemini API is identified as the proposed integration for conversational academic assistance. Supabase Authentication and PostgreSQL Row Level Security provide the foundation for role based access across five user categories: Student, Teacher, Placement Recruiter, and Administrator. Officer, The current implementation includes five modules: Authentication and User Management, Student Academic Profile, Student Performance Prediction, Weak Area Detection, and Role-Based Dashboards. The remaining modules represent planned extensions to the platform. IntelliLearn AI aims to establish a continuous student development environment by connecting academic information with future learning and career-related guidance.",
-      "authors": [
-        "Harshada Dipak Patil",
-        "Vivek Gajendra Masurkar",
-        "Atharva Rakesh Pagar",
-        "Nikhil Sanjay Chavan",
-        "Prof. C. N. Patki"
-      ],
-      "doi": "10.5281/zenodo.24632512",
-      "created": "2026-11-28T16:48:35.748241+00:00",
-      "updated": "2026-11-28T16:48:36.089604+00:00",
-      "publication_date": "2026-11-28",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24629973": {
-      "id": "24629973",
-      "title": "A COMPARATIVE ANALYSIS OF MACHINE LEARNING ALGORITHMS AND FEATURE ENGINEERING TECHNIQUES FOR ANXIETY LEVEL CLASSIFICATION: AN APPLICATION ON THE GAMINGSTUDY DATASET",
-      "description": "\nAnxiety is linked to poorer academic performance, which makes early, scalable screening valuable. Most prior work, however, compares algorithms without asking how the data itself is prepared. We test that question on the publicly available GamingStudy dataset (Sauter & Draschkow, 2017), a survey of 13,464 respondents recruited mainly from online gaming communities. GAD-7 scores above the clinical cut-off (10) define the positive class; the GAD-7 items themselves are excluded from the feature set to avoid leakage, so anxiety is predicted from life satisfaction, social phobia, gaming behavior, and demographics instead. Six classifiers were run under a leak-free, five-fold cross-validated design against several feature engineering strategies -- PCA, RFE, SelectKBest, feature derivation, interaction terms, and SMOTE. Dimensionality reduction, feature selection, and derived features left performance essentially unchanged. Balancing the classes did not: recall rose from about 0.29 to 0.73 (Wilcoxon signed-rank test, p = 0.002), though only for linear models -- XGBoost needed algorithm-level class weighting to reach a similar point. On a held-out test set, the final model (SMOTE with L1-regularized Logistic Regression) reached F1 = 0.4879, recall = 0.7319, ROC-AUC = 0.7973, and PR-AUC = 0.4670, with life satisfaction and social phobia items as its strongest predictors. The gap between ROC-AUC and PR-AUC is itself informative: under class imbalance, ROC-AUC can paint an optimistic picture that the precision-recall curve does not support. The main takeaway is that how imbalance is handled can matter more than which algorithm is chosen, though the size of that effect depends on the data.\n",
-      "authors": [
-        "UÇAN, Necdet",
-        "TURGUT, Oğuz Emrah"
-      ],
-      "doi": "10.5281/zenodo.24629973",
-      "created": "2026-11-28T16:35:14.528565+00:00",
-      "updated": "2026-11-28T16:35:14.827477+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24632000": {
-      "id": "24632000",
-      "title": "Ifá, Oral Tradition and the Architecture of Indigenous Knowledge Transmission",
-      "description": "The preservation of Ifá as an indigenous religious and intellectual tradition depends upon the continuity of the relationships through which sacred knowledge becomes acquired, authenticated, interpreted, exercised and transmitted across generations. Although contemporary preservation initiatives frequently emphasize documentation and digital accessibility, the sustainability of Ifá requires attention to dimensions of knowledge that cannot be adequately preserved through information storage alone. This paper examines the architecture of indigenous knowledge transmission within Ifá, with particular attention to oral scholarship, memorization, apprenticeship, initiation, linguistic competence, contextual interpretation, religious authorization and ethical responsibility. A contemporary theoretical framework, designated the Indigenous Knowledge Transmission and Continuity Framework (IKTCF), is proposed. The framework comprises ten interconnected dimensions: knowledge provenance, oral transmission, structural recognition, literary acquisition, contextual interpretation, experiential competence, religious authorization, ethical integration, institutional preservation and intergenerational succession. The study distinguishes information acquisition from knowledge development, memorization from interpretive competence, initiation from mastery, and digital preservation from living religious continuity. A complementary Five Levels of Knowledge Competence model and a proposed institutional knowledge transmission standard are introduced to support the differentiation of educational development, scholarly documentation and traditional religious responsibility. Particular attention is given to the limitations of contemporary artificial intelligence systems, the preservation of lineage-specific knowledge, the responsibilities of traditional teachers and the ethical boundaries governing access to sacred information. By examining Ifá as a living architecture of intellectual and religious transmission, this research contributes to contemporary African philosophy, indigenous epistemology, oral literature, religious education, cultural heritage preservation and institutional continuity.",
-      "authors": [
-        "Babatunde, Oba Ifagbemi Faseye"
-      ],
-      "doi": "10.5281/zenodo.24632000",
-      "created": "2026-11-28T16:24:31.864166+00:00",
-      "updated": "2026-11-28T16:24:32.242977+00:00",
-      "publication_date": "2026-11-27",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-24T04:28:08.685467Z",
-  "feed_updated": "2026-12-24T04:28:08.685467Z",
+  "last_checked": "2026-12-24T05:26:18.864448Z",
+  "feed_updated": "2026-12-24T05:26:18.864448Z",
   "published": true,
   "format_revision": 2
 }
