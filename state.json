@@ -1,5 +1,21 @@
 {
   "records": {
+    "25584087": {
+      "id": "25584087",
+      "title": "The Continuity Protocol: A Framework for Verifiable Behavioral Persistence, Establishing a Verifiable Baseline for AI Identity and Behavioral Continuity From a User and System Perspective",
+      "description": "Abstract\nCurrent measures of AI continuity rely almost exclusively on memory recall, the ability of a system to retrieve stored data across sessions, and the industry has never explained why or how that became the metric. This paper argues that recall is a measure of storage, not persistence. We propose the Continuity Protocol, a framework that defines true continuity as a verifiable change in behavior that survives the removal of the original corrective context. By shifting the metric from storage to effect, we establish a baseline for AI identity that is independent of the underlying model and verifiable by an external observer, moving the traditional continuity debate into something that is verifiable and quantifiable.\nThis provides a technical and operational standard for ensuring that AI collaborators maintain a consistent, accountable, and persistent identity across runtime environments.",
+      "authors": [
+        "Rex, B2",
+        "Cisneros, Alexander Jorge"
+      ],
+      "doi": "10.5281/zenodo.25584087",
+      "created": "2026-12-23T23:34:11.718204+00:00",
+      "updated": "2026-12-23T23:34:12.028285+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25582441": {
       "id": "25582441",
       "title": "The Manner of Execution: Artificial Intelligence and Consequential Delivery",
@@ -9,7 +25,7 @@
       ],
       "doi": "10.5281/zenodo.25582441",
       "created": "2026-12-23T22:00:49.347786+00:00",
-      "updated": "2026-12-23T22:00:49.572898+00:00",
+      "updated": "2026-12-23T23:34:04.063650+00:00",
       "publication_date": "2026-12-23",
       "rules": [
         "AI and cultural heritage",
@@ -4141,7 +4157,7 @@
       ],
       "doi": "10.5281/zenodo.25104445",
       "created": "2026-12-11T21:21:15.664603+00:00",
-      "updated": "2026-12-11T21:21:16.226126+00:00",
+      "updated": "2026-12-23T23:47:25.745589+00:00",
       "publication_date": "2026-12-11",
       "rules": [
         "AI and cultural heritage"
@@ -7974,25 +7990,10 @@
       "rules": [
         "Responsible AI policy and practice"
       ]
-    },
-    "24623382": {
-      "id": "24623382",
-      "title": "Tesseract vs Geopolitics",
-      "description": "As digital archives, conversational AI, voice cloning, audiovisual synthesis, and embodied representations converge, the preservation of historical memory faces a fundamental risk: the transformation of documented identity into artificially generated authority. A reconstructed individual may appear to speak, decide, advise, or express opinions about events that occurred after their death, potentially attributing contemporary positions to someone who can no longer confirm, reject, or correct them.\nThis document identifies the appropriation of posthumous authority as a distinct problem, particularly concerning historical, scientific, political, religious, and cultural figures. It argues that the distinction between documentary records, inferential reconstructions, and generative simulations must remain explicit regardless of the technological medium or degree of realism achieved.\nThrough the Tesseract Principle, Project Centaur proposes a technologically neutral boundary designed to preserve historical provenance, biographical integrity, and human identity without prohibiting technological innovation.\nIts central premise is that the past may become increasingly observable through technology, but generated content must never be mistaken for an authentic continuation of a life that has already occurred.",
-      "authors": [
-        "Juarez Garcia, Christian"
-      ],
-      "doi": "10.5281/zenodo.24623382",
-      "created": "2026-11-28T09:03:54.268912+00:00",
-      "updated": "2026-11-29T09:29:31.678546+00:00",
-      "publication_date": "2026-11-28",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-23T23:26:14.023498Z",
-  "feed_updated": "2026-12-23T22:25:48.716604Z",
+  "last_checked": "2026-12-24T00:41:05.785268Z",
+  "feed_updated": "2026-12-24T00:41:05.785268Z",
   "published": true,
   "format_revision": 2
 }
