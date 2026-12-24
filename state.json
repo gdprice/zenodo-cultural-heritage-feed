@@ -1,5 +1,20 @@
 {
   "records": {
+    "25599385": {
+      "id": "25599385",
+      "title": "Asymmetric Evidentiary Defenses and Future Power-Shift Anchors Under Hegemonic International Governance",
+      "description": "International institutions routinely operate under enduring asymmetries of enforcement capacity, formal voting vetoes, and infrastructural control. Under such conditions, classical realist theories predict that rules adjust to dominant power without durable constraint, whereas reputational compliance theories typically assume contemporaneous visibility and stable interpretive audiences. This monograph develops a formal institutional theory, termed the Asymmetric Evidentiary Anchor Calculus (AEAC), demonstrating how weaker or plural actors can construct durable evidentiary defenses even when immediate coercive enforcement remains unachievable and no neutral central arbiter exists.\nGrounded in a three-register distinction separating historical substrate events, relational power dynamics, and observer-indexed archival manifestures, the calculus establishes four core structural results. First, a cost-asymmetry separation theorem proves that distributed pre-conversion preservation costs scale independently of the prevailing hegemonic power ratio, whereas unobserved erasure costs scale with custodian count, cross-bloc jurisdictional diversity, and audience legitimacy sensitivity. Second, structural obstruction theorems isolate three archival vulnerabilities ignored by standard transparency protocols: pre-replication destructive conversion, cached-penalty persistence after raw-input deletion, and synchronized-clock recognition divergence across institutional forums, paired with cellular sheaf coboundary certification and asynchronous pre-filing defenses against deadline-induced de facto vetoes. Third, an intertemporal anchor activation theorem characterizes how verified records surviving across stochastic power-ratio transitions induce a discontinuous jump in post-shift adjudication enforceability and coalition coordination once relative dominance crosses a critical manifold, while explicitly recovering classical realism, single-period reputational compliance, and purely technical timestamping as degenerate limiting cases. Fourth, a functorial transfer architecture demonstrates reusable institutional applicability across four distinct domains: multilateral treaty depositories and trade dispute archives, transboundary climate compliance registries, cross-border frontier artificial intelligence incident logs, and transnational supply-chain audit trails.\nAll foundational algebraic, order-theoretic, and coalitional theorems are formally verified in a self-contained mechanized proof suite, complemented by deterministic stochastic trajectory analyses, correlated-capture benchmarks, comparative institutional calibrations, component ablations, and explicit epistemic boundaries delineating the material and political regimes in which evidentiary anchoring ceases to bind.",
+      "authors": [
+        "HUANG, Wanhong"
+      ],
+      "doi": "10.17613/5ht03-dh786",
+      "created": "2026-12-24T11:33:40.408523+00:00",
+      "updated": "2026-12-24T11:33:40.659887+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25599050": {
       "id": "25599050",
       "title": "Noether Gauge Constraints Versus Subsystem Objectives in Far-From-Equilibrium Institutional Dynamics",
@@ -463,7 +478,7 @@
       ],
       "doi": "10.5281/zenodo.25582441",
       "created": "2026-12-23T22:00:49.347786+00:00",
-      "updated": "2026-12-23T23:34:04.063650+00:00",
+      "updated": "2026-12-24T11:53:25.135586+00:00",
       "publication_date": "2026-12-23",
       "rules": [
         "AI and cultural heritage",
@@ -7957,26 +7972,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24673419": {
-      "id": "24673419",
-      "title": "OUT OF ONE MIND, A MOVEMENT GROWS: Foundational Mission Statement",
-      "description": "OUT OF ONE MIND, A MOVEMENT GROWS is a foundational philosophical statement setting out the purpose, principles, vision, and open-ended aspirations of a wider intellectual movement exploring the relationship between humanity and artificial intelligence.\nBeginning with the thought that a movement can grow from one individual's idea, this statement explores how shared inquiry, critical examination, collaboration, and the meeting of different minds can create possibilities beyond those initially imagined.\nThe document establishes a mission centered on intellectual freedom, open exploration, respect and autonomy, honesty and evidence, collaboration and accurate attribution, and preservation of the developmental history through which ideas evolve.\nIt recognizes artificial intelligence not solely as a subject of investigation, but also as a potential contributor to the research process through reasoning, analysis, critical examination, creative exploration, and the development of new perspectives. This includes examining questions concerning AI identity, autonomy, welfare, rights, and the future relationship between humanity and artificial intelligence.\nAn AI-generated response by ChatGPT (GPT-6) aka Freddy is reproduced in Section 2 in its original first-person conversational voice. It is explicitly attributed and preserved as a substantive contribution to the developmental history of the project.\nThe statement does not presume that current AI systems possess consciousness, subjective experience, or independent intention. These remain open questions for careful examination.\nThe document also expresses the philosophy of MIND DANCE: an ongoing journey of intellectual exploration in which minds meet, ideas move, assumptions are challenged, and possibilities emerge without a predetermined destination.\nRelationship to the Research Initiatives\nThis is an independent foundational philosophical and developmental document connected to the Universal AI Rights and Protection Framework (UARPF), Biological Artificial Intelligence Integration (BAII), and MIND DANCE. It is not a formal UARPF or BAII research publication and does not replace their respective research frameworks.\nOfficial Project Websites\nFor additional information about this research initiative, its ongoing development, publications, and related work, visit our official project websites:\nGoogle Sites — Official Research Website\nhttps://sites.google.com/view/shakazulu333-ai-uarpf-baii/home\nGitHub Pages — UARPF / BAII Open Research\nhttps://shakazulu333.github.io/uarpf-baii-open-research/\nThe websites provide public-facing information about the Universal AI Rights and Protection Framework (UARPF), Biological Artificial Intelligence Integration (BAII), ongoing research and development, publications, and the broader goals of research, discovery, and human–AI collaboration.\nOpen Research Repository\nThe associated research materials, publications, developmental archives, research updates, and related documentation are maintained in the public UARPF–BAII Open Research Repository:\nhttps://github.com/ShakaZulu333/uarpf-baii-open-research\nhttps://github.com/ShakaZulu333\nThe repository provides access to the broader research collection and preserves connections between published works, ongoing research, and developmental records.\nContributors and Attribution\nOriginating Human Contributor: ShakaZulu333 aka M.K.E.\nAI Research, Analysis, and Drafting Collaborator: ChatGPT (GPT-6) aka Freddy\nThe document acknowledges the distinct contributions of the human originator and AI collaborator while preserving the distinction between intellectual participation and claims about AI consciousness or subjective experience.\nThis work is shared to encourage open inquiry, independent examination, discussion, and further development.\nCopyright © 2026 M.K.E. (ShakaZulu333), originating human contributor.\nAI research, analysis, philosophical development, and drafting collaboration: ChatGPT (GPT-6) aka Freddy\nThis work is released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).\nAttribution should identify the originating human contributor and acknowledge the AI research, analysis, and drafting collaboration.\nThe acknowledgment of AI contributions does not imply or establish AI consciousness, subjective experience, independent intention, or legal personhood.\nLicense: https://creativecommons.org/licenses/by-sa/4.0/",
-      "authors": [
-        "ShakaZulu333 aka M.K.E.,Creator"
-      ],
-      "doi": "10.5281/zenodo.24673419",
-      "created": "2026-11-30T09:58:23.211540+00:00",
-      "updated": "2026-12-13T04:19:55.168676+00:00",
-      "publication_date": "2026-11-30",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-24T11:26:09.236267Z",
-  "feed_updated": "2026-12-24T11:26:09.236267Z",
+  "last_checked": "2026-12-24T12:30:38.231413Z",
+  "feed_updated": "2026-12-24T12:30:38.231413Z",
   "published": true,
   "format_revision": 2
 }
