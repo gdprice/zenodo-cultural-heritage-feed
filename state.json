@@ -1,5 +1,20 @@
 {
   "records": {
+    "25586650": {
+      "id": "25586650",
+      "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI and T20 Data",
+      "description": "When rain shortens a limited-overs cricket match, the Duckworth-Lewis-Stern method resets the target from the overs and wickets each side has available. Version 1 of this work proposed scaling the chasing side's ten wickets by the fraction of overs left, with an exponent of 1.2. We test that rule on 2660 men's One-Day Internationals and 10057 men's Twenty20 matches from Cricsheet, using innings that were shortened before they began. The baseline is the resource table published by the International Cricket Council. On 33 held-out one-day innings the rule raised the error in predicted runs by 10.2 runs, and on 75 held-out Twenty20 innings by 3.7. Both intervals exclude zero, and the rule is rejected in both formats. Scores of the side batting second lead to the same result. We searched 26 subgroups for a setting in which some exponent helps and found none: the largest gain was 0.06 runs. The table itself explains why, since it already gives wickets in hand little value when few overs remain. In simulations the test never rejected a true exponent of 1.2, but it often fails to detect smaller ones. Version 3.0.0 compared the table with official targets in eight matches. With 37 matches its mean error is 4.5 runs and not 1.75. We find no case for reducing wickets in shortened innings.Changes in version 3.1.0Corrected the comparison with official targets. Version 3.0.0 used eight matches and reported mean errors of 1.75 runs (ICC table) and 8.00 (refit). With 37 matches they are 4.5 and 6.4, and the difference is not significant.Added men's T20 cricket: 10057 matches and 192 shortened first innings. The version-1 rule is rejected there as well.Added a search over 26 subgroups for a setting in which a wicket coupling helps. None was found.Added a study of what the test can detect, a direct test on chases, and a check of all 2660 ODI results against the official record.Added match reports for 67 of the 71 shortened ODI innings, and sources for every stoppage used.The package code and its tables are unchanged from 3.0.0.Data: Cricsheet (cricsheet.org), Open Data Commons Attribution License 1.0. The ICC table is copyright Duckworth and Lewis and is not included; the code downloads it from the ICC site. Reproduce with python code/run_all.py, then validate.py, t20.py, and insights.py.",
+      "authors": [
+        "Kotak, Bhavin"
+      ],
+      "doi": "10.5281/zenodo.25586650",
+      "created": "2026-12-24T03:04:55.816214+00:00",
+      "updated": "2026-12-24T03:04:56.164195+00:00",
+      "publication_date": "2026-12-23",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25585243": {
       "id": "25585243",
       "title": "SOLVING THE  'P VERSUS NP PROBLEM'  USING PHIZERO MATH AND THE GHOST EQUATION FULLY MATH EXPLAINNED AND 'LEAN 4' TESTED AND 100%  ACCURACY PROVED",
@@ -7972,25 +7987,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24629837": {
-      "id": "24629837",
-      "title": "Structural criteria for multi-objective metaheuristics: codebook, coded matrix for 183 algorithms, and analysis code",
-      "description": "Data, code and per-cell source evidence accompanying the study \"Measuring structural novelty in multi-objective metaheuristics: a nineteen-criterion extension validated on 183 algorithms\".\nThe study tests whether the nineteen metaphor-free structural criteria of Soto Calvo and Lee (2026, Artificial Intelligence Review 59:61), developed for single-objective metaheuristics, transfer to multi-objective optimisation. They do not. Applied to 183 multi-objective algorithms coded from their reference implementations, the original criteria resolve the sample into only 55 distinct feature vectors, place 82.0% of algorithms inside a structural identity class, and assign an identical structural code to NSGA-II, MOEA/D and IBEA within a class of 50 algorithms. Eleven of the nineteen criteria are near-constant in this domain.\nThe deposit releases nineteen additional criteria (M1 to M19) covering environmental selection, diversity preservation, archive management, fitness assignment and many-objective mechanisms. The extension raises resolving power from 55 to 160 distinct codes, reduces identical pairs from 1,551 to 34 out of 16,653, and improves agreement with each algorithm's published paradigm from an adjusted Rand index of 0.094 to 0.236.\nContents:- codebook.yaml: all 38 criteria with operational decision rules, worked examples, and 14 machine-checked consistency rules- matrix_extended_38.csv: the primary dataset, 183 algorithms by 38 binary criteria- evidence_per_cell.json: file and line evidence for every coded cell, so each assignment is independently verifiable- platemo_catalogue_315.csv: all 315 PlatEMO multi-objective algorithms with publisher-verified references- Analysis code: Rogers-Tanimoto distances, UPGMA clustering, bootstrap threshold calibration, permutation null models, PCA, network analysis, and a consistency validator- Both 16,653-pair distance matrices, generated statistics, and the ten paper figures in PNG, PDF and EPS- A structural analyser that reads a PlatEMO main loop and emits criteria codes with source citations\nAll random procedures are seeded, so bootstrap confidence intervals and permutation nulls reproduce exactly. The pipeline was implemented twice independently and both implementations agree on every reported value.\nTwo cautions for reuse. Coding is implementation-based rather than publication-based: PlatEMO reimplements algorithms on shared components, removing external archives that SPEA2, PESA-II and MOEA/D define in their original papers. Agreement between the two coding sources is 0.764 on the eleven most affected criteria, and both codings are included. Second, distances are not comparable across criteria sets, because thresholds are bootstrapped separately for each encoding; compare cluster membership or rank order, not raw distance values.\nCode is licensed MIT; data, codebook, figures and documentation are licensed CC BY 4.0.",
-      "authors": [
-        "AL Tawil, Arar"
-      ],
-      "doi": "10.5281/zenodo.24629837",
-      "created": "2026-11-28T14:33:05.791952+00:00",
-      "updated": "2026-11-28T14:33:06.012368+00:00",
-      "publication_date": "2026-11-28",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-24T02:28:35.543699Z",
-  "feed_updated": "2026-12-24T02:28:35.543699Z",
+  "last_checked": "2026-12-24T03:28:18.794133Z",
+  "feed_updated": "2026-12-24T03:28:18.794133Z",
   "published": true,
   "format_revision": 2
 }
