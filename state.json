@@ -1,5 +1,20 @@
 {
   "records": {
+    "25628225": {
+      "id": "25628225",
+      "title": "Transforming Access to Knowledge in India: Role of AI-Enabled Digital Libraries and National Initiatives for Research Excellence",
+      "description": "The rapid integration of Artificial Intelligence (AI) into digital library systems has significantly transformed accessto knowledge, research practices, and information management in India. Digital libraries, once limited to digitizedcollections, are now evolving into intelligent knowledge ecosystems supported by AI tools such as machinelearning, natural language processing, data analytics, and recommender systems. These technologies enhanceinformation discovery, personalization, preservation, and equitable access to scholarly resources. At the nationallevel, initiatives such as the National Digital Library of India (NDLI), INFLIBNET Centre services, N-LIST, andthe One Nation One Subscription (ONOS) programme have played a crucial role in strengthening India’s digitalknowledge infrastructure and democratizing access to research literature. This paper examines the role of AIenabled digital libraries in transforming access to knowledge in India and analyses how national initiativescontribute to research excellence through improved accessibility, capacity building, and policy support. The studyadopts a conceptual and analytical approach, drawing upon policy documents, professional reports, and existingliterature. It concludes that technological innovation, when combined with human-centric capacity building andethical governance, can significantly enhance research productivity, inclusiveness, and sustainability in India.",
+      "authors": [
+        "Pallerla, Shankaraiah"
+      ],
+      "doi": "10.5281/zenodo.25628225",
+      "created": "2026-12-25T14:52:27.870464+00:00",
+      "updated": "2026-12-25T14:58:24.373893+00:00",
+      "publication_date": "2026-02-06",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25626921": {
       "id": "25626921",
       "title": "Artificial Intelligence in Academic Libraries: A comparative Analysis of Gemini, ChatGPT, And Copilot",
@@ -7938,25 +7953,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24725967": {
-      "id": "24725967",
-      "title": "La otra ventana. Contrastar lo reconstruido con sus fuentes en una auditoría del patrimonio cultural asistida por inteligencia artificial",
-      "description": "Una fotografía documenta una ventana al oeste de una fachada. En la reconstrucción aparece otra al este, abierta por simetría. ¿Hasta dónde llega el testimonio de la fotografía? La pregunta abre un recorrido de ida y vuelta entre lo que ve un modelo de inteligencia artificial y lo que decide el historiador. En la ida, una regularidad adquiere valor de afirmación histórica cuando el historiador la contrasta y deja escritas sus razones. En la vuelta, esas decisiones, leídas en conjunto, permiten examinar las categorías con las que la disciplina juzga la evidencia. De ahí se deriva una auditoría de las reconstrucciones del patrimonio cultural. Para cada elemento, la máquina señala qué fuentes lo respaldan, lo contradicen o sólo lo prevén, y dónde falta respaldo. El historiador decide el nivel de evidencia. Ensayado con expedientes de edificios ficticios, el procedimiento incorpora el control del saber previo del modelo y propone un marcado por elemento que vincula la distinguibilidad de la Carta de Venecia con la transparencia prevista en el artículo 50 del Reglamento europeo de inteligencia artificial.",
-      "authors": [
-        "Hernández-Altozano, Álvaro"
-      ],
-      "doi": "10.5281/zenodo.24725967",
-      "created": "2026-12-01T17:38:00.249073+00:00",
-      "updated": "2026-12-01T17:38:00.619342+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T14:25:51.128214Z",
-  "feed_updated": "2026-12-25T12:30:22.120521Z",
+  "last_checked": "2026-12-25T15:25:19.028910Z",
+  "feed_updated": "2026-12-25T15:25:19.028910Z",
   "published": true,
   "format_revision": 2
 }
