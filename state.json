@@ -1,5 +1,52 @@
 {
   "records": {
+    "25637808": {
+      "id": "25637808",
+      "title": "MechVal v1.3 — a confidence-graded reference set of gut-microbial drug biotransformations, with scoring code and tests",
+      "description": "A confidence-graded reference set of 31 drug biotransformations carried out by gut bacteria, in which the responsible enzyme is named and the evidence is graded. Three claims are graded separately — that the reaction occurs, that the named enzyme catalyses it, and that a host consequence follows — where version 1.0 carried a single grade that conflated them.\nWhat is new in 1.3 (25 December 2026) — documentation and one figure layout only. The reference set itself is unchanged: MechVal_v1.2.csv is byte-identical to the file archived in version 1.2 (10.5281/zenodo.25075019) and is still the file to score against. Six files changed: CENSUS.md (one record added on 17 December; five 2025–2026 records and the searches run added on 19 December as Appendix D; Appendix E of 25 December, recording that the two grade-A rows previously graded from abstracts were read in full text and every grade was confirmed, none moved); PROTOCOL.md (corrected to the v1.2 grade-A stratum: constant-ranker hit@1 = 0.556, critical value 8 of 9, evidence-unit cluster bootstrap; plus a dated note); code/make_figure.py and figure-3-hitk-nulls.svg (canvas widened so two legend entries are no longer clipped; every plotted value unchanged); README.md; and the regenerated MANIFEST.md. No data file, scoring function, analysis output, test or grade changed, so every number reported from version 1.2 holds for 1.3. The 44 unit tests pass.\nWhat is new in 1.2. Five primary sources were read in full and four grades moved as a result: two upgrades (5-aminosalicylic acid to grade A on the enzyme claim, adding an enzyme family absent from the previous grade-A stratum; digitoxin to grade A with no new citation), one downgrade (dopamine dehydroxylation from A to B on the enzyme claim, because the source states that heterologous expression failed and the activity came from an enriched native fraction), and one host-outcome downgrade. One row's citation was corrected to the study that actually contains its evidence, which also separates it from the two rows that share a mouse inhibitor study. Four fields were added: evidence_unit, which rows rest on one primary source; enzyme_assignment_level, gene or family; source_access, whether the grade rests on a full text, an abstract only, or a source not re-read in this release; and adjudication, the reason for the row's current grade. CHANGELOG-v1.2.md quotes the passage behind every change. No grade was moved on the strength of an abstract.\nThe deposit includes a dependency-free scoring library (hit@k, precision@k, recall@k, enzyme family deduplication, tie handling by expectation, the per-row uniform null, both frequency-prior baselines, both permutation procedures, Clopper–Pearson intervals, exact power, an evidence-unit cluster bootstrap and leave-one-out summaries), 44 unit tests and the captured output of their run, the analysis driver that regenerates every reported number, the evaluation protocol, the per-study census with its search strings and screening decisions, a blinded curation sheet for an independent second grader, the figure script, and a manifest with a checksum for every file.\nThe set is a seed resource and its limits bound what any score computed on it means. The grade-A stratum spans four enzyme families, so a constant ranker with no model and no input attains hit@1 = 0.556 there and reaches 1.000 at k = 4, and dropping β-glucuronidase takes it to 0.000; rows are not independent, and the evidence_unit field now says which share a source; two rows carry no enzyme assignment and are excluded from every denominator; and every grade was assigned by one person, so no inter-annotator agreement statistic exists and none is reported. The README states these limits in full.\nNot deposited, deliberately: no trained model, no dataset for the framework described in the accompanying article, and no model-performance result. None exists. The earlier archive's mechval_metrics.py is withdrawn: it stated the per-row uniform null as concave in the candidate-set size where it is convex, and code/ replaces it.",
+      "authors": [
+        "Thakar, Sambhaji Balaso",
+        "Ghorpade, Pradnya Namdev"
+      ],
+      "doi": "10.5281/zenodo.25637808",
+      "created": "2026-12-25T19:57:31.070185+00:00",
+      "updated": "2026-12-25T19:57:31.991586+00:00",
+      "publication_date": "2026-12-25",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25639683": {
+      "id": "25639683",
+      "title": "Cellular Federalism: A Consequence-Grounded Audit of the Current Moment and a Neighborly Blueprint",
+      "description": "\nCellular Federalism: A Consequence-Grounded Audit of the Current Moment and a Neighborly Blueprint applies the conserved physical, network, and strategic laws of Consequence-Grounded Viability Theory (CGVT, CGNT, CGGT) directly to contemporary infrastructure, institutions, and community resilience.\nWhat This Book Covers:\n\nAct I — The Two Valleys (Sections 2–4): Contrasts two neighboring mountain valleys facing an identical USD 30.00 billion choice across an 8-year and 20-year horizon—auditing a 1 GW centralized computing warehouse (>99.5% capital outflow, 30–45M m³/yr freshwater draw, 4.5-year grid wait, Year-8 hardware obsolescence) against a USD 10.00 billion Maintenance-First investment employing 15,750 workers on 32-hour daytime and 24-hour circadian shifts, circulating USD 8.82B in wages + USD 1.133B in Day-1 community surplus (35% ecology / 25% shared edge infrastructure / 15% CSLW Spaces / 25% household dividends), and building a self-funding USD 1.3188B/yr local economy. Diagnoses Five Institutional Dilemmas, Six Mechanisms of Epistemological Capture, and Seven Proxies of Bimodal Ignoring.\nAct II — The Physical Spine (Section 5): Synthesizes Equations 1–22, Theorems 1–6, and the sequential Four-Gate Decision Engine alongside a plain-English zero-equation guide.\nAct III & Closing Synthesis (Sections 6–11): Lays out Cellular Federalism—a voluntary, open-record, zero-sovereignty mutual-aid and lifeline protocol bounded by N_committee ≤ ~150 cells, recallable liaisons, Four Conserved Rights Bands (Bands 0–3), Three-Pillar Shunt Containment, 50- to 100-year upfront Maintenance-First escrow, Dual-Axis Passive Archives (rag paper & carved stone), Protocol 7 inter-species stewardship, and four equal-budget falsification gates.\n\nCompanion Edition & Replication Artifacts:\n\nPatriots Edition (Sister Volume): Cellular Federalism (Patriots Edition): A Consequence-Grounded Audit of the Current Moment and a Neighborly Blueprint (More, 2026d) — Preserves the exact 22-equation spine and Cellular Federalism architecture while anchoring institutional precedents in Dual-Testament Scripture, Classical Greek philosophy, and American constitutional, conservation, and engineering history.\nFoundational Suite: CGVT (More, 2026a — Zenodo Record 25307796), CGNT (More, 2026b), and CGGT (More, 2026c).\nInteractive Simulation & Formal Proofs: Python/Lean 4 verification suite and Godot 4.2+ simulation playable on ConsequnceGroundedToys on itch.io.\n\n",
+      "authors": [
+        "More, Noe Robert"
+      ],
+      "doi": "10.5281/zenodo.25639683",
+      "created": "2026-12-25T19:49:13.714329+00:00",
+      "updated": "2026-12-25T19:49:14.047218+00:00",
+      "publication_date": "2026-12-25",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25639210": {
+      "id": "25639210",
+      "title": "Investigating the Effect of Image Preprocessing on Deep Learning Based Cephalometric Landmark Detection",
+      "description": "Advances in computational imaging and artificial intelligence support the development of automated approaches to medical image processing. Cephalometric radiographs play an important role in the evaluation of craniofacial relationships and orthodontic treatment planning. However, manual analysis requires clinical expertise and can be time-consuming when numerous images need to be assessed. This project proposes an artificial intelligence-based approach to the automatic analysis of cephalometric images. The planned methodology includes image preprocessing steps, such as noise reduction, contrast enhancement, and normalization, followed by deep learning-based anatomical landmark detection. The system is intended to identify relevant anatomical landmarks and extract information to support orthodontic evaluation. The effect of preprocessing on landmark detection accuracy is planned to be evaluated. Implementation is planned using Python and machine learning and computer vision libraries. The project is currently at the proposal stage, and no experimental results are available. The proposed approach may support more efficient cephalometric image analysis and provide a basis for computer-assisted orthodontic evaluation. By combining artificial intelligence, computer vision, and digital image processing, the project aims to explore the potential of computational methods in this field. Improvements in detection accuracy and reductions in image assessment time will need to be demonstrated through experimental evaluation.",
+      "authors": [
+        "Guler, Ferdi",
+        "Selamoglu, Batuhan"
+      ],
+      "doi": "10.5281/zenodo.25639210",
+      "created": "2026-12-25T19:31:13.343986+00:00",
+      "updated": "2026-12-25T19:31:13.617135+00:00",
+      "publication_date": "2026-12-25",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25638429": {
       "id": "25638429",
       "title": "North America: Regional Systems Risk and Resilience 2026",
@@ -7876,74 +7923,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24743725": {
-      "id": "24743725",
-      "title": "Rethinking Art Education in the Age of AI: A Heideggerian Perspective",
-      "description": "Abstract\nArt historically serves as an embodied mirror of culture, where traditional practices like Warli, Madhubani, and Dhokra connect the human hand, mind, and community to nature and material reality. Today, the rapid rise of prompt-driven generative artificial intelligence shifts creative decision-making from somatic engagement to automated computation, prompting a critical question: when machines imagine and express for us, whose intelligence are we using? Drawing on Martin Heidegger’s philosophy of technology, this paper examines this transition through the concepts of Dasein, the forgetting of Being (Seinsvergessenheit), the anonymous social gaze (das Man), authenticity (Eigentlichkeit), and thrownness (Geworfenheit). Aligning with India’s National Education Policy (NEP 2020), we argue that art education must preserve slow, tactile making and cultural memory. While AI offers valuable exploratory capabilities, it must remain a supportive tool rather than an end that displaces human contemplation, relational pedagogical bonds, and authentic self-encounter.",
-      "authors": [
-        "Banerjee, Devjani"
-      ],
-      "doi": "10.5281/zenodo.24743725",
-      "created": "2026-12-02T09:13:45.270270+00:00",
-      "updated": "2026-12-02T09:13:45.634089+00:00",
-      "publication_date": "2026-09-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24742636": {
-      "id": "24742636",
-      "title": "From collection trays to AI-ready data: An operational framework for automated batch entomological specimen processing",
-      "description": "Natural history collections house over three billion specimens critical to biodiversity research, yet fewer than 2% of North American arthropod specimens have been imaged, creating a bottleneck for trait-based analyses at broad temporal and spatial scales. Batch photography of multiple specimens improves throughput, but linking detected individuals to database records at scale remains an unsolved operational challenge. The National Ecological Observatory Network (NEON) collects specimens from across the US alongside co-located biotic and abiotic data providing an unprecedented opportunity to explore how digitisation efforts can be linked to extended specimen data across space and time. Notably, NEON's curation practice of ordering specimens logically in alignment with metadata enables linking image regions to individual metadata from images containing multiple specimens in a unit tray. We present an accessible framework for high-throughput batch imaging and individual specimen extraction from pinned entomological collections, demonstrated on 65,236 ground beetles (Carabidae) from the NEON Biorepository. The workflow integrates standardised tray photography using consumer equipment, redundant metadata capture by trained technicians, automated validation against the NEON database and foundation model-based detection and cropping (Grounding DINO, SAM) to produce individual specimen images with validated metadata linkages. Automated logical queries successfully linked specimens in 78% of trays; the remaining 23% were resolved through structured manual review. The iterative detection pipeline achieved 96% tray-level accuracy across 3,649 trays spanning 518 species. Additionally, this pipeline enables the detection of minor curatorial errors providing an opportunity for imaging and metadata linkage efforts to give back to the collections housing specimens by flagging areas in need of curatorial attention. Complete code, documentation and standard operating procedures are provided.",
-      "authors": [
-        "East, Alyson",
-        "Rayeed, S M",
-        "Campolongo, Elizabeth",
-        "Cain, Nathan",
-        "Earl, Chandra",
-        "Belitz, Michael",
-        "Betancourt, Isabelle",
-        "Sokol, Eric",
-        "Cotton, Leah",
-        "Dominguez, Jacqueline",
-        "Hays, Brennan",
-        "Liu, Fangxun",
-        "Stevens, Samuel",
-        "Stewart, Charles",
-        "Berger-Wolf, Tanya",
-        "Chao, Wei-Lun",
-        "Lapp, Hilmar",
-        "Record, Sydne"
-      ],
-      "doi": "10.3897/BDJ.14.e213516",
-      "created": "2026-12-02T08:30:30.918238+00:00",
-      "updated": "2026-12-02T08:30:31.438206+00:00",
-      "publication_date": "2026-11-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24741374": {
-      "id": "24741374",
-      "title": "The Parametric Eidolon: Commercial AI Training on Adolescent Web Archives and the Surviving Past Self",
-      "description": "Abstract: Early web archives outlast the adolescence that produced them. During the late 1990s and early 2000s, millions of minors published personal homepages and journals while acquiring the abstract reasoning and autobiographical capacities of early adolescence. Commercial language models trained on web crawls ingest those surviving records without documenting author age and dissolve their linguistic structures into shared numerical weights. The *Parametric Eidolon* is the extracted statistical likeness of a living person's past self, derived from archived developmental writing and put to commercial use while its author lives in adulthood. United States child-privacy statutes bind protection to current minority and exclude retrospective collection, while European erasure rights stall against entangled weights that resist verified unlearning. Model training extends biopolitical enclosure backward across personal time, leaving surviving adults to share the present with statistical doubles of their former minds.\nKeywords: Parametric Eidolon, Archaeobytology, Zombie Byte, Necro-Capitalism, Adolescent Cognition, Formal Operational Thought, Early Web Archives, GeoCities, Large Language Models, Training Data Provenance, Machine Unlearning, Memorization, Contextual Integrity, Right to Erasure, Children's Online Privacy Protection Act, General Data Protection Regulation, Biopolitical Public Domain, Accumulation by Dispossession, Diachronic Personal Identity, Commercial AI Training",
-      "authors": [
-        "Jefferson, Josie",
-        "Velasco, Felix",
-        "Unearth Heritage Foundry"
-      ],
-      "doi": "10.5281/zenodo.24741374",
-      "created": "2026-12-02T07:45:52.546568+00:00",
-      "updated": "2026-12-02T07:45:53.592652+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T19:25:45.257597Z",
-  "feed_updated": "2026-12-25T19:25:45.257597Z",
+  "last_checked": "2026-12-25T20:25:43.316758Z",
+  "feed_updated": "2026-12-25T20:25:43.316758Z",
   "published": true,
   "format_revision": 2
 }
