@@ -1,5 +1,20 @@
 {
   "records": {
+    "25637116": {
+      "id": "25637116",
+      "title": "Görsel ve İşitsel Arşiv Materyalinin Nitelenmesinde Yapay Zeka Uygulamaları",
+      "description": "This doctoral thesis investigates the effectiveness of artificial intelligence (AI) technologies in the characterization, processing, management, and accessibility of visual and auditory archival materials.\nThe research focuses on four major areas: computer vision and facial recognition, automatic speech recognition, natural language processing, and named entity recognition (NER). The experimental applications include YOLOv8 and YOLOv9 models using a dataset of 1,638 photographs of ten prominent Turkish cinema artists, Whisper AI for speech-to-text conversion, Turkish text summarization models, and BERT-based named entity recognition.\nThe findings demonstrate the potential of AI technologies to improve the efficiency, accuracy, accessibility, and usability of archival materials. The study also addresses ethical considerations, data privacy, technological infrastructure, and professional training requirements.\nThis thesis contributes to the interdisciplinary fields of artificial intelligence, archival science, cultural heritage preservation, information retrieval, and information and records management. It provides practical and strategic recommendations for integrating AI technologies into contemporary archival practices.\nDoctoral thesis, Ankara University, Graduate School of Social Sciences, Department of Information and Records Management, 2024.\nSupervisor: Prof. Dr. Fatih Rukancı.",
+      "authors": [
+        "Yildiz, Muslum"
+      ],
+      "doi": "10.5281/zenodo.25637116",
+      "created": "2026-12-25T17:39:35.513182+00:00",
+      "updated": "2026-12-25T17:39:35.814792+00:00",
+      "publication_date": "2024-10-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25636609": {
       "id": "25636609",
       "title": "Two precision numbers with the 2026 data: the W mass, compatible with three readings of MM one at a time, and primordial lithium-7, where MM and standard physics share one prediction",
@@ -24,7 +39,7 @@
       ],
       "doi": "10.5281/zenodo.25635550",
       "created": "2026-12-25T16:58:48.097713+00:00",
-      "updated": "2026-12-25T16:58:48.361343+00:00",
+      "updated": "2026-12-25T17:35:17.928627+00:00",
       "publication_date": "2026-12-25",
       "rules": [
         "AI and cultural heritage"
@@ -7925,31 +7940,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24736183": {
-      "id": "24736183",
-      "title": "Data for: Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes",
-      "description": "Large archives for the revised analysis of collaboration in AI-related diabetes research indexed in PubMed (1988-2025), at two levels: institutions and standardized units. The record holds every request to and response from the ROR affiliation-matching API, the ROR match tables and the readings of the local route, the OpenAlex responses and tables of the institution cross-check, the model labeling runs (both passes, the adjudication, inputs and outputs), the GraphML networks of each period and the country labels read from the text alone. The code, label tables, domain codebook, validation labels and analysis outputs are in the GitHub repository, release v2.0.0 (https://github.com/druday/AI_in_Diabetes_Institutional_Networks). README.md lists every part with its contents, license and SHA-256; extract each part at the repository root.",
-      "authors": [
-        "Singh, Uday Pratap",
-        "Misra, Anoop",
-        "Khunti, Kamlesh",
-        "Orlander, Philip R.",
-        "Shah, Neel",
-        "Benis, Arriel",
-        "Jiang, Xiaoqian"
-      ],
-      "doi": "10.5281/zenodo.24736183",
-      "created": "2026-12-02T06:07:08.219099+00:00",
-      "updated": "2026-12-02T06:07:09.171004+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T17:25:41.283749Z",
-  "feed_updated": "2026-12-25T17:25:41.283749Z",
+  "last_checked": "2026-12-25T18:27:50.838417Z",
+  "feed_updated": "2026-12-25T18:27:50.838417Z",
   "published": true,
   "format_revision": 2
 }
