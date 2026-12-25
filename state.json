@@ -1,5 +1,20 @@
 {
   "records": {
+    "25622894": {
+      "id": "25622894",
+      "title": "The Relationship Between Sustainability Practices and Financial Performance in Public Gaming Companies",
+      "description": "Abstract: The gaming industry is among the most profitable sectors in the digital economy. Despite this, the relationship between sustainability practices and financial performance remains underexplored in an industry facing challenges such as addiction risks, ethical monetization, and digital governance. This quantitative study investigates whether Environmental, Social, and Governance (ESG) performance is associated with financial outcomes in publicly traded gaming companies. Addressing a gap in strategic management literature, the study draws on Stakeholder Theory and the Resource-Based View (RBV) and analyses 24 publicly traded gaming companies from 2019 to 2023. ESG scores were sourced from CSRHub, while return on assets (ROA) and return on equity (ROE) were calculated using financial databases and company filings. Pearson correlation coefficients and multiple linear regression were employed to assess whether higher ESG scores correspond to stronger financial performance. The findings do not support a positive relationship between ESG and financial performance in the public gaming industry, as ESG scores showed no meaningful association with either ROA or ROE. Firm age emerged as a strong predictor of ROA, and leverage was negatively associated with ROA. These results contribute to sector-specific ESG research and indicate that generalist ESG frameworks may not yet capture the sustainability dimensions most relevant to financial outcomes in gaming.",
+      "authors": [
+        "Lisa Black"
+      ],
+      "doi": "10.35940/ijmh.D1915.13041226",
+      "created": "2026-12-25T07:14:10.876815+00:00",
+      "updated": "2026-12-25T07:14:11.233462+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25621859": {
       "id": "25621859",
       "title": "Seq 682_ Zero-Click AI Search Contraction versus Mandatory Primary-Source Verification: Why Treating AI as \"Auditable Stationery\" Under Human-in-Command (HIC) Governance Structurally Requires Click-Through Grounding",
@@ -7946,26 +7961,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24705439": {
-      "id": "24705439",
-      "title": "NematodeCheck: interactive desktop review of C. elegans viability in time-lapse plate recordings",
-      "description": "Desktop application for scored survival assays in C. elegans.\nWhat it does\n\nLoads a plate/day image sequence, detects animals with an ONNX Runtime detector (Assets/Weights/), links boxes across frames and scores motion to separate alive from dead.\nThe reviewer confirms or flips each call; every dish-day keeps the automatic and the corrected verdict side by side in the project file.\nSummarises viability curves and exports per-worm and per-dish-day CSV/JSON plus figures.\n\nWeights used in the article\nThe single-plate example of the accompanying SoftwareX paper (plate D6, 19 recorded days) was produced with the default weight Assets/Weights/best.onnx. The other weights ship in the same folder (best11.onnx, y11n-e10.onnx) and can be selected in the interface.\nChanges in this release\nNothing in the application behaviour: 1.0.4 is 1.0.3 plus the corrected version string and documentation. The archives are rebuilt from the current tree, so the bundled README_FIRST.txt and the source kit now name best.onnx, the weight that produced the numbers in the paper, instead of y11n-e10.onnx. README.md gained the reproduction recipe (environment, pip install -r requirements.txt, run_capsule.py) and the pytest instructions.\nDownloads\n\nNematodeCheck-1.0.4-win64.zip - self-contained Windows build, no Python needed (unzip, run NematodeCheck.exe).\nNematodeCheck-1.0.4.zip - source kit, needs Python 3.12 (1-install-dependencies.bat then 2-start.bat).\n\nDocs\ndocs/manuals/NematodeCheck_UserManual_EN.pdf / ..._ZH.pdf.\nLicence\nAGPL-3.0. The bundled detector weights were trained in-house with the Ultralytics training pipeline, which is AGPL-3.0; commercial licensing on request.",
-      "authors": [
-        "Lin, Qizhao",
-        "Chen, Wenyin"
-      ],
-      "doi": "10.5281/zenodo.24705439",
-      "created": "2026-12-01T03:43:18.827494+00:00",
-      "updated": "2026-12-01T03:43:19.156065+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T06:34:49.028085Z",
-  "feed_updated": "2026-12-25T06:34:49.028085Z",
+  "last_checked": "2026-12-25T07:26:51.134572Z",
+  "feed_updated": "2026-12-25T07:26:51.134572Z",
   "published": true,
   "format_revision": 2
 }
