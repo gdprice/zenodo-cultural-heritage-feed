@@ -1,5 +1,20 @@
 {
   "records": {
+    "25638429": {
+      "id": "25638429",
+      "title": "North America: Regional Systems Risk and Resilience 2026",
+      "description": "Shared risks across three borders: record-low reservoirs on the Colorado River, a Mexican power system running on record imports of United States gas with days of storage, measles elimination lost in all three countries, the fourth-largest Canadian fire season, a record Pacific hurricane season and a cattle parasite at the border.\nNorth America: Regional Systems Risk and Resilience 2026 is the annual edition of NXS Reports · Regional Systems Risk and Resilience for North America: a regional baseline of risk and resilience at the evidence close of 2026-11-30. Every figure carries its source and evidence status; every judgement carries its confidence and the grade of evidence behind it. 243 pages; 362 numbered sources. Coverage: North America; 3 countries (ADM0) and their first-level units (ADM1); 2026-01-01/2026-11-30.\nStatus. Public review preprint; review copy, version 1.0.0-rc. Public review runs January to March 2027; the corrected final version is deposited as a new version of this record. It is not a government assessment, an official warning, a rating, a certification or investment advice.\nAI-use disclosure. AI assistance was used for drafting, consistency checks and page composition. No AI system is recorded as an author or a reviewer.",
+      "authors": [
+        "NXS Reports Editorial Team"
+      ],
+      "doi": "10.5281/zenodo.25638429",
+      "created": "2026-12-25T18:50:55.142738+00:00",
+      "updated": "2026-12-25T19:17:23.438210+00:00",
+      "publication_date": "2026-12-25",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25637116": {
       "id": "25637116",
       "title": "Görsel ve İşitsel Arşiv Materyalinin Nitelenmesinde Yapay Zeka Uygulamaları",
@@ -7925,25 +7940,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24740853": {
-      "id": "24740853",
-      "title": "Bridging Past and Present: AI-Enhanced Augmented Reality Guides for Interactive Historical Inquiry in Museums and Heritage Sites",
-      "description": "This study investigated the effectiveness of an Artificial Intelligence (AI)-enhanced Augmented Reality (AR) guide in promoting interactive historical inquiry, visitor engagement, and historical knowledge acquisition in museums and heritage sites. A mobile-based AR guide was developed to integrate historical storytelling, three-dimensional reconstructions, location-based information, and an AI-powered conversational assistant that enabled visitors to ask questions and explore historical events, artefacts, and cultural contexts. A mixed-methods evaluation involving 120 participants was conducted using pre-test and post-test assessments, structured questionnaires, system interaction records, and semi-structured interviews. Quantitative findings indicated an improvement in historical knowledge scores from 61.8% before the intervention to 84.6% after the intervention. Visitor engagement obtained a mean score of 4.38 out of 5, while perceived usability achieved 4.21 out of 5. Qualitative findings further indicated that interactive visualizations, personalized explanations, and conversational inquiry encouraged visitors to explore historical information more actively. Nevertheless, participants identified concerns regarding AI-generated historical accuracy, internet connectivity, and the availability of multilingual content. The findings suggest that integrating AI and AR can transform conventional museum interpretation into a more interactive, personalized, and inquiry-driven learning experience while supporting the preservation and appreciation of cultural heritage.",
-      "authors": [
-        "Lee Bih Ni"
-      ],
-      "doi": "10.5281/zenodo.24740853",
-      "created": "2026-12-02T07:15:41.397828+00:00",
-      "updated": "2026-12-02T07:15:41.728616+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T18:27:50.838417Z",
-  "feed_updated": "2026-12-25T18:27:50.838417Z",
+  "last_checked": "2026-12-25T19:25:45.257597Z",
+  "feed_updated": "2026-12-25T19:25:45.257597Z",
   "published": true,
   "format_revision": 2
 }
