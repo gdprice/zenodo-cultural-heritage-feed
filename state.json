@@ -1,5 +1,20 @@
 {
   "records": {
+    "25625238": {
+      "id": "25625238",
+      "title": "Mapping Indigenous Knowledge in the Digital Era: A Global Bibliometric and Science Mapping Analysis",
+      "description": "Context: Digital transformation has created new opportunities for preserving and disseminating Indigenous knowledge, while raising concerns about community participation, ethical stewardship and Indigenous data sovereignty. The global structure of this research field remains insufficiently mapped. Aim: This study maps publication growth, influential sources, geographical and collaborative patterns, intellectual structure and emerging directions in research on Indigenous knowledge in the digital era. Approach: A PRISMA-guided bibliometric analysis was conducted on 1,745 English-language Scopus documents (1,662 articles; 83 reviews) published from 1996 to 8 June 2026, the search and export date. Biblioshiny/bibliometrix was used for performance analysis, keyword co-occurrence, trend topics, thematic mapping, bibliographic coupling and Multiple Correspondence Analysis, supplemented by a term-presence analysis of corpus composition. Key Findings: Annual growth was 16.12% (19.58% excluding partial 2026 data), accelerating after 2021. Sustainability was the most influential source, and China led corresponding-author output, largely through intangible cultural heritage research. Intangible cultural heritage, cultural heritage, UNESCO and traditional knowledge formed the intellectual core. Records referring to digital technologies or artificial intelligence rose from 12.1% (1996–2015) to 45.5% (2024–2026), whereas work on Indigenous data sovereignty or governance remained rare (1.4%). Interpretation: The literature is anchored in intangible cultural heritage scholarship and increasingly engages with digital technologies; research on Indigenous authority over digital knowledge remains an emerging strand. Contribution: The study provides a reproducible map of the field and argues that digital preservation should combine innovation with community authority and Indigenous data sovereignty. Findings reflect the Scopus-only, English-language, query-defined corpus.",
+      "authors": [
+        "A V, Ramya"
+      ],
+      "doi": "10.68708/jsrm.v1i2.04",
+      "created": "2026-12-25T08:55:33.211906+00:00",
+      "updated": "2026-12-25T08:55:33.815929+00:00",
+      "publication_date": "2026-12-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25622894": {
       "id": "25622894",
       "title": "The Relationship Between Sustainability Practices and Financial Performance in Public Gaming Companies",
@@ -7946,25 +7961,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24706489": {
-      "id": "24706489",
-      "title": "Coherence-Driven Intelligence, Book III: WaveModules. Source-Native Construction of Intelligent Systems",
-      "description": "Coherence-Driven Intelligence, Book III: WaveModules. Source-Native Construction of Intelligent Systems develops a constructive, source-explicit realization of the Coherence-Driven Intelligence (CDI) framework.\nBook I establishes the mathematical foundations of CDI, and Book II develops the source-to-endpoint bridge connecting finite coherence-memory organization with familiar machine-learning architectures. Book III turns the direction around: rather than beginning with an endpoint architecture and asking what Source structure may underlie it, this volume constructs intelligent computational systems while deliberately retaining selected Source-side organization in explicit, measurable, editable form.\nThe resulting reference architecture is called WaveModules. WaveModules is not presented as a competing species of machine learning or as the definition of CDI. It is a finite computational realization in which presentation, local views, module boundaries, memory responses, closure, target geometry, measurement, collection, replay, editing, growth, pruning, composition, and regulation can remain separately addressable. The architecture is representation-agnostic: wave, spectral, complex, graph, temporal, relational, symbolic, learned, and hybrid realizations may occupy the same computational roles.\nThe volume develops computational Source presentations, registration and invariance, local WaveModule interfaces, explicit memory geometry, closure mechanisms, static response basins, dynamical recovery, memory diagnostics, open-set and ambiguous states, collective memory, memory insertion and removal, replay and preservation, growth and pruning, continual memory, hierarchical and relational memory, associative activity, endogenous cues, finite internal regulation, self-state memory, and self-regulated replay.\nVersion 0.2: Native Formation, Editable Memory, and Continual Development\nThis substantially revised edition brings the mathematical architecture and its computational realization into closer agreement. Chapters 23 and 24 have been reconstructed around direct formation of registered local complex memories operating on native Fourier coordinates with one spatially organized Shared Amplitude field.\nChapter 23 develops a working primary memory collective and examines two alternative secondary realizations: nonlinear phase-native discriminatory memories and independently acquired class-local geometric receivers based on scalar residual cancellation. Formation, observation, evidence collection, and terminal recognition remain distinguishable operations. Selective deregistration, structural pruning, and exact restoration are investigated through the retained memory organization.\nChapter 24 extends the construction into sequential and continual memory. New memory structures are allocated according to confusion measured within an existing collective, while established phase organization is preserved. Adaptive shared amplitude and constant unit amplitude are compared, exposing the distinctions between phase persistence, coefficient persistence, response persistence, and recognition retention. Selective deletion, archival restoration, and fresh reacquisition demonstrate different operations within the lifecycle of acquired memory.\nA new mathematical appendix develops phase-native memory and real-valued wave computation, including prescribed-amplitude memory constraints, real phase storage, complex resultant responses, exact phase projection of complex corrections, and direct angular formation. These constructions provide a mathematical basis for exploring digital, analog, and hybrid realizations without requiring complex coefficients to be retained as independent real and imaginary memory parameters.\nThe experimental program treats recognition as one observable consequence of acquired memory organization rather than its complete description. Acquired phase fields, shared amplitude distributions, complex response populations, local geometric relationships, and the consequences of structural intervention are made available for examination.\nComputational Reference Implementation and Reproducibility\nThe accompanying computational distribution includes reusable WaveModules software, chapter-specific reference implementations, experiment configurations, mathematical tests, acquired memory states, numerical response records, verification procedures, and figure-generation resources.\nFor convenient access, the distribution is supplied in two complementary archives:\n\n\nSource package: executable reference software, configurations, tests, documentation, figures, and selected acquired memory structures.\n\n\nEvidence package: larger numerical response banks, projection records, and supporting experimental archives.\n\n\nTogether, these archives reconstruct the corrected computational reference distribution. The accompanying README describes installation, archive integrity verification, evidence replay, and reproduction.\nVersion 0.2 supersedes the earlier MNIST realization and its associated computational evidence. The revised MNIST recognition measurements use an internal partition of the training dataset rather than the official independent test set. The sequential geometric receiver requires historical fitting data for reclosure. Physical realizability is discussed mathematically, but no measured hardware energy or throughput advantage is claimed.\nThis release is a Working Reference Text, Version 0.2, and has not undergone external editorial or peer review.\nCGI Internal ID: CGI-BKS-0007",
-      "authors": [
-        "Petersen, Barry L."
-      ],
-      "doi": "10.5281/zenodo.24706489",
-      "created": "2026-12-01T05:14:30.307182+00:00",
-      "updated": "2026-12-01T05:14:30.744193+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T08:28:32.857175Z",
-  "feed_updated": "2026-12-25T07:26:51.134572Z",
+  "last_checked": "2026-12-25T09:27:19.998878Z",
+  "feed_updated": "2026-12-25T09:27:19.998878Z",
   "published": true,
   "format_revision": 2
 }
