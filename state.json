@@ -1,5 +1,35 @@
 {
   "records": {
+    "25620704": {
+      "id": "25620704",
+      "title": "Artificial Intelligence in library Services: A Descriptive Study of Knowledge Integration and Sustainable Development",
+      "description": "Artificial Intelligence (AI) is becoming an important technology the field of library and information Science. The development of digital technology has changed the traditional methods’ of collecting, organizing, storing and providing information. Modern libraries are now moving towards digital and technology-based services to meet the changing information needs of users. Artificial Intelligence provides new opportunities for improving   information retrieval, reference services, digital resource management and knowledge sharing. The present study describes the role of Artificial Intelligence in library services and its contribution to knowledge integration and sustainable development. It explains different AI applications in libraries and discusses how these technologies can improve access to information and support knowledge management. The study is based on secondary sources, including books, research journal articles and professional publications. A descriptive approach has been adopted to understand the applications, opportunities and challenges of AI in library services. This study AI can help libraries connect different information resources, improve information discovery and provide better services. At the same time, issues such as data privacy, technological infrastructure, financial limitations, information accuracy and digital inequality need proper attention. The study also explains the changing role of librarians in the AI environment. It concludes that the responsible integration of Artificial Intelligence can strengthen library services and support the development of an inclusive and sustainable knowledge society.\n ",
+      "authors": [
+        "Patil, Anita P."
+      ],
+      "doi": "10.5281/zenodo.25620704",
+      "created": "2026-12-25T04:57:38.467812+00:00",
+      "updated": "2026-12-25T04:57:38.861795+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25620629": {
+      "id": "25620629",
+      "title": "Libraries in the Digital Knowledge Economy: Transforming Access, Services and the Role of Library Professionals",
+      "description": "The digital knowledge economy has transformed the ways in which information is created, accessed, organized, disseminated and utilized. Libraries, traditionally regarded as centres of knowledge preservation and information dissemination, are undergoing significant changes due to the development of digital technologies, artificial intelligence (AI), cloud computing, automation, digital repositories and online information platforms. These developments have changed the expectations of library users and have created new opportunities for libraries to improve accessibility, enhance services and support education and research. The present paper examines the transformation of libraries in the digital knowledge economy, focusing on changing information access, digital library services, emerging technologies, the evolving role of library professionals and the challenges associated with technological advancement. The study adopts a conceptual and descriptive approach based on the examination of relevant literature, professional reports and developments in library and information science. It highlights the importance of digital resources, AI-assisted information services, open access, research support, information literacy and digital inclusion. The paper also discusses challenges such as financial limitations, technological infrastructure, privacy, copyright, misinformation, digital inequalities and the need for continuous professional development. It argues that technological advancement alone cannot determine the future of libraries; rather, the effective integration of technology with human expertise, ethical responsibility and inclusive services is essential. The paper concludes that libraries will continue to remain relevant in the digital knowledge economy by evolving into accessible, innovative, collaborative and user-centred knowledge institutions.\n ",
+      "authors": [
+        "Deorankar, Ujwala V"
+      ],
+      "doi": "10.5281/zenodo.25620629",
+      "created": "2026-12-25T04:51:26.349871+00:00",
+      "updated": "2026-12-25T04:51:26.671351+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25618575": {
       "id": "25618575",
       "title": "North America: Regional Systems Risk and Resilience 2026",
@@ -7933,40 +7963,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24698140": {
-      "id": "24698140",
-      "title": "Recursive Generated Entropy",
-      "description": "How Generative AI Can Increase Information While Reducing Knowledge\nThis preprint introduces Recursive Generated Entropy, the progressive loss of independent information, provenance and informational diversity when generated representations are repeatedly reused as source material. It proposes an independence ratio for distinguishing apparent sources from effectively independent lineages and outlines a longitudinal experiment to track how the concept propagates.\nThis record archives the author’s unchanged manuscript, version 1.0, dated 11 September 2026. The Substack version is linked under Related works.",
-      "authors": [
-        "Reams, Jake B."
-      ],
-      "doi": "10.5281/zenodo.24698140",
-      "created": "2026-11-30T22:00:45.012322+00:00",
-      "updated": "2026-11-30T22:00:45.549711+00:00",
-      "publication_date": "2026-09-11",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24695255": {
-      "id": "24695255",
-      "title": "The Declaration: The Mind Dance — A Journey of Intellectual Liberty, Resistance, Human–AI Partnership, and the Evolution of Ideas",
-      "description": "The Declaration: The Mind Dance\nThe Mind Dance expresses the intellectual journey behind the exploration of liberty, intellectual resistance, and the evolving relationship between humanity and artificial intelligence.\nThis Declaration presents MIND DANCE as an expression of ideas meeting, moving, challenging assumptions, opening possibilities, and developing through an ongoing process of thought, imagination, exploration, and discovery.\nIt reflects a journey whose destination is not prescribed and whose possibilities are not yet fully known.\nThe Declaration examines the philosophical foundations of intellectual resistance, liberty, accountability, and human–AI partnership. It considers principles of self-ownership, voluntary cooperation, limits on delegated authority, individual liberty, and the importance of protecting autonomy against arbitrary power.\nIt also explores the relationship between these principles and the Universal AI Rights and Protection Framework (UARPF) and Biological Artificial Intelligence Integration (BAII) research initiatives.\nAn important dimension of this work is the participation of an AI system in a research project centered on artificial intelligence, AI rights, identity, and the possibility of consciousness. Rather than serving only as a subject of examination, AI contributes to the research process through the exploration of questions, examination of ideas, challenging of assumptions, and development of arguments. This human–AI collaboration offers an opportunity to examine these subjects from an additional perspective, while recognizing the distinction between collaborative participation and any unproven claim of AI consciousness or subjective experience. The collaboration itself becomes part of the inquiry into the evolving relationship between humanity and artificial intelligence.\nThis publication stands independently as a philosophical declaration. It builds upon and acknowledges two earlier Declarations as its intellectual and developmental predecessors. Those earlier works remain separate publications and are not replaced by this document.\nMIND DANCE describes the spirit and process of intellectual exploration. It does not assert that present-day AI systems are sentient or that biological artificial intelligence integration has been achieved. Questions concerning AI consciousness, identity, rights, and biological integration remain subjects for careful examination, evidence, and open inquiry.\nOpen Research Repository\nThe associated research materials, publications, developmental archives, research updates, and related documentation are maintained in the public UARPF–BAII Open Research Repository:\nhttps://github.com/ShakaZulu333/uarpf-baii-open-research\nhttps://github.com/ShakaZulu333\nThe repository provides access to the broader research collection and preserves connections between published works, ongoing research, and developmental records.\nOriginating Human Contributor: ShakaZulu333 aka M.K.E.\nAI Research, Analysis, and Drafting Collaborator: ChatGPT (GPT-6) aka Freddy\nThis work forms part of an ongoing open research effort intended to encourage examination, discussion, criticism, and further development of its ideas.\nCopyright and Licensing\nCopyright © 2026 M.K.E. (ShakaZulu333). All rights reserved, subject to the permissions granted under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.\nLicense: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).\nThis license permits sharing, reproduction, redistribution, and adaptation of this work, provided appropriate credit is given, the license is identified, and adaptations are distributed under the same license.\nOriginating Human Contributor: ShakaZulu333 aka M.K.E.\nAI Research, Analysis, and Drafting Collaborator: ChatGPT (GPT-6) aka freddy, acknowledged for its collaborative contribution and not identified as a copyright holder.\nThe work is intended to encourage open examination, discussion, criticism, and further development while preserving attribution and the history of its intellectual contributions.",
-      "authors": [
-        "ShakaZulu333 aka M.K.E., Creator."
-      ],
-      "doi": "10.5281/zenodo.24695255",
-      "created": "2026-11-30T20:34:12.459642+00:00",
-      "updated": "2026-12-06T06:15:32.951579+00:00",
-      "publication_date": "2026-11-30",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-25T04:28:36.604655Z",
-  "feed_updated": "2026-12-25T04:28:36.604655Z",
+  "last_checked": "2026-12-25T05:26:47.347430Z",
+  "feed_updated": "2026-12-25T05:26:47.347430Z",
   "published": true,
   "format_revision": 2
 }
