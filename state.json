@@ -1,5 +1,20 @@
 {
   "records": {
+    "25645748": {
+      "id": "25645748",
+      "title": "Digital Preservation and Archiving in Library and Information Science (LIS): Frameworks, Technological Paradigms, and Strategic Governance",
+      "description": "The rapid proliferation of born-digital scholarship, digitized cultural heritage, and institutional research data has transformed the foundational mandate of Library and Information Science (LIS). Unlike physical artifacts that deteriorate gradually and often remain legible despite partial degradation, digital objects are acutely vulnerable to bit rot, media decay, file format obsolescence, and institutional neglect. This research paper examines the theoretical architecture, technical metho dologies, metadatastandards, and governance frameworks underpinning digital preservation and archiving in contemporary LIS environments. Anchored in the Open Archival Information System (OAIS) reference model (ISO 14721), the study analyzes how libraries transition from passive custodianship to active digital stewardship across the information lifecycle. Key technical strategies— including bit-level integrity verification through cryptographic checksums, format normalization and migration, system emulation, and distributed storage models such as LOCKSS and CLOCKSS—are evaluated alongside preservation metadata schemas like PREMIS and METS. Furthermore, thepaper explores emerging technological paradigms reshaping archival  workflows, including artificial intelligence for automated metadata enrichment, transformer-based handwritten text recognition, linked open data, and ultra-durable storage media. Special attention is devoted to the Indian academic and cultural heritage landscape, highlighting national initiatives such as Shodhganga, the National Digital Library of India (NDLI), and the National Mission for Manuscripts. Finally, the studyaddresses economic, legal, environmental, and ethical challenges, offering  strategic recommendations for sustainable policy formulation, LIS curriculum modernization, and trustworthy digital repository certification.",
+      "authors": [
+        "Tripathi, Shaily"
+      ],
+      "doi": "10.5281/zenodo.25645748",
+      "created": "2026-12-26T02:59:48.350238+00:00",
+      "updated": "2026-12-26T02:59:48.699148+00:00",
+      "publication_date": "2026-12-20",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25645100": {
       "id": "25645100",
       "title": "Algorithmic Curation and the Enduring Librarian: Using LLMs to Curate Indigenous Science Collections",
@@ -7901,26 +7916,10 @@
       "rules": [
         "Responsible AI policy and practice"
       ]
-    },
-    "24745229": {
-      "id": "24745229",
-      "title": "Research in Library and Information Science: Trends, Themes and Emerging Directions: A Literature Review",
-      "description": "Library and Information Science (LIS) has changed a lot in the last two decades. It once focused on collections and cataloguing. Today it also covers data, scholarly publishing, information behaviour and artificial intelligence. This review looks at recent studies that map LIS research. It asks how the field has grown, which topics keep coming back, and which new ones are rising. Academic libraries, information literacy, bibliometrics and LIS education form the core. Research from the Global South is growing, but collaboration is still weak. The newest work focuses on generative AI, research data management, open science and open access. Most of the evidence comes from bibliometric studies. Few empirical studies on AI in libraries exist.",
-      "authors": [
-        "Patil, Rupali Nivasrao",
-        "Khaparde, V. S."
-      ],
-      "doi": "10.5281/zenodo.24745229",
-      "created": "2026-12-02T10:17:55.595404+00:00",
-      "updated": "2026-12-02T10:29:30.240962+00:00",
-      "publication_date": "2026-10-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T02:28:06.295377Z",
-  "feed_updated": "2026-12-26T02:28:06.295377Z",
+  "last_checked": "2026-12-26T03:27:16.018615Z",
+  "feed_updated": "2026-12-26T03:27:16.018615Z",
   "published": true,
   "format_revision": 2
 }
