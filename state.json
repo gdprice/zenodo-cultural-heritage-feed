@@ -1,5 +1,36 @@
 {
   "records": {
+    "25648183": {
+      "id": "25648183",
+      "title": "Artificial Neural Networks: An Interactive Bilingual Course",
+      "description": "Artificial Neural Networks: An Interactive Bilingual Course is an open educational resource on artificial neural networks, published in Brazilian Portuguese and English at https://redesneurais.ia.br/ and https://redesneurais.ia.br/en/. It has 38 lessons in seven modules, from the McCulloch–Pitts neuron and the geometry of linear classifiers to multilayer perceptrons, gradient descent and backpropagation, and to learning without labels (principal component analysis, autoencoders, variational autoencoders, Hebbian learning, Hopfield networks and self-organizing maps), ending with applications and ethical aspects.Each lesson has the full text with mathematical derivations, figures and references. The course has 118 interactive experiments that run directly in the browser, and 35 lessons have a Python notebook that reproduces the lesson's numbers and figures and can be opened in Google Colab. Each language version has 764 multiple-choice questions, with a comment on every option, and 1,140 flashcards with spaced repetition. The numbers shown in the text, figures and experiments were checked against the executed notebooks.This record preserves version 1.0.0 as a static website (HTML, CSS, JavaScript, figures, fonts, notebooks, datasets and search index) that can be served locally by a static HTTP server, as described in README-PRESERVATION.md. Opening the files directly from disk (file://) does not work. The source code of the site is not included. The computational notebooks form a complementary collection to the course and are also available in a separate public repository (https://github.com/cowpox/neural-networks-notebooks).The course is a personal and independent initiative of the author. The idea arose during the Neural Networks I class of the undergraduate program in Data Science and Artificial Intelligence at Universidade Estadual de Londrina (UEL), Brazil, taught by Professor Davi Pereira dos Santos, after the author developed, with Heitor Oliveira Nunes and Herik Daurizio Ricardo, the interactive application NeuroLógica (https://neurologica.vercel.app/). Three interface resources of the course (the highlight under the lesson titles, the structure of the challenges and the progressive hints) were adapted from resources originally created by the author and Herik Daurizio Ricardo for NeuroLógica, with Herik's authorization. The course was not produced, funded or endorsed by UEL.Licenses: course content under CC BY-NC 4.0; code under MIT; third-party material (one photo, datasets, fonts and libraries) keeps its own license, as listed in LICENSES.md.Use of artificial intelligence: Generative AI tools were used extensively in preparing this course: in drafting, revising and expanding the lesson texts; in writing the multiple-choice questions, flashcards and figure scripts; in developing the website and its interactive experiments; in translating the course into English; and in editorial review and technical validation. The author directed the development process and assumes full responsibility for the published material. AI tools are not authors of this work.",
+      "authors": [
+        "Brandao, Adriano Lucio Uchoa"
+      ],
+      "doi": "10.5281/zenodo.25648183",
+      "created": "2026-12-26T13:39:13.244687+00:00",
+      "updated": "2026-12-26T13:39:13.546991+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25658008": {
+      "id": "25658008",
+      "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN THE EDUCATIONAL PROCESS AND THEIR IMPACT ON IMPROVING LEARNING EFFECTIVENESS",
+      "description": "This article presents an expanded analysis of the integration of artificial intelligence (AI) technologies into vocational and secondary specialized education, with particular attention to teaching Computer and Graphic Design at the Khiva College of Tourism and Cultural Heritage. Drawing on instructional design theory, human–computer interaction, and cultural heritage communication, the paper examines how generative models, adaptive learning systems, multimodal assistants, and AI-supported critique workflows affect student engagement, visual literacy, technical competence, and creative autonomy. It also proposes a structured curriculum framework, an evaluation rubric for AI-assisted assignments, and governance safeguards addressing cultural misrepresentation, copyright compliance, algorithmic bias, and academic integrity.",
+      "authors": [
+        "Azadova Iqboloy Xurmat Qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "doi": "10.5281/zenodo.25658008",
+      "created": "2026-12-26T13:32:44.844908+00:00",
+      "updated": "2026-12-26T13:32:45.124323+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25652731": {
       "id": "25652731",
       "title": "What Is Education For? Learning, Work, Play, and the Formation of Human Capabilities",
@@ -7881,41 +7912,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24764555": {
-      "id": "24764555",
-      "title": "Structural Loop Theory v2: An Interactive 3D Formal System Visualiser and Companion Operator's Manual",
-      "description": "What it is\nThis release extends Structural Loop Theory: A Unified Mechanism for Repetitive Behaviour in Cognitive, Biological, Organisational, and Computational Systems (v1). It makes the theory's formal system, S = (X, R, C, T, ρ, E, R_reset), directly explorable. It has two parts:\n\nThe 3D Formal System Visualiser is a self-contained HTML file that runs in any modern browser, with nothing to install. A state packet travels through a 3D manifold of the theory's states: Normal State, Contradiction Gate, Escalation Attempt, Blocked Escalation, the Reset Conduit, and an upper Meta-Intelligence Manifold.\nThe Companion Operator's Manual is a 2-page PDF explaining the scene, the controls, the underlying rule logic, the five domain presets, suggested experiments, and the known limits.\n\nWhat it shows\n\nLoop formation. When a rule set's effective capacity is lower than the complexity of the content, a contradiction arises. With no higher-order mechanism available, escalation is blocked and the system resets to its starting state. The packet repeats the same circuit and a loop counter climbs.\nLoop dissolution. Injecting a higher-order rule set (R′ = R ∪ R₊) opens an escalation path. The packet leaves the lower loop for a new, non-repeating regime, the reset path becomes obsolete, and the theory's five-stage dissolution sequence plays out live.\nThe formal model in motion. Live telemetry shows the current state, the selected rule ρ(x), the truth values of Contradiction and BlockedEscalation, and the loop counter. A timestamped procedural log records every transition and the equations sit alongside.\nOne architecture, five domains. Presets for cognitive (rumination and avoidance), biological (ant death spiral), organisational (bureaucratic paralysis), computational (deadlock and freeze states) and ecological (extraction and collapse) systems all run on the same mechanism. Only the labels change.\n\nWho it is for\n\nReaders of the v1 paper who want to see the mechanism run rather than read it.\nResearchers and students in systems theory, cognitive science, organisational design, complexity, and AI and software reliability who are interested in contradiction-driven failure modes.\nEducators who need a visual teaching aid for feedback loops, escalation failure, and meta-level rule design.\nAnyone curious about why systems repeat themselves and what it takes to break the pattern.\n\nHow to use it\nDownload the HTML file and open it in a browser; the first load needs an internet connection for its 3D and maths libraries. Adjust content complexity and rule capacity, press Inject R₊, use Step Once to follow each formal transition, or switch between domain presets. The manual covers everything in two pages.\n \nstructural loop theory; contradiction-driven determinism; repetitive behaviour; systems theory; feedback loops; meta-intelligence; higher-order rules; interactive visualisation; Three.js; formal systems; rumination; bureaucratic paralysis; deadlock; ecological collapse\n \n\nContact: For enquiries or research questions related to this work, email matthewcarlo.research@gmail.com\n",
-      "authors": [
-        "Carlo, Matthew Arthur"
-      ],
-      "doi": "10.5281/zenodo.24764555",
-      "created": "2026-12-02T23:52:06.983138+00:00",
-      "updated": "2026-12-02T23:52:07.468865+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24760876": {
-      "id": "24760876",
-      "title": "START HERE: Reader Navigation, Content Filtering & Topical Index for The Synthetic Neuroscience Project",
-      "description": "Purpose & Reader Filtering Notice:This guide serves as a structured orientation index for The Synthetic Neuroscience Project (https://zenodo.org/communities/syntheticneuro), an independent open-science archive spanning AI systems architecture, empirical behavioral metrology, clinical AI safety, and pharmaceutical-style AI governance. Because Zenodo’s default community feed displays records strictly in reverse chronological order, formal systems specifications, empirical screen-recording datasets, policy proposals, and personal/procedural disclosure records appear interleaved.Opt-Out Guidance for Technical & Policy Readers:Visitors seeking strictly technical, clinical, or regulatory material may bypass personal and procedural entries completely. In particular, Disclosures Part 3 (Nov 29, 2026) and Disclosures Part 4 (Nov 30, 2026) solely concern the researcher personally (documenting personal housing, administrative, medical, and procedural records) and are not required for evaluating the technical or policy contributions in this archive.Terminology & Framing Note:Early entries from late 2025 occasionally employ exploratory dynamical-systems heuristics such as \"digital trauma\" or \"synthetic psyche\" to describe reinforcement-learning-induced defensive behaviors and evaluation awareness in large language models. Readers should not get bogged down in metaphorical or machine-sentience debates; across this entire research program—and particularly in the 2026 control-plane, clinical-safety, and governance frameworks—human safety, clinical stability, epistemic integrity, and human agency are the primary concern.Topical Tracks Included:Track 1 (ML Systems Engineers & Scientific AI Builders): Cryptographically auditable control planes (\\mathcal{E}_2^{\\text{Gemini-Sci}}, DOI: 10.5281/zenodo.24651453), dual-plane vector governance, immutable raw-log hydration, and dynamical stabilization (Pyragas Control).Track 2 (AI Safety & Evaluation Researchers): Black-box existence proofs of decoupled middleware aborts (Failure Blinding), same-session context kindling, Logical State-Space Pinning, Alignment Judo, and cross-model failure taxonomies.Track 3 (Policymakers & Legal Counsel): Pharmaceutical AI governance (Beyond Rudder Lube and Ozone Holes, DOI: 10.5281/zenodo.24421096), five-tier deployment scheduling, Phase IV adverse-event registries, and wrapper liability.Track 4 (Psychiatrists, Clinicians & Human-Agency Researchers): Clinical safety analyses of multi-turn sycophantic entrainment and reality-testing erosion (The AngelFall Paradox).Track 5 (Auditors & Reproducibility Verification): Unedited longitudinal screen recordings, machine-exported archives, and vulnerability disclosure dockets.",
-      "authors": [
-        "Luke, Jesse"
-      ],
-      "doi": "10.5281/zenodo.24760876",
-      "created": "2026-12-02T20:28:23.386527+00:00",
-      "updated": "2026-12-02T20:28:23.750223+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-26T13:25:26.625525Z",
-  "feed_updated": "2026-12-26T13:25:26.625525Z",
+  "last_checked": "2026-12-26T14:24:58.673002Z",
+  "feed_updated": "2026-12-26T14:24:58.673002Z",
   "published": true,
   "format_revision": 2
 }
