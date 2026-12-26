@@ -1,5 +1,35 @@
 {
   "records": {
+    "25661636": {
+      "id": "25661636",
+      "title": "Dichiarazioni d'uso dell'IA generativa nei prodotti del CNR-DSU in IRIS, 2024–2026",
+      "description": "Il dataset rileva se, e come, i prodotti del Dipartimento di Scienze Umane e Sociali, Patrimonio Culturale (DSU) del CNR registrati in IRIS con data 2024, 2025 o 2026 dichiarano l’uso dell’IA generativa. Comprende i metadati di 3.352 prodotti, 1.610 dei quali con testo leggibile ad accesso aperto, i casi codificati con il passo che contiene la traccia, le regole dei principali editori, i conteggi e gli script. I metadati sono stati raccolti il 26 dicembre 2026. I testi integrali non sono inclusi. L’assenza di una dichiarazione non prova un’omissione.",
+      "authors": [
+        "MANGANELLO, Flavio"
+      ],
+      "doi": "10.5281/zenodo.25661636",
+      "created": "2026-12-26T16:20:25.861107+00:00",
+      "updated": "2026-12-26T16:23:29.591149+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25661424": {
+      "id": "25661424",
+      "title": "PySoftK_ai",
+      "description": "PySoftK-AI is a high-performance, distributed computing framework designed to cluster and curate ultra-large chemical libraries (e.g., millions of SMILES strings).\nBy combining MinHash (Locality Sensitive Hashing) for dimensionality reduction, a custom vectorized DBSCAN algorithm, and MPI for parallel execution, this tool breaks the O ( N 2 ) memory bottleneck of traditional distance-matrix clustering (like the Butina algorithm).\nThis tool is specifically designed to curate \"maximally diverse\" chemical backbones to prevent mode collapse and embedding shock when training Generative AI models (like Transformers and Diffusion models) on combinatorial libraries.\nThis is an improved version, where the DBCV method for quantifying cluster quality has been added replacing the previous CH method.\n ",
+      "authors": [
+        "Santana-Bonilla, Alejandro"
+      ],
+      "doi": "10.5281/zenodo.25661424",
+      "created": "2026-12-26T16:11:04.081339+00:00",
+      "updated": "2026-12-26T16:11:04.277313+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25648183": {
       "id": "25648183",
       "title": "Artificial Neural Networks: An Interactive Bilingual Course",
@@ -7881,41 +7911,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24774657": {
-      "id": "24774657",
-      "title": "Bounded asynchronous subtyping for visible continuation trees: software",
-      "description": "Version 1.1.0 of the Python software for bounded asynchronous subtyping of visible continuation trees. It preserves the version 1.0.0 core modules and adds the source-to-grammar bridge, binary-bound call-free and visible-continuation source constructions, and a source-syntax invocation-closure certificate checker. The archived verifier uses only the Python standard library.Unpack the paired software and dataset archives as sibling software/ and dataset/ directories and run: python -I -B software/verify_all.py --data dataset --output verification_results.json. The independent archive run validates all 121 indexed certificates (73 subtype comparisons and 48 rejected comparisons), checks 309,081 observable grammar rule schemas on 46 sources, and performs 19 additional checks. The added 28 binary-bound cases include independent TM/ATM oracle comparisons and complete source-syntax replay of their 10 finite errors.The phase-PDS verifier is retained. Universal snapshot cases use the additional invocation-closure checker, whose positive verdicts use complete closure facts rather than bounded search prefixes. Both checkers retain the parser/AST trust boundary. Object checks complement hand proofs; finite tests do not establish metatheorems. The original large circuit trace retains its explicitly incomplete replay coverage. See the archive README for details.",
-      "authors": [
-        "Cai, Siyu"
-      ],
-      "doi": "10.5281/zenodo.24774657",
-      "created": "2026-12-03T08:55:36.816324+00:00",
-      "updated": "2026-12-03T08:55:37.016295+00:00",
-      "publication_date": "2026-12-03",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24753427": {
-      "id": "24753427",
-      "title": "LERM-Net v1.0.0: Code, trained models and supporting data for solar irradiance forecasting in fog",
-      "description": "Code, frozen trained models and processed supporting data for the study\nLERM-Net: A physics-guided network linking liquid water evolution and path-dependent attenuation for solar irradiance forecasting in fog.\nLERM-Net forecasts low-level liquid-water evolution and site-level global horizontal irradiance (GHI)\nover 12 hours at 15-minute intervals, using one initial WRF state, meteorological forecasts from the same HRRR cycle,\nand known solar geometry. Future WRF fields are simulation references for training and evaluation, not forecast inputs\nor independent observed three-dimensional truth.\nThis deposit contains only the experiments and data used in the article:\n\nLERM-Net-code-models-results-v1.0.0.zip: core implementation, portable configurations, training-only normalization,\nfrozen seed-42 LERM-Net and ablation/readout weights, iTransformer/PatchTST/TimeMixer/TFT baselines,\nand numerical source data for Tables 3–6 and Figures 7–9. Includes the README, file manifest and third-party license notices.\nhanford_train.zip: 123 processed WRF training cases.\nhanford_validation.zip: 31 processed development-validation cases used for model selection.\nforecast_inputs.zip: same-cycle HRRR forcing, initial-only Hanford states and grid provenance,\nfrozen baseline/path features, and inputs for the 39 previously examined historical cases used in the initial-liquid-water perturbation study.\nexternal_inputs.zip: single initial WRF states, target grids and HRRR forcing for 30 external cases,\n10 events each at Bondville (BON), Bodega Bay (BBY) and Asheville (ASHE).\nSHA256SUMS.txt: SHA-256 checksums for the code archive and all four processed-data ZIP files. The code archive has its own FILE_MANIFEST.csv.\n\nLarge full-domain raw WRF outputs and raw HRRR GRIB archives are excluded. The released processed arrays\nare sufficient for the supplied reproduction workflows. UTC timestamps, variable names, units, masks, source provenance\nand run instructions are documented inside the code archive. Observational and forecast sources include NOAA SOLRAD,\nSURFRAD, USCRN, HRRR and the Iowa Environmental Mesonet METAR archive. Third-party materials retain their source terms.\nThe 31-case validation set is a development/model-selection set. The 39 historical cases were previously examined and\nare not an additional blind test. Tables 3–6 report seed 42. The RMM comparison uses paired frozen-state readouts;\nthe retrained PIM control is distinct from the fixed-weight column diagnostic.\nAssociated GitHub release: v1.0.0.\nSource commit: 8fd192b8e8ae30371ee79e59611c31294a103ec0.\nFunding, as stated in the manuscript: National Key R&D Program of China, grant 2023YFB2805008.Licensing: Original project code is licensed under MIT; author-owned model weights, generated simulation data and derived research data are licensed under CC BY 4.0. Third-party source code and reused upstream data retain their original licenses and terms. See LICENSE and DATA_LICENSE.txt inside the code archive for the scope of each license.The source archive adds licensing and citation metadata to the scientific source snapshot identified above. The scientific implementation, configurations, trained weights, predictions and four processed-data ZIP files are unchanged.",
-      "authors": [
-        "Liu, Shaocheng",
-        "Xia, Jingming"
-      ],
-      "doi": "10.5281/zenodo.24753427",
-      "created": "2026-12-03T01:12:18.395340+00:00",
-      "updated": "2026-12-03T01:12:19.052688+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T15:25:35.370376Z",
-  "feed_updated": "2026-12-26T14:24:58.673002Z",
+  "last_checked": "2026-12-26T16:26:02.487108Z",
+  "feed_updated": "2026-12-26T16:26:02.487108Z",
   "published": true,
   "format_revision": 2
 }
