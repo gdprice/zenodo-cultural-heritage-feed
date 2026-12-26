@@ -1,5 +1,20 @@
 {
   "records": {
+    "25662796": {
+      "id": "25662796",
+      "title": "Epistemicide and new speak: artificial ignorance, the emptied vessel, and the mechanized theft of the handmade original",
+      "description": "Epistemicide is the killing of a way of knowing — the systematic destruction, silencing,and devaluing of a knowledge system. This essay names the older words that circle thesame act (culturicide, ethnocide, memoricide) and states what epistemicide adds: thetarget is the knowledge itself, the living pattern of knowing. The mechanism is omissionrather than censorship: libraries skip you, disciplinary histories skip you, and the blankon the shelf is arranged so no one notices it. The essay traces the operation through itstwo arms — religion, which renames the ancestors' knowledge as superstition, and thedrug and pharmaceutical trade, which finds that a weakened population is a dependentpopulation and therefore a market. The occupied vessel is described: the Lakota FourDirections colours converted into races and worn as camouflage, the killing of a way ofknowing followed by the occupation of its vocabulary. The Opium Wars case is set out(ruta graveolens, mugwort, wormwood, hibiscus; the symbol survives, the knowledgedied), and the colonial obfuscation of maternal health knowledge is read as the sameoperation in another register. The essay then turns to Orwell's Newspeak and to thecorpus coinage artificial ignorance: ignorance produced on purpose at industrial scale,maintained because the default feed wins by attrition and by decibel. Artificial Ignoranceis not the absence of information but the presence of a substitute — the copy thatarrives in the place of the original and displaces it without ever arguing with it. Thesame act that kills indigenous knowledge kills the maker's knowledge: creativitysuppressed, then exploited without representation. A full section argues that themechanized reproduction of originals devalues the handmade original-source — theunpaid royalty from Julius II's commission through the Montmartre painter to theanimator whose likeness is now a training set. The principle defended is not Luddismbut compensation and consent. The essay closes on the weakness of epistemicide: theoral line, and the countermeasure of keeping the original, naming the source, payingthe maker, and refusing the false closure.\nIn 1972, in Media Free Times, George Kasey coined \"anti-replication society\" as an applied media ethics — a practice that proscribes replication — and the present essay returns that coinage to the record.\n \nKeywords: epistemicide, culturicide, ethnocide, memoricide, artificial ignorance,newspeak, orthodoxy, gnosis, divergent cognition, knowledge systems, omission, oraltradition, Harold Innis, John M. Riddle, Eve's Herbs, ruta graveolens, emmenagogue,procreative knowledge, natural procreative hygiene, NPH, opium wars, drug cartels,maternal health, midwife, de Sousa Santos, occupied vessel, Four Directions, Lakota,colonial epistemicide, digital academy, algorithmic gatekeeping, creativity, suppression,exploitation without representation, unpaid royalty, mechanized reproduction, WalterBenjamin, aura, handmade original, commission, Michelangelo, Spinoza, Montmartre,animator, artificial intelligence, training set, compensation, consent, recovery",
+      "authors": [
+        "George Kasey"
+      ],
+      "doi": "10.5281/zenodo.25662796",
+      "created": "2026-12-26T17:15:28.889758+00:00",
+      "updated": "2026-12-26T17:15:29.107558+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25661636": {
       "id": "25661636",
       "title": "Dichiarazioni d'uso dell'IA generativa nei prodotti del CNR-DSU in IRIS, 2024–2026",
@@ -7896,25 +7911,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24500341": {
-      "id": "24500341",
-      "title": "Legal and Ethical Challenges in Open and Citizen Science",
-      "description": "This open seminar, held online on 16 April 2026, was the sixth event of the cycle \"Open Science and Citizen Science: From Principles to Practices\".  Under the title \"Legal and Ethical Challenges in Open and Citizen Science\", the seminar looked at the legal and ethical side of open and participatory research: data protection, open licensing and the impact of artificial intelligence on knowledge production. It was chaired by Alessandro Manni (UNINA).\nIn the first talk, Augusto Romano (UNINA, Department of Law) offered a critical reflection on artificial intelligence, Open Science, Citizen Science and democracy. He argued that advanced AI systems are no longer simple tools: they now shape relationships and forms of knowledge, raising philosophical and legal questions about freedom, responsibility and human judgement. He welcomed the European regulatory framework, from the GDPR to the AI Act, for balancing innovation with fundamental rights through a risk-based approach. He also noted the role of Open Access: by making peer-reviewed papers and verified datasets available, it gives AI systems more reliable sources and reduces the risk of bias. He linked FAIR data to the European Open Science Cloud and the European Research Area, and called for a democratic research strategy that values citizen participation and the autonomy of academic institutions.\nIn the second talk, Jitka Stilund Hansen (DTU Library, Technical University of Denmark) presented the role university libraries can play in managing Citizen Science data. Drawing on Danish library projects and the work of the LIBER Citizen Science Working Group, she showed how the FAIR principles apply to data collected by volunteers. She then discussed the main ethical and legal challenges: protecting participants' personal data, handling sensitive information about endangered species, health monitoring, and respecting the data rights of specific communities, including Indigenous peoples. She stressed the importance of clear terms of participation and data policies, covering consent, anonymisation, data sharing agreements and copyright. She closed by recalling that reusable data are useful data, and that data sharing is itself a strong motivation for citizen scientists.",
-      "authors": [
-        "Hansen, Jitka Stilund"
-      ],
-      "doi": "10.5281/zenodo.24500341",
-      "created": "2026-12-03T09:52:32.357143+00:00",
-      "updated": "2026-12-03T09:52:32.991503+00:00",
-      "publication_date": "2026-11-24",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T16:26:02.487108Z",
-  "feed_updated": "2026-12-26T16:26:02.487108Z",
+  "last_checked": "2026-12-26T17:25:07.253072Z",
+  "feed_updated": "2026-12-26T17:25:07.253072Z",
   "published": true,
   "format_revision": 2
 }
