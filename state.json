@@ -1,5 +1,50 @@
 {
   "records": {
+    "25652218": {
+      "id": "25652218",
+      "title": "Libraint: A Conceptual Framework for AI-Driven Transformation of Academic Libraries in India",
+      "description": "Artificial Intelligence (AI) is transforming academic libraries by enabling intelligent information retrieval, virtual reference services, recommendation systems, automated cataloguing, research support, and predictive analytics. However, successful adoption of AI requires more than technological availability. It depends on professional competencies, Institutional readiness, technological infrastructure, financial resources, ethical governance and user awareness. Without considering all these aspects collectively, the effective and sustainable implementation of AI in academic libraries may be limited.\nThis paper presents a framework titled ‘LIBRAINT’ (Library + Artificial Intelligence + Intelligent Transformation). This framework is designed to guide libraries in India toward a smart, responsible and sustainable adoption of AI. The LIBRAINT model was developed based on the findings and recommendations derived from the author’s research. That study examined how AI's being adopted in library services at 23 Indian Institutes of Technology (IITs) across India, involved 94 library professionals and 412 library users.\nThe LIBRAINT framework consists of five interconnected components: Learn, Integrate, Build, Reflect and Advance. Each component focuses on a specific area. \"Learn\" means helping library professionals develop AI skills. \"Integrate\" is about planning how to bring Artificial Intelligence into library operations. \"Build\" refers to setting up the infrastructure needed. \"Reflect\" involves reviewing potential concerns and ensuring fairness. \"Advance\" focuses on continuous improvement and innovation initiatives. \nThe framework views AI not as a replacement for library Professionals but as a tool to support them. The model centres on human expertise and professional knowledge, demonstrating how AI can empower professionals to perform their tasks more effectively.\nThe paper outlines the conceptual foundation, development process, operational structure, implementation possibilities and validation requirements of the model. It proposes LIBRAINT as an adaptable conceptual roadmap for developing intelligent, ethical, inclusive and user-centred academic libraries. To demonstrate the broader utility of this model, it is recommended that it undergo validation by independent experts and be implemented on a pilot basis across various institutions.\n ",
+      "authors": [
+        "Mayangade, Subhash S."
+      ],
+      "doi": "10.5281/zenodo.25652218",
+      "created": "2026-12-26T08:59:55.891823+00:00",
+      "updated": "2026-12-26T08:59:56.209613+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25651654": {
+      "id": "25651654",
+      "title": "What Is Disease, and Who Decides? Biological Function, Disability, Medical Norms, and Human Difference",
+      "description": "What Is Disease, and Who Decides? Biological Function, Disability, Medical Norms, and Human Difference\nThe Philosophy Mapping and Disagreement Series — Paper 49\nAuthor: Syed Raheel Shahzad | Affiliation and publisher: The Syed Group | ORCID: 0009-0001-7323-1577 | Author ISNI: 0000 0005 3022 8433 | Institutional ISNI: 0000 0005 3027 5408 | Ringgold 850493 | Date: December 26, 2026 | Version: 1.0.0 | DOI: 10.5281/zenodo.25651654\nAbstract and original contribution\nWhat distinguishes a disease from a rare or inconvenient difference, and who has authority to make that distinction? This paper defends the Classification–Response Separation Thesis: a warranted disease attribution requires an explicit target, defensible account of dysfunction or pathology, and evidence appropriate to that account; its consequences for welfare, disability, intervention and institutional recognition require further grounds. Conversely, neither experienced harm nor a need for accommodation is by itself proof of disease, and absence of a disease attribution does not establish absence of need. The Disease Attribution and Authority Ledger (DAAL) distinguishes reference-class rarity, biological organization, lived disruption, relational barriers, attribution, response and the authority to determine each. Naturalism, harmful dysfunction, action-theoretic health, phenomenology and disability theory each illuminate different relations among these targets. Five finite constructions establish conditional separations between rarity and dysfunction, dysfunction and harm, current impairment and access, descriptive labels and support eligibility, and evidence thresholds and decision costs. Sixteen paired hypothetical contrasts and four interpretive profiles develop the framework against rival accounts. The proposal neither reduces disease to social disapproval nor treats biological difference as a sufficient warrant for correction. It preserves the possibility of objective pathology while making normative commitments and institutional authority answerable to public reasons. The supplement contains exact finite enumerations, a separately implemented checker, case records, a reusable ledger and a source-status register. These are conceptual demonstrations, not clinical criteria, empirical estimates, diagnostic advice or legal recommendations.\nPhilosophical theories examined\nThe study compares Boorse's biostatistical naturalism, Kingma's reference-class criticism, Wakefield's harmful dysfunction analysis, Cooper's account of disease, Nordenfelt's action-theoretic health, Canguilhem's historical and organism-relative normativity, and Carel's phenomenology of illness. It engages Amundson, Barnes and Shakespeare on disability, Carel and Kidd on epistemic injustice, Hacking on classification feedback, and WHO's ICD and ICF as distinct institutional frameworks. The paper addresses the philosophy of medicine, biological function, human difference, disability ethics, accessibility, conceptual analysis, and accountable decision authority. It does not propose clinical classifications or adjudicate actual medical diagnoses.\nFormal analysis and research methods\nThe Classification–Response Separation Thesis is developed through the Disease Attribution and Authority Ledger (DAAL). Five finite propositions, independently checked in 60 stipulated configurations, distinguish reference-class rarity from function, competing dysfunction/harm conditions, accessibility changes without bodily change, label membership from eligibility, and evidence from abstract action thresholds. Sixteen paired fictional contrasts, four source-informed analytical profiles, twelve objections and replies, eight original diagrams and two research tables test the argument's scope. These results are restricted counterexamples, not observations of human populations or clinical estimates.\nReproducibility and research materials\nThe 28-page independent manuscript is accompanied by the DAAL Essential Research Supplement: deterministic Python generator, separately implemented verifier, five synthetic CSV matrices, exact results, paired-case records, interpretive profiles, blank qualitative ledger, 24-record source-status register, citation formats and a SHA-256 inventory. No human-subject data, clinical tool, advice, or empirical validation. Each source is identified by its actual access scope; no full-monograph reading is implied.\nRelationship to The Coordinates of Thought and the author's research\nThis independent preprint extends the author's original question-centered architecture in The Coordinates of Thought — Philosophy: Every Question, Answer, Thinker and Tradition, by Syed Raheel Shahzad, The Syed Group (forthcoming book). The separately maintained Coordinates of Thought digital philosophy reference, learning and community platform is not the book or this paper. The originating authored coordinates are 6.12 Philosophy of Biology, 6.13 Philosophy of Medicine and 6.28 Philosophy of Disability. The paper connects substantively to Paper 28 on welfare and Paper 47 on social categories. Their role is intellectual continuity, not independent scholarly corroboration.\nAuthor and research ecosystem\nSyed Raheel Shahzad is the author of The Coordinates of Thought and the Philosophy Mapping and Disagreement Series, an independent philosophical research program mapping questions, rival commitments, argument structures and conditions of justified disagreement.\n\nAuthor website\nResearch and publications\nCoordinates of Thought author profile\nCoordinates of Thought website\nThe Syed Group\n\nResearch integrity, citation and limitations\nIndependent research preprint, not externally human-specialist peer reviewed. Generative AI assisted source discovery, drafting, synthesis, formal enumeration, editing and production. The finite models are constructed demonstrations, not diagnostic instruments, medical or legal advice, prevalence estimates, or empirical data. Copyright 2026 Syed Raheel Shahzad; original materials licensed CC BY 4.0. Cite the canonical version DOI and retain version 1.0.0 in the citation. Substantive revisions should be recorded by version.",
+      "authors": [
+        "Shahzad, Syed Raheel"
+      ],
+      "doi": "10.5281/zenodo.25651654",
+      "created": "2026-12-26T08:49:37.465725+00:00",
+      "updated": "2026-12-26T08:49:37.946872+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25650550": {
+      "id": "25650550",
+      "title": "ALLQ: Asymptotic-Law Learning via Quadratic Forms — First Technical Specification and Research Archive",
+      "description": "ALLQ is an ongoing research project investigating function estimation, structural selection, model interpretability, and statistical inference within a unified computational framework.\n \nThis record preserves technical specifications, experimental implementations, empirical evaluations, and supporting reproducibility materials developed through December 2026. It covers regression, classification, uncertainty assessment, and sequence modeling.\n \nThis record contains the technical report only. Source code, datasets, and experimental archives are not deposited with this record.\nThis archive is not a completed report. Access to the deposited files is restricted pending further independent validation and decisions concerning research collaboration and technology transfer.\n \nAI use disclosure: Generative AI tools, including OpenAI ChatGPT/Codex and Anthropic Claude/Claude Code, were used to assist with research planning, software implementation, computational experiments, analysis, visualization, and preparation and translation of this technical report. The reported results are based on executed experiments and preserved research artifacts. The work was directed by the human author, who is responsible for its content. Further independent validation is pending.",
+      "authors": [
+        "Jang, Seohyeon"
+      ],
+      "doi": "10.5281/zenodo.25650550",
+      "created": "2026-12-26T08:29:37.610120+00:00",
+      "updated": "2026-12-26T08:44:03.264470+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25650466": {
       "id": "25650466",
       "title": "Social Media News Sourcing and the Dynamics of Verification Practices in Tanzanian Newsrooms: Evidence from Tanzania Standard Newspapers and Mwananchi Communications Limited",
@@ -7865,59 +7910,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24756004": {
-      "id": "24756004",
-      "title": "From Video Streams to Queryable Object Archives: A YOLO26 and SQLite Prototype",
-      "description": "Searching for individual objects in recorded video can be time-consuming when detection results are available only as annotated footage. This study presents a prototype that combines YOLO26n and SQLite to convert video detections into a structured, searchable object archive. Detected objects are cropped from individual frames, compressed into JPEG images, and stored alongside metadata such as object class, confidence score, frame number, timestamp, bounding box coordinates, and tracking identifier.\nIn an experiment conducted using a Tesla T4 GPU on Google Colab, the system archived 11,671 object sightings across five predicted classes, with a total JPEG payload of approximately 146.59 MB and an average storage requirement of 12.56 kB per sighting. The resulting database supports SQL-based object retrieval, track history inspection, and image extraction.\nThe study demonstrates the practical feasibility of integrating computer vision with relational databases for structured video archiving. Further experiments are needed to evaluate detection accuracy, tracking reliability, query latency, and comparative storage efficiency.",
-      "authors": [
-        "Raza, Muhammad Ahsan"
-      ],
-      "doi": "10.5281/zenodo.24756004",
-      "created": "2026-12-02T17:08:19.262377+00:00",
-      "updated": "2026-12-02T17:08:19.809595+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24754771": {
-      "id": "24754771",
-      "title": "Quantized incremental model updates",
-      "description": "This record provides quantized PyTorch model checkpoints and associated parameter-selection index files used to evaluate incremental model-update encoding and peer-assisted dissemination in resource-constrained IoT networks.\nThe models were trained using the Image Dataset of Brown Marmorated Stink Bug (BMSB) or Halyomorpha Halys (HH) by Kargar et al., which includes images of brown marmorated stink bugs and other insect species.\nThe collection contains:\n\nbaseline_model_v0.pth: the common version-0 quantized baseline.\nbinning.zip: updated checkpoints and selection indices for Weight Binning.\nrandom_mask.zip: updated checkpoints and selection indices for Random Mask.\nstateless.zip: updated checkpoints and selection indices for Stateless Pruning.\n\nThe archives cover nominal update budgets of 1%, 5%, and 10%, with model versions 1–3 across repeated experimental runs. The checkpoints contain both INT8 values and parameters or buffers retained in FP32. The accompanying index files identify the positions included in each update configuration.\nThese artifacts support reproducibility of the changed-value counts and encoded update payload sizes reported in the associated study. The update percentages describe nominal parameter-selection budgets, rather than percentages of the serialized checkpoint size.",
-      "authors": [
-        "Kakimbekov, Daniyar",
-        "Urazayev, Dnislam",
-        "Ristin, Marko",
-        "Zorbas, Dimitrios"
-      ],
-      "doi": "10.5281/zenodo.24754771",
-      "created": "2026-12-02T16:18:20.627441+00:00",
-      "updated": "2026-12-02T16:18:20.848175+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24755333": {
-      "id": "24755333",
-      "title": "A HYBRID APPROACH TO DETECTING CYBERATTACKS ON THE INFORMATION SYSTEMS OF EDUCATIONAL INSTITUTIONS BASED ON ARTIFICIAL INTELLIGENCE",
-      "description": "The article analyses the problem of detecting cyberattacks on the information systems of higher education institutions (LMS, HEMIS, digital libraries). A hybrid model combining signature-based analysis with Isolation Forest anomaly detection is proposed, together with a method for prioritising alerts by asset criticality. Practical recommendations for deploying the model are given.",
-      "authors": [
-        "Majidov, Anvarkhon",
-        "Karimov, Akmal"
-      ],
-      "doi": "10.5281/zenodo.24755333",
-      "created": "2026-12-02T16:14:50.021934+00:00",
-      "updated": "2026-12-02T16:14:50.369809+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T08:26:39.481147Z",
-  "feed_updated": "2026-12-26T08:26:39.481147Z",
+  "last_checked": "2026-12-26T09:25:36.164589Z",
+  "feed_updated": "2026-12-26T09:25:36.164589Z",
   "published": true,
   "format_revision": 2
 }
