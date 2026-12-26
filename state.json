@@ -1,5 +1,20 @@
 {
   "records": {
+    "25650466": {
+      "id": "25650466",
+      "title": "Social Media News Sourcing and the Dynamics of Verification Practices in Tanzanian Newsrooms: Evidence from Tanzania Standard Newspapers and Mwananchi Communications Limited",
+      "description": "Abstract: Social media has become an important part of contemporary news sourcing, giving journalists fast access to breaking news, eyewitness accounts, official statements, public debates, and user-generated content. However, the speed and volume of information circulating through digital platforms create substantial verification challenges. This study examined journalists’ reliance on social media for news sourcing and its implications for verification practices at Tanzania Standard Newspapers (TSN) and Mwananchi Communications Limited (MCL). Guided by Gatekeeping Theory and the Hierarchy of Influences (HOI) Model, the study employed an exploratory sequential mixed-methods approach. The qualitative phase included 25 newsroom participants from TSN and MCL, while 137 journalists took part in the quantitative phase. The study collected data through semi-structured interviews and a structured online questionnaire, then analysed them thematically and descriptively. Findings show that social media is deeply integrated into news sourcing: 69.3% of surveyed journalists identified it as a source of news tips and 57.7% used it daily or several times a week for news gathering. Verification was predominantly hybrid, combining direct source contact, physical or institutional confirmation, multiple-source checking and digital tools. However, 51.8% of respondents reported having no digital verification skills, while only 40.1% had received formal training. The study concludes that social media has displaced journalists’ monopoly over the initial circulation of information but has not eliminated professional gatekeeping; rather, journalists increasingly operate as secondary gatekeepers who validate, contextualise and filter information already circulating publicly. The study recommends institutionalised verification practices, sustained training and stronger newsroom verification infrastructure.",
+      "authors": [
+        "Abishagi Bhoke Christopher"
+      ],
+      "doi": "10.54105/ijmcj.A1189.06010926",
+      "created": "2026-12-26T07:45:16.097285+00:00",
+      "updated": "2026-12-26T07:45:16.361599+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25648750": {
       "id": "25648750",
       "title": "Can Religious Experience Justify Belief? Theism, Revelation, Religious Language, and Evidential Disagreement",
@@ -1559,7 +1574,7 @@
       ],
       "doi": "10.5281/zenodo.25539159",
       "created": "2026-12-22T23:11:07.446446+00:00",
-      "updated": "2026-12-24T20:57:27.886049+00:00",
+      "updated": "2026-12-26T07:43:38.714028+00:00",
       "publication_date": "2026-12-22",
       "rules": [
         "AI and cultural heritage"
@@ -7899,25 +7914,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24755409": {
-      "id": "24755409",
-      "title": "Governed synthetic genetic pool: simulation pipeline and validation outputs",
-      "description": "Simulation pipeline and complete validation outputs for the governed synthetic genetic pool framework (msprime). Contains the validation pipeline source (validate_pool.py, verdict_pool.py, amendment_A1_compute.py, make_figures.py), the five-locus panel and run configurations, the full 50-replicate results with pre-registered verdicts (allele-frequency fidelity FAIL, heterozygosity retention FAIL, linkage-disequilibrium structure PASS, stability of Tajima's D PASS, allele-frequency response FAIL) and the theory-recalibrated second analysis under the first protocol amendment, figures, and pinned requirements. This deposit also includes the validation_v2/ folder with the second protocol amendment validation tier. Companion deposit to the governed synthetic genetic pool framework paper (doi:10.5281/zenodo.23068128), the methods and data paper (doi:10.5281/zenodo.23069111), and the validation paper (doi:10.5281/zenodo.23533635). Version 2 adds the Biological Systems Modeling scenario program archive (bsm-scenarios-payload.zip, with README-bsm.md): the frozen protocols, code, data, and results for papers 07 to 12 of the CORGData series. Version 3 adds the full CC-BY 4.0 license text (the LICENSE file) and a revised README; no data files changed. Version 4 corrects the companion citations in the README and in this description to the concept DOIs and adds the disclosure below; no code or data files changed. Version 5 corrects the README further: the framework companion citation is restored to the README at its concept DOI with its current title and authors, the msprime engine citation is added, the five fidelity metrics are named in plain words at first use, and two narration passages are rewritten in scientific prose; the record's related identifiers are corrected to the concept DOIs. Version 5 also corrects the three figures inside the pipeline archive: their in-plot titles now name the plotted quantities descriptively (neutral heterozygosity trajectory; median pairwise r^2, founders and final neutral generation; governed-minus-neutral allele-frequency shift vs weight) without the metric code prefixes, and the plotted data are unchanged. No code or data files changed; the BSM archive and the LICENSE are byte-identical to version 4, and the pipeline archive differs from version 4 only in those three figure PNGs.\n\nAI disclosure: The tools used were a multi-agent system built on the Lauren Tan pstack methodology, operated by the authors' research group, with Muse (Meta) as the underlying language model, used for grammar checking, quality control, and compliance checking under the authors' direction. The same system was also used, under the authors' direction, in writing the simulation and validation code, executing the analyses, producing the figures, and assembling and restructuring draft text for this deposit; all scientific content, numerical results, and final wording were determined and verified by the authors. No artificial intelligence tool is an author, and the authors take full responsibility for the content of the manuscript. This version also conforms the validation archive's internal README to the same descriptive naming (the five fidelity metrics and the two protocol amendments named in plain words, and the companion citations at their concept DOIs) and repacks the archive; the archive therefore differs from version 4 in those three figure PNGs and in that internal README only. No data, code, verdict files, or the sealed second-amendment protocol changed.",
-      "authors": [
-        "Zagadailov, Pavel"
-      ],
-      "doi": "10.5281/zenodo.24755409",
-      "created": "2026-12-02T16:13:36.987233+00:00",
-      "updated": "2026-12-02T16:30:44.649223+00:00",
-      "publication_date": "2026-12-02",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T07:25:39.206159Z",
-  "feed_updated": "2026-12-26T07:25:39.206159Z",
+  "last_checked": "2026-12-26T08:26:39.481147Z",
+  "feed_updated": "2026-12-26T08:26:39.481147Z",
   "published": true,
   "format_revision": 2
 }
