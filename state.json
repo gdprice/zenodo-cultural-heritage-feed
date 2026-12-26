@@ -1,5 +1,20 @@
 {
   "records": {
+    "25663964": {
+      "id": "25663964",
+      "title": "Dichiarazioni d'uso dell'IA generativa nei prodotti del CNR-DSU in IRIS, 2024–2026",
+      "description": "Il dataset rileva se, e come, i prodotti del Dipartimento di Scienze Umane e Sociali, Patrimonio Culturale (DSU) del CNR registrati in IRIS con data 2024, 2025 o 2026 dichiarano l’uso dell’IA generativa. Comprende i metadati di 3.352 prodotti, 1.610 dei quali con testo leggibile ad accesso aperto, i casi codificati con il passo che contiene la traccia, le regole dei principali editori, i conteggi e gli script. I metadati sono stati raccolti il 26 dicembre 2026. I testi integrali non sono inclusi. L’assenza di una dichiarazione non prova un’omissione.\nLa versione 1.1 aggiunge la classificazione dei prodotti del 2025–2026 riconducibili alle Digital Humanities (123 su 851), con i criteri usati e i relativi conteggi. Gli altri dati sono invariati.",
+      "authors": [
+        "MANGANELLO, Flavio"
+      ],
+      "doi": "10.5281/zenodo.25663964",
+      "created": "2026-12-26T17:52:05.965535+00:00",
+      "updated": "2026-12-26T17:52:06.095013+00:00",
+      "publication_date": "2026-12-26",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25662796": {
       "id": "25662796",
       "title": "Epistemicide and new speak: artificial ignorance, the emptied vessel, and the mechanized theft of the handmade original",
@@ -7896,25 +7911,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24775971": {
-      "id": "24775971",
-      "title": "CETUS. The Unfinished — Volume I: Russian Original and Eight Translations",
-      "description": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions.\n \nThe novel develops, in fictional form, questions explored in Ivan Kotov's c / Temporal AI Presence research programme concerning continuity and coexistence among humans and long-lived AI. The author's wider conceptual work is presented in World Intelligence: https://ivankotov.eu/world-intelligence/.\n \nThis multilingual collection contains the Russian original and eight translations: English, German, French, Italian, Spanish, Brazilian Portuguese, Dutch, and Simplified Chinese. Each language edition contains all 33 chapters of Volume I in Markdown, EPUB, PDF, FictionBook 2 (FB2), and Word (DOCX), together with its cover image.\n \nSupplementary narration-text packages contain chapter texts prepared for ElevenLabs, together with the available whole-book import files. These packages contain text, not recorded audio.\n \nThe collection is distributed in two independently extractable ZIP archives. Part 1 contains Russian, English, German, and French; Part 2 contains Italian, Spanish, Brazilian Portuguese, Dutch, and Simplified Chinese. Each archive includes a bilingual README, a rights notice, a file inventory, and SHA-256 checksums. Version 1.0 identifies this multilingual package; the source editions retain their existing edition identifiers.\nThe English PDF also provided separately for direct reading and preview.\nIvan Kotov developed the fictional world and ideas, directed the writing process and made the authorial decisions. AI systems, including ChatGPT, were used substantially in drafting and editing the prose. AI tools were also used to prepare the translations and generate the cover artwork. Ivan Kotov is responsible for this edition.\n \n© Ivan Kotov. All rights reserved. Except as permitted by applicable law, reproduction, distribution, adaptation, translation and other reuse require prior written permission of the rights holder.",
-      "authors": [
-        "Kotov, Ivan"
-      ],
-      "doi": "10.5281/zenodo.24775971",
-      "created": "2026-12-03T10:30:16.101556+00:00",
-      "updated": "2026-12-03T10:30:16.944619+00:00",
-      "publication_date": "2026-12-03",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-26T17:25:07.253072Z",
-  "feed_updated": "2026-12-26T17:25:07.253072Z",
+  "last_checked": "2026-12-26T18:26:34.193499Z",
+  "feed_updated": "2026-12-26T18:26:34.193499Z",
   "published": true,
   "format_revision": 2
 }
