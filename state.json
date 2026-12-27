@@ -5973,14 +5973,14 @@
     },
     "25034976": {
       "id": "25034976",
-      "title": "(Self-)Critical Review and Full Chronological Dialogue on the Chātaka Bird Hypothesis: A Dialogue Between Independent Research and Artificial Intelligence | (Само)критический анализ и полная хронологическая беседа о гипотезе птицы Чатака: диалог независимого исследователя и искусственного интеллекта.",
+      "title": "Чатака, доклад 2. Критика 2 / Chataka, report 2. Criticism 2. (Self-)Critical Review and Full Chronological Dialogue on the Chātaka Bird Hypothesis: A Dialogue Between Independent Research and Artificial Intelligence | (Само)критический анализ и полная хронологическая беседа о гипотезе птицы Чатака: диалог независимого исследователя и искусственного интеллекта.",
       "description": " \nThis archival publication presents the complete, unvarnished chronological dialogue behind my primary research paper (completed in 2011–2018 and published on Zenodo in 2026), which proposes the Swift family (Apodidae) as the true biological prototype of the mythical Indian Chātaka bird (cātaka).\nAs an independent researcher working without formal academic training, institutional support, or constant access to specialized libraries, my goal has never been to create an immaculate academic treatise that pleases every critic. When an author’s text is rewritten entirely to fit rigid\nacademic templates, the living voice and personal discovery disappear. Rather, my role is that of a keen observer pointing toward an overlooked truth in nature: \"Look closely—this celestial\ncreature in the sky resembles the sacred Chātaka far more than a ground-dwelling cuckoo.\"\n \nДанная публикация представляет собой открытый, полный хронологический протокол и (само)критический комментарий к моему основному исследованию (завершённому в 2011–2018 годах и опубликованному на Zenodo в 2026 году), в котором выдвигается гипотеза о том, что истинным биологическим прототипом мифической индийской птицы Чатака (cātaka) является семейство стрижей (Apodidae).\nБудучи независимым исследователем, работающим без академического образования, институциональной поддержки и постоянного доступа к специализированным библиотекам, я никогда не ставил целью создать безупречный по формальным правилам трактат, который понравится абсолютно всем. Когда авторский текст полностью переписывают под жёсткие научные шаблоны, из него исчезают живой голос и сам дух личного поиска. Моя задача скромнее и честнее — как наблюдатель природы подсказать учёным: «Посмотрите внимательнее: это небесное создание гораздо больше похоже на священного Чатаку, чем кукушка, прыгающая по земле и кустам».",
       "authors": [
         "Lada, Vladimir Nikolaevich"
       ],
       "doi": "10.5281/zenodo.25034976",
       "created": "2026-12-10T08:25:43.232962+00:00",
-      "updated": "2026-12-13T00:01:06.821545+00:00",
+      "updated": "2026-12-27T04:08:39.508564+00:00",
       "publication_date": "2026-12-10",
       "rules": [
         "AI and cultural heritage"
@@ -7907,8 +7907,8 @@
       ]
     }
   },
-  "last_checked": "2026-12-27T03:29:10.307689Z",
-  "feed_updated": "2026-12-27T02:28:42.177129Z",
+  "last_checked": "2026-12-27T04:27:19.673296Z",
+  "feed_updated": "2026-12-27T04:27:19.673296Z",
   "published": true,
   "format_revision": 2
 }
