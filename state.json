@@ -1,5 +1,20 @@
 {
   "records": {
+    "25696036": {
+      "id": "25696036",
+      "title": "ALLQ: Asymptotic-Law Learning via Quadratic Forms — First Technical Specification and Research Archive",
+      "description": "ALLQ is an ongoing research project investigating function estimation, structural selection, model interpretability, and statistical inference within a unified computational framework.\n \nThis record preserves technical specifications, experimental implementations, empirical evaluations, and supporting reproducibility materials developed through December 2026. It covers regression, classification, uncertainty assessment, and sequence modeling.\n \nThis record contains the technical report only. Source code, datasets, and experimental archives are not deposited with this record.\nThis archive is not a completed report. Access to the deposited files is restricted pending further independent validation and decisions concerning research collaboration and technology transfer.\n \nAI use disclosure: Generative AI tools, including OpenAI ChatGPT/Codex and Anthropic Claude/Claude Code, were used to assist with research planning, software implementation, computational experiments, analysis, visualization, and preparation and translation of this technical report. The reported results are based on executed experiments and preserved research artifacts. The work was directed by the human author, who is responsible for its content. Further independent validation is pending.",
+      "authors": [
+        "Jang, Seohyeon"
+      ],
+      "doi": "10.5281/zenodo.25696036",
+      "created": "2026-12-27T19:24:14.236428+00:00",
+      "updated": "2026-12-27T19:24:14.490663+00:00",
+      "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25693211": {
       "id": "25693211",
       "title": "Artificial Intelligence Tools and Information Seeking Behaviour among Secondary School Students in the Utilisation of School Libraries in Port Harcourt, Rivers State",
@@ -7854,25 +7869,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24827209": {
-      "id": "24827209",
-      "title": "Bridging the Pedagogical Divide: Localizing AI-Driven Continuous Professional Development and Enhancing Teacher Effectiveness in Resource-Constrained Classrooms in Public Secondary Schools in South-West, Nigeria",
-      "description": "Abstract\nThe increasing integration of artificial intelligence (AI) into educational systems globally presents significant opportunities for improving teaching practices and strengthening teachers' professional competencies. However, its adoption in Nigerian public secondary schools remains constrained by inadequate electricity supply, limited internet connectivity, high data costs, insufficient technological infrastructure and overcrowded classrooms. These challenges are particularly significant across South-West Nigeria, comprising Lagos, Ogun, Oyo, Osun, Ondo and Ekiti States, where variations in educational infrastructure and technological readiness influence teachers' capacity to adopt AI-supported instructional practices. This study examines the pedagogical implications of these disparities and argues that adopting AI technologies developed primarily for well-resourced educational environments without adequate contextual adaptation may exacerbate existing inequalities in access to professional development and instructional effectiveness. The study adopts a 16-week mixed-methods research design involving 1,080 teachers drawn from 72 public secondary schools across the six states. The research also considers relevant national policy developments, particularly the Teachers Registration Council of Nigeria (TRCN) and its partnership with GMind AI on the Naija Teacher AI initiative, as an emerging framework for strengthening teachers' digital and AI competencies. The study is theoretically anchored in the Technological Pedagogical Content Knowledge (TPACK) framework and proposes a context-responsive, offline-first model of AI-supported continuous professional development (CPD). The proposed model emphasises accessibility through commonly available mobile devices, alignment with the Nigerian Educational Research and Development Council (NERDC) curriculum, integration of English and Yoruba language practices, and compatibility with low-cost technological infrastructure. It focuses on the application of AI in lesson planning, instructional questioning, differentiated instruction, formative assessment and reflective teaching practices to strengthen teachers' pedagogical competencies and classroom effectiveness. The study recommends context-sensitive policy and governance mechanisms involving State Ministries of Education, State Universal Basic Education Boards (SUBEBs), Teaching Service Commissions (TESCOMs) and other relevant education agencies to promote equitable access, institutional accountability and sustainable implementation of AI-supported teacher professional development. It concludes that the effectiveness of AI-driven professional development in resource-constrained schools depends not merely on technological availability but also on contextual relevance, pedagogical integration, teachers' digital competencies, institutional support and effective governance structures.",
-      "authors": [
-        "Melekeowei, P. Dele"
-      ],
-      "doi": "10.5281/zenodo.24827209",
-      "created": "2026-12-04T11:05:38.002982+00:00",
-      "updated": "2026-12-04T11:05:38.146939+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T18:26:52.711236Z",
-  "feed_updated": "2026-12-27T17:25:37.321272Z",
+  "last_checked": "2026-12-27T19:25:34.316503Z",
+  "feed_updated": "2026-12-27T19:25:34.316503Z",
   "published": true,
   "format_revision": 2
 }
