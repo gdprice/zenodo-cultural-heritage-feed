@@ -1,5 +1,20 @@
 {
   "records": {
+    "25696339": {
+      "id": "25696339",
+      "title": "Quadratic Variation Portfolio Optimization: The Value of Information Between Path Risk and Terminal Variance",
+      "description": "Two investors may choose identical portfolios when minimizing terminal variance and identical portfolios when minimizing expected quadratic variation, yet face different efficient frontiers between those endpoints. We ask when earlier information about future investment opportunities changes the combinations of these risks at a fixed expected gain. Both investors observe current opportunities. The signal concerns their persistence and reveals no future return innovations.\nFor bounded opportunity processes independent of Brownian return shocks, we derive the optimal feedback strategy and an expression for the value of earlier information. Full disclosure lowers terminal variance at every interior path risk budget precisely when uncertainty about remaining integrated squared investment opportunities persists while investors can still act. Its value vanishes at both endpoints. We calculate the leading constants governing the quadratic increase near the minimum variance strategy and the inverse decay near minimum expected quadratic variation.\nPartial forecasts exhibit a different pattern. In a market with two investment stages, an informative signal can be worthless at only finitely many positive penalties. Conversely, every finite collection of such penalties can arise, with any prescribed even orders of contact. The first conditional moment of future opportunity that varies across signal outcomes determines how rapidly the information value decays at large penalties. A forecast that leaves the conditional mean unchanged can therefore improve portfolio decisions. We verify the construction through direct optimization on finite information trees and numerical calculations at high precision.\nFor markets with jumps and correlated shocks, a spectral representation relates the frontier to terminal covariances of trades with zero expected gain. We examine covariance estimation and trading costs using dated market archives. At ten basis points per dollar traded, the correction reduces turnover relative to daily Ledoit and Wolf shrinkage estimated over one year. Its annual certainty equivalent gain is 87 basis points, with a paired 95 percent confidence interval ranging from negative 325 to positive 517 basis points. The historical comparison leaves superiority unresolved.",
+      "authors": [
+        "Noguer i Alonso, Miquel"
+      ],
+      "doi": "10.5281/zenodo.25696339",
+      "created": "2026-12-27T19:57:02.346146+00:00",
+      "updated": "2026-12-27T19:57:02.645744+00:00",
+      "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25696036": {
       "id": "25696036",
       "title": "ALLQ: Asymptotic-Law Learning via Quadratic Forms — First Technical Specification and Research Archive",
@@ -7850,29 +7865,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24827892": {
-      "id": "24827892",
-      "title": "D2.2. Pilot scenarios definition",
-      "description": "Deliverable D2.2: Pilot scenarios definition (Version 0.2, Ref. Ares(2024)5519399) establishes the baseline case studies for validating the ChemiNova computational monitoring system under Work Package 2 (CH Requirements and Data Acquisition) of the Horizon Europe project (Grant Agreement No. 101132442). Designed to support on-site and remote monitoring of European cultural heritage threatened by climate change and armed conflict, the report defines the selection criteria, data acquisition modalities, conservation condition scales, and asset inventories for four consortium pilots: Valencia, Palermo, Vienna, and Kyiv.The document first sets out four selection criteria governing pilot suitability: availability of data for training artificial intelligence models on organic or inorganic materials, existence of legacy datasets to initiate modelling and multidimensional e3D workflows, compatibility with interactive project tools, and representation across three working scales—artefacts, buildings, and monuments. It then details a four-pronged data collection strategy integrating legacy site records, curated reference datasets for inorganic (CNR-ISAC) and organic (UNIPA) materials, joint imaging sessions during technical meetings (performed remotely for Kyiv due to security constraints), and supplementary partner acquisitions. Technical alignment between imaging techniques—including terrestrial and UAV RGB photography, 3D meshes, hyperspectral imaging, thermal infrared, and Reflectance Transformation Imaging—and target structural or chemical pathologies is paired with standardised condition grading derived from Deliverable D2.1. In its core specification section, the report provides historical context, project identification codes, constituent materials, dominant damage mechanisms, condition assessments, and reference imagery for each pilot. The Valencia pilot (Centre Cultural la Nau and the Martínez Guerricabeitia collection) pairs architectural elements—including a UAV-based roof mesh of the Rectorate courtyard earmarked as the initial test dataset for the ChemiAI module in Deliverable D4.1—with easel paintings and a sculpture. The Palermo pilot (UNIPA Human Anatomy collections) targets ten artefact-scale items comprising anatomical wax models, anatomical plates, and historic books. The Vienna pilot (Schloß Schönbrunn) encompasses roof structures, garden sculpture, and historic painted interiors (Bergl and Rössl rooms), while the Kyiv pilot (Saint-Sophia Cathedral) addresses structural masonry, wall mosaics, and central dome/apse elements under wartime conditions. Together, these definitions provide a structured technical baseline for downstream modelling, integration, and pilot validation across Work Packages 3 to 7.\n ",
-      "authors": [
-        "Solbes-García, Álvaro",
-        "Molochkova, Nadiia",
-        "Gutsulyak, Roman",
-        "Megna, Bartolomeo",
-        "Dorninger, Peter"
-      ],
-      "doi": "10.5281/zenodo.24827892",
-      "created": "2026-12-04T11:32:05.536482+00:00",
-      "updated": "2026-12-04T11:32:05.910186+00:00",
-      "publication_date": "2024-07-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T19:25:34.316503Z",
-  "feed_updated": "2026-12-27T19:25:34.316503Z",
+  "last_checked": "2026-12-27T20:25:07.784263Z",
+  "feed_updated": "2026-12-27T20:25:07.784263Z",
   "published": true,
   "format_revision": 2
 }
