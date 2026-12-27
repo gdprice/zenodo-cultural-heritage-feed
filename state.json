@@ -1,5 +1,20 @@
 {
   "records": {
+    "25686823": {
+      "id": "25686823",
+      "title": "Craftlore (Global Kashmir Craft Knowledge Hub): Institutional Architecture Charter and Technical Monographs for Kashmir Craft Intelligence, GI Verification, Blockchain Provenance, and Anti-Counterfeit Surveillance (2026)",
+      "description": "\nCraftlore (https://craftlore.org) is a non-commercial, public-interest craft intelligence and consumer protection platform dedicated to preserving and advancing Kashmir's 700+ year artisanal heritage across 14 statutory Geographical Indication (GI)-registered crafts, 103,627+ tracked artisans (50,870+ verified), and 2,599+ registered businesses. Operating through its Principal Office and Global Verification Secretariat in Fairfax, Virginia, USA, in institutional affiliation with the Kashmir Hamadan Craft Revival Foundation (https://khcrf.org), this compendium unites the foundational Institutional Architecture Charter (CL-WP-2026-001) with seven dedicated technical monographs:\n\nInstitutional Architecture Charter (CL-WP-2026-001): C·R·A·F·T·L·O·R·E governance framework, 11-engine topology, and statutory GI canon.\nCGIS (CL-CGIS-2026-001): Craft Geographical Indication System, PTQCC/IICT laboratory standards, and SKC Survey Registry verification.\nCKHG (CL-CKHG-2026-002): Craftlore Kashmir Handmade Guardian, 8-Check Forensic Audit, Side Panel Extension (v1.3.0), and 118 Institutional Protection Pathways.\nCPBC (CL-CPBC-2026-003): Craftlore Provenance & Blockchain, W3C eddsa-jcs-2022 Kashmir Craft Digital Passports (KCDP), and Credential Sentinel.\nCKTRE (CL-CKTRE-2026-004): Kashmir Trade Registry Engine, PTS-90 Transparency Scores, and the Six-Stage Due-Process Blacklist.\nCAIS (CL-CAIS-2026-005): Craft Appraisal & Intelligence System, Fair Value Engine (FVE), Market Rate Engine (MRE), and PAM decomposition.\nCDPS (CL-CDPS-2026-006): Craftlore Design Protection System, encrypted prior-art vault, and in-browser 2D DCT pHash motif fingerprinting.\nCLEE (CL-CLEE-2026-007): Craftlore Lifecycle & Emission Engine, four-stage LCI boundary, and A–E sustainability scoring.\n\n\n\n ",
+      "authors": [
+        "Craftlore"
+      ],
+      "doi": "10.5281/zenodo.25686823",
+      "created": "2026-12-27T13:38:55.466487+00:00",
+      "updated": "2026-12-27T13:38:56.715355+00:00",
+      "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25687792": {
       "id": "25687792",
       "title": "Blender and Unreal Engine Character Design and Behavior Programming for 3D Games",
@@ -4473,7 +4488,7 @@
     "25271507": {
       "id": "25271507",
       "title": "SpaCSDI reveals cancer and developmental progression through cross slice deconvolution in spatial transcriptomics",
-      "description": "This repository contains the source code for SpaCSDI, a computational framework for joint cell-type deconvolution, cross-slice alignment, spatial domain identification and gene expression denoising in spatial transcriptomics data.\nSpaCSDI integrates spatial and transcriptional information through a dual-graph encoder, contrastive learning and adversarial learning to characterize cellular composition and spatial organization across tissue sections.\nThis release archives the code associated with the manuscript “SpaCSDI reveals cancer and developmental progression through cross slice deconvolution in spatial transcriptomics”.\nThe GitHub repository is available at https://github.com/wenwenmin/SpaCSDI.\nThe associated processed datasets are available at https://doi.org/10.5281/zenodo.17539983.",
+      "description": "This repository contains the source code for SpaCSDI, a computational framework for joint cell-type deconvolution, cross-slice alignment, spatial domain identification and gene expression denoising in spatial transcriptomics data.\nSpaCSDI integrates spatial and transcriptional information through a dual-graph encoder, contrastive learning and adversarial learning to characterize cellular composition and spatial organization across tissue sections.\nThis release archives the code associated with the manuscript “SpaCSDI reveals cancer and developmental progression through cross slice deconvolution in spatial transcriptomics”.\nThe GitHub repository is available at https://github.com/wenwenmin/SpaCSDI.\nProcessed datasets for all six analyses are available at https://doi.org/10.5281/zenodo.25274603. Model predictions, latent embeddings and numerical figure source data for selected figure panels are available at https://doi.org/10.5281/zenodo.25324114.",
       "authors": [
         "Huang, Lin",
         "Zhu, Fangfang",
@@ -4483,7 +4498,7 @@
       ],
       "doi": "10.5281/zenodo.25271507",
       "created": "2026-12-16T06:14:23.347481+00:00",
-      "updated": "2026-12-26T11:24:45.779386+00:00",
+      "updated": "2026-12-27T14:03:57.819022+00:00",
       "publication_date": "2026-12-16",
       "rules": [
         "AI and cultural heritage"
@@ -7856,25 +7871,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24817899": {
-      "id": "24817899",
-      "title": "A392684(i): every prescribed sum with a consecutive-product LCM",
-      "description": "This deposit archives a computer-assisted proof manuscript for part (i) of OEIS A392684. Its theorem concerns every integer k > 2 and n ≥ 2^k − 2: it represents n as a sum of k positive integers whose least common multiple is a product of k consecutive positive integers. The archive includes the case analysis, integer certificates and verification scripts. It does not claim a complete Lean formalization. For k = 3–6 it uses holoiii’s four prior lemmas; for k = 7 it credits joewolly’s slope-105 method. The earlier manuscript credit “ALing and Codex” is preserved; ALing is Ke Xiang. Ke Xiang organized the work and verification and prepared the materials for release. Generative AI tools, including Codex, made substantial contributions to the reasoning and code. This is an author-submitted research manuscript, not an independent adjudication of priority or a peer-reviewed publication.",
-      "authors": [
-        "Ke, Xiang"
-      ],
-      "doi": "10.5281/zenodo.24817899",
-      "created": "2026-12-04T07:40:42.839088+00:00",
-      "updated": "2026-12-04T07:40:43.027169+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T13:25:07.741707Z",
-  "feed_updated": "2026-12-27T13:25:07.741707Z",
+  "last_checked": "2026-12-27T14:25:38.181517Z",
+  "feed_updated": "2026-12-27T14:25:38.181517Z",
   "published": true,
   "format_revision": 2
 }
