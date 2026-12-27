@@ -1,5 +1,35 @@
 {
   "records": {
+    "25683250": {
+      "id": "25683250",
+      "title": "AI-based Library Services and Resources in the Affiliated Colleges of RTM Nagpur University, Nagpur, with Special Reference to Nagpur District",
+      "description": "The emergence of Artificial Intelligence (AI) is creating new possibilities for academic libraries by changing the ways in which information is located, processed, organized and delivered to users. This study investigates the adoption of AI-enabled services and information resources in aided colleges affiliated with RTM Nagpur University, Nagpur, focusing specifically on Nagpur District. The investigation included 63 colleges, from which 48 completed responses were obtained from librarians, resulting in a response rate of 76.19%. A descriptive survey design was followed, and the responses were examined through frequency and percentage analysis. The study considers librarians’ familiarity with AI, its practical use in library activities, availability of AI-supported facilities and resources, perceived advantages, implementation barriers, professional training needs and future adoption intentions. The results reflect an encouraging level of acceptance of AI among librarians. At the same time, insufficient training, skilled human resources, funding, technological facilities, reliability of AI-generated information, privacy and institutional guidance are identified as significant concerns. The study emphasizes capacity building, improved infrastructure, institutional support and responsible AI practices for sustainable library development.",
+      "authors": [
+        "Wagde, Mangesh W."
+      ],
+      "doi": "10.5281/zenodo.25683250",
+      "created": "2026-12-27T10:06:42.663692+00:00",
+      "updated": "2026-12-27T10:06:43.141839+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25681970": {
+      "id": "25681970",
+      "title": "ALLQ: Asymptotic-Law Learning via Quadratic Forms — First Technical Specification and Research Archive",
+      "description": "ALLQ is an ongoing research project investigating function estimation, structural selection, model interpretability, and statistical inference within a unified computational framework.\n \nThis record preserves technical specifications, experimental implementations, empirical evaluations, and supporting reproducibility materials developed through December 2026. It covers regression, classification, uncertainty assessment, and sequence modeling.\n \nThis record contains the technical report only. Source code, datasets, and experimental archives are not deposited with this record.\nThis archive is not a completed report. Access to the deposited files is restricted pending further independent validation and decisions concerning research collaboration and technology transfer.\n \nAI use disclosure: Generative AI tools, including OpenAI ChatGPT/Codex and Anthropic Claude/Claude Code, were used to assist with research planning, software implementation, computational experiments, analysis, visualization, and preparation and translation of this technical report. The reported results are based on executed experiments and preserved research artifacts. The work was directed by the human author, who is responsible for its content. Further independent validation is pending.",
+      "authors": [
+        "Jang, Seohyeon"
+      ],
+      "doi": "10.5281/zenodo.25681970",
+      "created": "2026-12-27T09:30:48.099681+00:00",
+      "updated": "2026-12-27T09:30:48.542531+00:00",
+      "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25680271": {
       "id": "25680271",
       "title": "GAME-BASED LEARNING, STUDENT ENGAGEMENT, AND PATHFit PERFORMANCE AMONG FRESHMEN",
@@ -7844,69 +7874,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24791315": {
-      "id": "24791315",
-      "title": "Evidence-Aware Human-in-the-Loop Governance for Generative AI-Assisted Pegon Revitalization: An Indonesian Pilot for Inclusive Digital Services",
-      "description": "This poster presents an Indonesian pilot framework for evidence-aware Human-in-the-Loop (HITL) governance in generative AI-assisted Pegon revitalization.\nThe framework integrates multimedia content production, human verification, cultural assessment, evidence documentation, and transparent decision support using Entropy and Simple Additive Weighting (SAW).\nDrawing on educational activities and student-generated artifacts developed since 2024, the pilot emphasizes human authority over linguistic representation, cultural interpretation, and final content authorization.\nThe proposed framework provides a foundation for future ASEAN collaboration in inclusive digital services, low-resource language technologies, multimodal AI, and digital governance.\nThis poster is archived within the Baca:Tetapi research community on Zenodo.",
-      "authors": [
-        "Ulum, Faruk"
-      ],
-      "doi": "10.5281/zenodo.24791315",
-      "created": "2026-12-03T18:05:08.645945+00:00",
-      "updated": "2026-12-03T18:05:09.408120+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24790667": {
-      "id": "24790667",
-      "title": "INTELLIGENT MULTI-CONTOUR SECURITY AND RESILIENCE MODELS FOR CRITICAL INFRASTRUCTURE",
-      "description": "The rapid digital transformation of critical infrastructure, the proliferation of cyber-physical systems, and the emergence of hybrid cyber threats have fundamentally changed the requirements for information and cybersecurity. Modern critical infrastructures operate in highly dynamic environments where cyberattacks are increasingly characterized by persistence, multi-vector execution, social engineering, and the integration of artificial intelligence. These challenges are further intensified by the approaching post-quantum era, in which conventional cryptographic mechanisms are expected to lose their security guarantees. Addressing these issues requires fundamentally new approaches to the design of intelligent, adaptive, and resilient security systems.\nThis monograph develops a comprehensive scientific and methodological framework for intelligent multi-contour security and resilience of critical infrastructure. The proposed methodology integrates stochastic models for assessing the current security level of information assets, synergistic models of hybrid cyber threats, multi-contour protection architectures, artificial intelligence techniques for anomaly detection and cyberattack prediction, and post-quantum cryptographic mechanisms based on crypto-code constructions. The presented models enable objective security assessment, continuous monitoring of critical infrastructure states, adaptive decision support, and proactive implementation of preventive security measures under conditions of uncertainty and dynamically evolving threats.\nParticular attention is devoted to the development of post-quantum cryptographic solutions based on Niederreiter and Rao–Nam cryptosystems, LDPC codes, elliptic-code constructions, and hybrid crypto-code schemes that provide enhanced cryptographic strength while reducing computational complexity. The proposed framework also incorporates intelligent neural-network-based approaches for attack detection, threat forecasting, and dynamic security management, allowing the construction of adaptive cybersecurity systems capable of responding to complex multi-stage attacks against critical infrastructures.\nThe scientific contribution of the monograph lies in the integration of mathematical modeling, post-quantum cryptography, artificial intelligence, and multi-contour security principles into a unified methodology for protecting critical infrastructure. The obtained results significantly extend existing approaches to cybersecurity management and provide practical tools for enhancing the resilience of governmental, industrial, energy, transportation, defense, and other critical cyber-physical systems. The proposed methods can be applied in the development of next-generation intelligent cybersecurity platforms, secure communication systems, and national critical infrastructure protection frameworks.",
-      "authors": [
-        "Serhii, Yevseiev",
-        "Stanislav, Milevskyi",
-        "Alla, Kobozieva",
-        "Yevhen, Melenti",
-        "Olena, Akhiiezer",
-        "Serhii, Bazarnyi",
-        "Volodymyr, Cherneha",
-        "Olena, Dudko",
-        "Yurii, Hulak",
-        "Olha, Korol",
-        "Anastasiia, Kuvshynova",
-        "Oleksandr, Kushnerov",
-        "Vitalii, Leshchenko",
-        "Taras, Leskiv",
-        "Iryna, Makarchenko",
-        "Yurii, Mikhieiev",
-        "Serhii, Mykus",
-        "Stanislav, Nikul",
-        "Oleksandr, Novoseletskyi",
-        "Ivan, Opirskyy",
-        "Rostyslav, Pikul",
-        "Yurii, Pribyliev",
-        "Heorhii, Prokhorov",
-        "Yelyzaveta, Sevriukova",
-        "Vladyslav, Sokol",
-        "Andrii, Volkov",
-        "Olena, Voloshchuk",
-        "Olesia, Zhuk",
-        "Pavlo, Zhuk",
-        "Serhii, Pohasii"
-      ],
-      "doi": "10.15587/978-617-8360-30-6",
-      "created": "2026-12-03T17:32:20.612278+00:00",
-      "updated": "2026-12-03T17:32:20.903858+00:00",
-      "publication_date": "2026-11-25",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T09:25:39.721563Z",
-  "feed_updated": "2026-12-27T09:25:39.721563Z",
+  "last_checked": "2026-12-27T10:25:27.983015Z",
+  "feed_updated": "2026-12-27T10:25:27.983015Z",
   "published": true,
   "format_revision": 2
 }
