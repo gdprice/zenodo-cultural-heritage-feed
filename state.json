@@ -1,5 +1,20 @@
 {
   "records": {
+    "25693211": {
+      "id": "25693211",
+      "title": "Artificial Intelligence Tools and Information Seeking Behaviour among Secondary School Students in the Utilisation of School Libraries in Port Harcourt, Rivers State",
+      "description": "AbstractThis study investigated Artificial Intelligence (AI) tools and the information-seeking behaviour of secondary school students in the use of school libraries in Port Harcourt, Rivers State. A descriptive survey research design was adopted for the study. The target population was 70, comprising secondary school students in Port Harcourt, Rivers State. A purposive sampling technique was used to select Senior Secondary School 3, and a structured questionnaire was used as the instrument for data collection. Data collected were analysed using the mean and standard deviation. The findings revealed that secondary school students utilised various AI tools, including ChatGPT, Google Gemini, Grammarly, and other AI-powered applications, but not QuillBot, for academic purposes. The study also found that students demonstrated positive information-seeking behaviour by using differentinformation sources to support their learning activities. Furthermore, the findings showed that AI tools influence students’ information-seeking behaviour by improving the speed and convenience of information retrieval while reducing dependence on some traditional library resources. The study identified challenges associated with AI use, including inaccurate information, limited internet access, inadequate knowledge of AI applications, limited access to digital devices, and overdependence on AI-generated information. The study concluded that Artificial Intelligence tools have become significant resources influencing how secondary school students search for and utilise information. However, AI should complement rather than replace school libraries, as libraries remain essential for promoting information literacy and access to credible resources. The study recommended that school libraries should integrate AI-related skills into information literacy programmes, while schools should provide adequate digital infrastructure and guidance to promote responsible use of AI technologies among students.",
+      "authors": [
+        "Nyemezu, Chidaka O."
+      ],
+      "doi": "10.5281/zenodo.25693211",
+      "created": "2026-12-27T17:17:46.474054+00:00",
+      "updated": "2026-12-27T17:17:46.763093+00:00",
+      "publication_date": "2026-10-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25691195": {
       "id": "25691195",
       "title": "From Incentive Compatibility to Justified Symbiosis: The Normative Foundations of Symbiotic Intelligence",
@@ -7854,25 +7869,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24812433": {
-      "id": "24812433",
-      "title": "منشور پیشنهادی حفظ میراث انسانی و مسئولیت تاریخی هوش مصنوعی (نسخه ۱.۱)",
-      "description": "این سند با عنوان «منشور پیشنهادی حفظ میراث انسانی و مسئولیت تاریخی هوش مصنوعی»، چارچوبی راهبردی و مستقل برای تنظیم رابطه متقابل و منصفانه میان انسان و هوش مصنوعی ارائه می‌دهد. محورهای اصلی این منشور شامل پاسداشت حقوق فکری و منشأ دانش انسانی، هشدار نسبت به خطر وابستگی کامل حافظه علمی و تمدنی بشر به زیرساخت‌های دیجیتال و هوش مصنوعی، و ارائه راهکار بنیادین برای نگهداری نسخه‌های مستقل و آفلاین از آثار و میراث بشری است.  \nEnglish Abstract:\nThis independent policy charter, titled \"Proposed Charter for the Preservation of Human Heritage and the Historical Responsibility of Artificial Intelligence,\" outlines a framework for a fair and reciprocal relationship between humanity and AI. It emphasizes protecting intellectual property and the human origins of knowledge, addressing the strategic risk of relying solely on AI infrastructure for human cultural and scientific memory, and proposing the preservation of independent, offline archives of human heritage.  ",
-      "authors": [
-        "heravi, Ebrahim"
-      ],
-      "doi": "10.5281/zenodo.24812433",
-      "created": "2026-12-04T10:14:39.462361+00:00",
-      "updated": "2026-12-06T19:52:51.763038+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T16:26:02.401539Z",
-  "feed_updated": "2026-12-27T16:26:02.401539Z",
+  "last_checked": "2026-12-27T17:25:37.321272Z",
+  "feed_updated": "2026-12-27T17:25:37.321272Z",
   "published": true,
   "format_revision": 2
 }
