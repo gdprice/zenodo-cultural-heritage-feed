@@ -1,5 +1,38 @@
 {
   "records": {
+    "25684904": {
+      "id": "25684904",
+      "title": "From Information Pages to Intelligent Ecosystems: A Conceptual Analysis of Web Evolution and Its Implications for Libraries",
+      "description": "Abstract\nThe evolution of the World Wide Web is often summarized through four labels—Web 1.0, Web 2.0, Web 3.0 and Web 4.0—but these labels describes overlapping directions rather than universally standardized technical generations. This conceptual paper reframes the transition as a change in the relationship among information, participation, meaning, agency and governance. It examines how static publishing gave way to participatory platforms, how semantic and decentralized approaches sought to improve data integration and user control, and how artificial intelligence, connected devices and intelligent agents are contributing to a more context-aware web. A library-centred analytical lens is used to consider how these changes affect discovery, metadata, reference services, personalization and research support. The paper proposes a five-dimension comparison model—interaction, data structure, system agency, user control and accountability—and uses it to identify both opportunities and risks. The analysis suggests that the most useful way to understand Web 4.0 is not as a settled version number but as an emerging combination of intelligent, connected and potentially autonomous services. For libraries, adoption should be guided by evidence, privacy, accessibility, professional judgement and human oversight. As a conceptual study, this paper reports no original survey or experimental results; its proposed model requires future validation.\n ",
+      "authors": [
+        "Salwe, Sanjay Madhukarrao"
+      ],
+      "doi": "10.5281/zenodo.25684904",
+      "created": "2026-12-27T11:20:25.423099+00:00",
+      "updated": "2026-12-27T11:20:25.710907+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25684120": {
+      "id": "25684120",
+      "title": "MERLION-Bench: claim-level benchmark of text reliance and error propagation in VLM descriptions of historical photographs (data, evaluation suite, model outputs, code)",
+      "description": "MERLION-Bench measures whether vision-language models (VLMs) describe historical photographs from the pixels or from the caption printed on them. This record is the frozen archival mirror of the public repository lin-du/MERLION-Bench at release v1.0.0 (ground-truth snapshot 2026-07-20; release built 2026-12-15). It accompanies the paper Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs by Lin Du, Haolin Li, Deqian Kong and Zhuangzhuang Song (AAAI-27, Special Track on AI for Social Impact; arXiv:2612.33987; project page lin-du.github.io/MERLION-Bench). A Parquet mirror of every table is on the Hugging Face Hub at huggingface.co/datasets/lin-du/MERLION-Bench.Contents. (1) A claim-level factuality corpus: 59,394 atomic claims in 13 categories from 748 annotated Singapore postcards and photographs (782 images, c. 1880-1970, digitized collection of NUS Libraries), each with a verdict from a two-stage protocol (an AI reviewer with cited evidence, then trained research assistants correcting by exception; 14,228 claims carry explicit expert rulings). (2) A caption-perturbation layer: 95,754 re-verified claims from the same images with all embedded text masked (Text-Cut, TCT) or a real but wrong place name stamped on (Renamed, RNM), with the human-verified planted-name manifest. (3) An evaluation suite of six automatically scorable tasks (T1, T2, T3, T6, T7, T8) with items, gold labels, the frozen response caches of eight VLMs (Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, GPT-5.6 Sol, Claude Opus 4.8, Qwen3.7 Plus, SEA-LION v4.5 27B, Llama 4 Maverick, Mistral Large 3) and an off-panel control, leaderboards and diagnostic tables, scoring code, pipeline notebooks, the datasheet, the codebook and the technical appendix (Appendices A to L).Images. The photographs and postcards belong to the digitized collection of NUS Libraries (National University of Singapore) and are not included in this record; every table joins on the collection identifier spc_id, and the masking and stamping notebooks together with the human-verified planted-name manifest allow holders of the originals to rebuild the perturbed images and rescore every task.Licenses. Data and evaluation materials (data/, eval/, paper/, datasheet.md, codebook.md, VERSION.json, MANIFEST.sha256) are released under CC BY-NC 4.0, the license recorded for this record. Code (code/ and analysis/) is released under the MIT License; see the LICENSE file in the archive.Funding. Heritage Research Grant HRG-072 of the National Heritage Board, Singapore (\"AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform\").Citation. Please cite the paper (arXiv:2612.33987; AAAI-27) for the work and this record's DOI for the data. Corrections are accepted through the repository's issue tracker; each released snapshot is versioned, and this archive guarantees the frozen snapshot.",
+      "authors": [
+        "Du, Lin",
+        "Li, Haolin",
+        "Kong, Deqian",
+        "Song, Zhuangzhuang"
+      ],
+      "doi": "10.5281/zenodo.25684120",
+      "created": "2026-12-27T10:39:44.925259+00:00",
+      "updated": "2026-12-27T10:39:45.131970+00:00",
+      "publication_date": "2026-12-15",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25683250": {
       "id": "25683250",
       "title": "AI-based Library Services and Resources in the Affiliated Colleges of RTM Nagpur University, Nagpur, with Special Reference to Nagpur District",
@@ -26,6 +59,21 @@
       "created": "2026-12-27T09:30:48.099681+00:00",
       "updated": "2026-12-27T09:30:48.542531+00:00",
       "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25682448": {
+      "id": "25682448",
+      "title": "Artificial Intelligence and Traditional Machine Learning to Deep Neural Networks: A Study for Social Implications",
+      "description": "There are intriguing opportunities on the road to broad usage of artificial intelligence, as well as challenges that must be solved in order to use machine learning and artificial intelligence technology in industries. On the basis of Google Scholar data, this work systematizes artificial intelligence sections and analyzes the dynamics of changes in the number of scientific papers in machine learning sections. The process of data collection and calculation of dynamic indicators of changes in publication activity, such as the growth rate and acceleration of growth of scientific publications, is presented in detail. Particularly evident in the analysis of publishing activity was the high level of interest in current transformer models, the production of datasets for specific industries, and a significant growth in interest in explainable machine learning approaches. As indicated by the negative correlation between the number of publications published and the number of articles published in a given year, relatively minor study topics are gaining an increasing amount of attention. Results demonstrate that, despite the method's limitations, it is possible to (1) identify rapidly expanding fields of research, irrespective of the number of papers published, and (2) anticipate publication activity in the short term with sufficient accuracy for practical purposes. Results for more than 400 search queries relating to designated study topics and the application of machine learning models to industries are presented in this article in a single document. The suggested method assesses the growth and fall of scientific areas that are related with specific key phrases in terms of their dynamics of growth and decline. It does not necessitate access to huge bibliometric archives and enables for the generation of quantitative estimates of dynamic indicators in a reasonably short time frame.Published in Asian Journal of Humanity, Art and Literature. Publisher version.",
+      "authors": [
+        "Mahesh Babu Pasupuleti"
+      ],
+      "doi": "10.18034/ajhal.v7i2.622",
+      "created": "2026-12-27T09:29:27.694590+00:00",
+      "updated": "2026-12-27T11:05:23.158512+00:00",
+      "publication_date": "2020-12-31",
       "rules": [
         "AI and cultural heritage"
       ]
@@ -7822,62 +7870,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24305321": {
-      "id": "24305321",
-      "title": "Descubriendo el pasado con inteligencia artificial: Un sistema RAG para datos arqueológicos",
-      "description": "Esta presentación describe el desarrollo de un sistema de generación aumentada por recuperación (RAG) para consultar datos arqueológicos de IDEArq, la Infraestructura de Datos Espaciales de Investigación Arqueológica, alojada en la infraestructura de datos EXEA del CCHS-CSIC. El corpus incluye 525 artículos científicos (2000-2024) en cinco idiomas y una capa GeoJSON con 4.478 yacimientos con dataciones de radiocarbono. Se detalla la arquitectura del sistema (indexación en chunks, embeddings multilingües, recuperación vectorial, híbrida y multiquery, reranking y modelos de lenguaje de pequeño tamaño ejecutados en local) y su evaluación con las métricas MRR, hit@10 y el marco RAGAS. Los resultados muestran que la recuperación vectorial no basta para todas las consultas: los fragmentos de texto desplazan a los registros de yacimientos, y el modelo inventa o aproxima distancias y fechas. Como solución se propone una arquitectura con un router determinista y dos rutas: una documental, enriquecida con un grafo bibliográfico RDF/SPARQL, y una espacial, con filtros sobre el GeoJSON y cálculos geográficos auditables en Python. Para mejorar esta ruta espacial, actualmente se encuentra en desarrollo un agente que utiliza una interfaz de línea de comandos en Python, determinista y no basada en un LLM, que realiza los cálculos con las bibliotecas GeoPandas, Shapely y PyProj. El LLM se limita a elegir la operación, leer el resultado y redactar la respuesta, y el comando ejecutado se muestra para poder auditar el cálculo. El agente trabaja con datos descargados una sola vez y consultados después desde una caché local sin conexión: los núcleos de población y las unidades administrativas, obtenidos de la API-Features del Instituto Geográfico Nacional (IGN) y almacenados en una base de datos SQLite; más la capa GeoJSON de yacimientos de IDEArq. Los resultados indican que añadir componentes no mejora necesariamente el sistema y que recuperar bien no garantiza responder bien. Entre las líneas futuras figura integrar el agente espacial con el RAG documental y la colección de “lugares nombrados” del Nomenclátor Geográfico Básico de España del IGN.",
-      "authors": [
-        "Aguayo Jara, Elena",
-        "Hermida, Nuria",
-        "Vicent García, Juan Manuel",
-        "Vilches-Blázquez, Luis M."
-      ],
-      "doi": "10.5281/zenodo.24305321",
-      "created": "2026-12-03T18:38:19.683039+00:00",
-      "updated": "2026-12-03T18:38:20.362100+00:00",
-      "publication_date": "2026-11-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24792364": {
-      "id": "24792364",
-      "title": "Estimator-Aware Qualification of LROC NAC Crater Morphometry under Quality-Screening Variations: Code and Reproduction Data",
-      "description": "Code and reproduction data accompanying the manuscript on LROC NAC crater morphometry under quality-screening variations. The archives contain the research software, an independent reference implementation, frozen processed grids for 72 targets, saved policy inputs, certificates, witnesses, and verification records. The reproduction guide distinguishes independent computation on processed grids, reconstruction of three representative native windows, and checks of saved outputs. Author-owned software is MIT-licensed and author-owned data and documentation are licensed under CC BY 4.0. Source-product rights and citations are recorded per file. The aligned-observation companion archive is outside this public release.\n \nThe companion software is published at https://github.com/YuZifeng2022/lroc-crater-morphometry-qualification/releases/tag/v1.0.0 (Git commit a08bdb931de3e6246fc1fdd4a70d216721977137). The SHA-256 inventory and file-level rights schedule are included with the deposit.",
-      "authors": [
-        "Yu, Zifeng",
-        "Ren, Fantao",
-        "Wang, Jianlei",
-        "Zheng, Nanning",
-        "Jiang, Caigui"
-      ],
-      "doi": "10.5281/zenodo.24792364",
-      "created": "2026-12-03T18:36:20.468333+00:00",
-      "updated": "2026-12-03T18:36:20.942568+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24643052": {
-      "id": "24643052",
-      "title": "A Gaussian-channel upper bound on the number of Legendre pairs",
-      "description": "A Legendre pair consists of two sign sequences whose periodic autocorrelations sum to −2 at every nonzero shift. As v tends to infinity through odd integers, the number of ordered Legendre pairs of length v with both row sums equal to 1 is at most 2^{(0.894463+o(1))v}. The Fourier powers of the two rows have constant sum across nonzero frequencies. Using this identity and independent random sign changes, we find at each length a single family of at most this size containing a row of every pair. Each such row fixes its partner's autocorrelation. A uniform fibre bound leaves only subexponentially many partners. Using a modulo-two count of partners in the same argument gives the self-contained exponent 1.394463. For individual rows of sum 1 whose Fourier powers at nonzero frequencies are at most twice their mean, the counting exponent is at most 0.913228, or 0.895058 when those powers have nonpositive third central moment.\nEach of the 39 numbered statements was compared with its formal statement in Lean 4.19.0 with Mathlib. Theorem 5.4(2) proves lower bounds of 64 centred classes and 16,320 rows, and the implication from the exact class count to the exact row count. Cheng's census supplies the exact class count. Proposition 3.9(2), Corollary 4.7, and the asymptotic part of Proposition 5.3 take the uniform cyclic autocorrelation-fibre bound supplied by Theorem 1.2 of doi:10.5281/zenodo.24643042 as an explicit hypothesis. Theorem 5.1(2) and the all-odd-length clauses of Corollary 5.2 and Theorem 6.4(3) take a unit-circle Littlewood upper flatness hypothesis supplied by either cited preprint. The Lean proofs use only Lean's three standard axioms (propext, Classical.choice, and Quot.sound). The native replay checked the saved declarations with the Lean kernel, the 38 theorem modules with a fresh kernel, and the 39 theorem roots with Nanoda 0.4.17. The edition record binds the native receipt to this manuscript and supplement. The numerical checks rerun on the sources in this archive.\nThis record contains the article PDF and a public supplement archive. The supplement holds the LaTeX source and bibliography, the complete Lean 4.19.0 formalization with its statement map, pinned dependency and checker metadata, replay scripts, the native replay receipt and edition record, the rational witness banks and claim map, and standard-library Python programs that verify the archive inventory and replay the exact integer-arithmetic certificates without Lean.\nThe article, bibliography, documentation and original mathematical data are licensed under CC BY 4.0, and the Python programs, Lean sources and reusable TeX support files under the MIT License. The archive's license file gives the exact terms for each part. The fonts embedded in the PDF (Latin Modern and AMS fonts) keep their own licenses.\nUse of generative AI. Generative AI tools assisted with the mathematics, proofs, programs and text. The author is responsible for all content.",
-      "authors": [
-        "Blackthorn, Benedek"
-      ],
-      "doi": "10.5281/zenodo.24643052",
-      "created": "2026-12-03T18:29:03.225336+00:00",
-      "updated": "2026-12-03T18:29:04.214475+00:00",
-      "publication_date": "2026-12-01",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T10:25:27.983015Z",
-  "feed_updated": "2026-12-27T10:25:27.983015Z",
+  "last_checked": "2026-12-27T11:25:29.459461Z",
+  "feed_updated": "2026-12-27T11:25:29.459461Z",
   "published": true,
   "format_revision": 2
 }
