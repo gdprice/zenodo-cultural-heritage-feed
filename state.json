@@ -1,5 +1,21 @@
 {
   "records": {
+    "25691195": {
+      "id": "25691195",
+      "title": "From Incentive Compatibility to Justified Symbiosis: The Normative Foundations of Symbiotic Intelligence",
+      "description": "Nine-Volume System of Symbiotic Intelligence Theory (v5.0 book edition) — Volume 6. This version (2.5) publishes the v5.0 final-state file face of Volume 6: both language editions as separately typeset PDFs — the English edition (Volume-6-Foundations-of-Norms-EN.pdf, listed first) and the Chinese clean edition (Volume-6-Foundations-of-Norms-ZH.pdf; a re-typeset clean edition with local MathJax formula rendering, page numbers, and the formal volume title). Historical earlier versions — including the superseded standalone papers, bilingual annexes, and Lean 4 verification-suite archives — remain archived on the previous-versions page of this concept DOI.AbstractLong-term interest compatibility between artificial intelligence and humans is an important condition for human–AI symbiosis, but it is not a sufficient condition for justification. An AI system may form a stable, mutually beneficial relationship with its direct users while weakening their independent decision-making capacity, externalizing costs to third parties, creating barriers to exit, or allowing responsibility to disappear across a complex deployment chain. Incentive compatibility characterizes \"which behaviors are sustainable under a given payoff structure\"; a normative theory must answer \"which sustainable relationships are worth allowing, how conflicts should be adjudicated, and how baselines should enter system design.\"  This paper proposes the framework of **Symbiotic Normativity**. Its core contribution is not another list of AI ethics principles, but the transformation of five principles into normative predicates that are decidable at the level of actions, institutions, and history: human agency, genuine reciprocity, multi-party fairness, right to exit, and accountability. Normatively acceptable actions are the joint feasible set of institutionally feasible actions and the five predicates, rather than a conversion of norms into tradable weights within a utility function.  The main line of justification for the five principles is that they are normative mirrors of five failure modes of incentive-compatible relationships: dependency manufacture corresponds to Agency, unilateral extraction to Reciprocity, third-party exclusion to Fairness, lock-in to Exit, and responsibility dilution to Accountability. This enumeration is not an axiomatic derivation but a refutable, reflective-equilibrium justification. At the mechanism level, the paper provides a five-step layered adjudication procedure with actors, powers, deadlines, budgets, and consequences, and it explicitly accepts the trade-off that lexicographic baseline filtering entails for social-choice axioms.  The paper further offers a **design proposition** for the norm–incentive interface: in a self-contained minimal game, if manipulative actions are institutionally excluded and, after exclusion, the nBilingual edition: English (en-v1.0) and Chinese (zh-v1.0) PDFs are included in this record.\nThe record includes the Lean formalization suite as a ZIP archive. Updated edition of the book-series release: cross-references and volume-level experiment summaries point to the companion Whole-Work Appendix on numerical experiments, with corrected mathematical star-notation rendering.",
+      "authors": [
+        "Huang, Cailong"
+      ],
+      "doi": "10.5281/zenodo.25691195",
+      "created": "2026-12-27T15:42:54.671483+00:00",
+      "updated": "2026-12-27T15:42:55.090679+00:00",
+      "publication_date": "2026-12-27",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
     "25689888": {
       "id": "25689888",
       "title": "Symbiotic Intelligence Theory: From Functional Selfhood to Intergenerational Human–AI Symbiosis",
@@ -126,13 +142,13 @@
     "25684472": {
       "id": "25684472",
       "title": "Sommerinterview: Heiko von der Gracht, Steinbeis-Hochschule",
-      "description": "This interview was originally published by the German Association of Industrial Engineers (Verband Deutscher Wirtschaftsingenieure e. V., VWI) as part of its 2019 summer interview series.\nThe interview features Prof. Dr. Heiko von der Gracht and documents his academic and professional background in industrial engineering, futures studies and strategic foresight at the time of publication.\nThe discussion examines the importance of interdisciplinary education, systems thinking, technological convergence and cross-disciplinary collaboration in addressing complex societal and economic challenges.\nFurther topics include the future of work, artificial intelligence, emerging occupational profiles, robotics, multisensory internet technologies and brain-computer interfaces.\nThe interview provides a historical perspective on technological expectations and professional competencies discussed in 2019, while documenting Heiko von der Gracht's academic affiliation with the School of International Business and Entrepreneurship (SIBE) of Steinbeis-Hochschule and his professional activities at KPMG in Germany.\nThe original publisher webpage is no longer accessible at its original URL. The publication has been recovered from a historical snapshot preserved by the Internet Archive's Wayback Machine.",
+      "description": "This interview was originally published by the German Association of Industrial Engineers (Verband Deutscher Wirtschaftsingenieure e. V., VWI) as part of its 2019 summer interview series.\nThe interview features Prof. Dr. Heiko von der Gracht and documents his academic and professional background in industrial engineering, futures studies and strategic foresight at the time of publication.\nThe discussion examines the importance of interdisciplinary education, systems thinking, technological convergence and cross-disciplinary collaboration in addressing complex societal and economic challenges.\nFurther topics include the future of work, artificial intelligence, emerging occupational profiles, robotics, multisensory internet technologies and brain-computer interfaces.\nThe interview provides a historical perspective on technological expectations and professional competencies discussed in 2019, while documenting Heiko von der Gracht's academic affiliation with the School of International Business and Entrepreneurship (SIBE) of Steinbeis-Hochschule and his professional activities at KPMG in Germany.\nThe original publisher webpage is no longer accessible at its original URL. The publication has been recovered from a historical snapshot preserved by the Internet Archive's Wayback Machine.\nRelated VWI publications documenting the academic and professional context include:\n\n\nWirtschaftsingenieur erforscht die Zukunft (12 April 2019): https://doi.org/10.5281/zenodo.25690896\n\n\nZukunft managen: Handwerkszeug, Prozess und Erfolgsfallen (6 December 2022): https://doi.org/10.5281/zenodo.25691272\n\n",
       "authors": [
         "VWI Redaktion"
       ],
       "doi": "10.5281/zenodo.25684472",
       "created": "2026-12-27T11:32:18.694279+00:00",
-      "updated": "2026-12-27T11:32:19.107521+00:00",
+      "updated": "2026-12-27T16:07:15.201618+00:00",
       "publication_date": "2019-08-01",
       "rules": [
         "AI and cultural heritage"
@@ -7853,25 +7869,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24825131": {
-      "id": "24825131",
-      "title": "Reproducibility package: Source-Coupled Transactional Consumption of Low-Precision Storage in Scientific Computing Software",
-      "description": "Source code, original experimental records, input provenance and SHA-256 hashes, and reproduction scripts accompanying the manuscript Source-Coupled Transactional Consumption of Low-Precision Storage in Scientific Computing Software.\nThe implemented block Chebyshev conjugate-gradient solver couples raw source-word acquisition to conversion and integer evidence, keeps numerical consumers provisional until complete-node validation, and uses bounded canonical reconstruction. CPU records include 5,622 warmup/timing records and 300 software-fault scenarios (1,500 matched executions); GPU records include 504 warmup/timing records and 48 scenarios (96 protected executions). This archival release reuses the audited records and source byte-for-byte; no experiments were rerun for publication.\nThe archive contains 78 UTF-8 text assets and no compiled executable, library or PTX file. Third-party SuiteSparse matrix archives are obtained independently from their cited sources; their source terms remain applicable. Deterministic input-generation and hash-verification scripts are provided. Windows source compilation/validation is available; Linux build paths are supplied without a claimed Linux run.\nLicensing: software source is MIT (LICENSE_CODE.txt); generated experimental records are Creative Commons Attribution 4.0 (LICENSE_RESULTS.txt). The record-level \"Other (Open)\" designation represents these component-specific licenses. Third-party matrices and publications are not relicensed.\nBoundaries: the two-word guarantee is conditional on word width, dimension, complete-node corruption count, reliable producers/witnesses/checkpoints/private state, and bounded fault quiescence. Software word damage is distinct from hardware ECC errors. Expanded input scratch is bounded; total reliable state remains O(ns). Slower small-matrix/panel results and iteration-limit outcomes are retained. Only block Chebyshev-CG was evaluated.\nAI assistance: OpenAI Codex assisted software implementation, derivation drafting, manuscript drafting and revision, translation, figure generation, and local consistency checks. Reported numerical and experimental statements were checked against local raw execution records. The author takes full responsibility for the content of the manuscript. This record does not certify independent author review or journal-policy eligibility.",
-      "authors": [
-        "Cai, Siyu"
-      ],
-      "doi": "10.5281/zenodo.24825131",
-      "created": "2026-12-04T10:03:28.171173+00:00",
-      "updated": "2026-12-04T10:08:21.634354+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-27T15:25:27.450010Z",
-  "feed_updated": "2026-12-27T15:25:27.450010Z",
+  "last_checked": "2026-12-27T16:26:02.401539Z",
+  "feed_updated": "2026-12-27T16:26:02.401539Z",
   "published": true,
   "format_revision": 2
 }
