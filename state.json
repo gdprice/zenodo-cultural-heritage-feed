@@ -1,5 +1,22 @@
 {
   "records": {
+    "25713641": {
+      "id": "25713641",
+      "title": "Adversarial Robustness of Plagiarism Detection Systems in Nigerian Universities: An Evaluation of Evasion Vulnerability Under Paraphrase Attacks",
+      "description": "Plagiarism detection systems are increasingly used in Nigerian universities to enforce academic integrity, yet their robustness against deliberate paraphrase attacks remains poorly characterised. Rather than reporting a new corpus experiment, the analysis synthesises the adversarial text-matching literature with the institutional and governance context of Nigerian higher education, and derives a bounded vulnerability profile for the detection architectures most commonly deployed there. The central result is that paraphrase attacks succeed not because detectors are poorly engineered but because the similarity metrics they rely on are structurally insensitive to meaning-preserving transformation: lexical overlap measures are defeated by synonym substitution and clause reordering, while embedding-based measures remain vulnerable to adversarial perturbations that preserve surface fluency. Robustness is a function of the mismatch between the invariance class of the detector and the transformation class of the attacker, and this mismatch is widest where institutions rely on single-metric, threshold-based systems without human adjudication. The analysis yields a governance-relevant conclusion: robustness claims must be specified relative to an attack model, and Nigerian universities should treat detection scores as probabilistic evidence within a layered integrity process rather than as definitive proof of misconduct. The scope is bounded to English-language text matching and does not extend to cross-lingual or code-mixed submissions.",
+      "authors": [
+        "Okafor, Chinedu",
+        "Bello, Aisha",
+        "Adeyemi, Tunde"
+      ],
+      "doi": "10.5281/zenodo.25713641",
+      "created": "2026-12-28T10:25:33.582729+00:00",
+      "updated": "2026-12-28T10:25:33.949240+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25707845": {
       "id": "25707845",
       "title": "The Indexed Steppe: Talk Companion, Dataset and Kit for Auditing Consumer AI on Uneven Archives",
@@ -72,7 +89,7 @@
       ],
       "doi": "10.5281/zenodo.25707815",
       "created": "2026-12-28T06:45:54.494766+00:00",
-      "updated": "2026-12-28T06:45:54.768690+00:00",
+      "updated": "2026-12-28T09:59:57.249265+00:00",
       "publication_date": "2026-12-28",
       "rules": [
         "AI and cultural heritage"
@@ -7838,30 +7855,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24846898": {
-      "id": "24846898",
-      "title": "Orphan Drug Development for Rare Diseases: Therapeutic Challenges, Translational Strategies, and Global Health Equity",
-      "description": "Orphan drug development for rare diseases presents unique challenges that require targeted scientific, economic, and policy-based responses. With over 300 million individuals globally affected by rare diseases, the need for effective therapies is urgent. However, development is hindered by limited biological understanding, small patient populations, and difficulties in clinical trial recruitment. High research and development costs and inconsistent market incentives further discourage investment, especially in low- and middle-income countries (LMICs). Ethical concerns around access and affordability deepen disparities. To address these issues, legislative measures such as the U.S. Orphan Drug Act and similar policies in the EU and Japan offer benefits like market exclusivity and expedited regulatory review. Advances in genomic sequencing, artificial intelligence, and real-world data are enhancing diagnostics and drug discovery. Collaborative research models, adaptive trial designs, and decentralized clinical trials improve feasibility and inclusivity. Equity-driven frameworks such as tiered pricing and support for local manufacturing are critical to expanding access in LMICs.This article examines the interconnected challenges of orphan drug development and outlines evidence-based strategies to improve therapeutic innovation and global access. A coordinated, multisectoral effort is essential to ensure that the benefits of precision medicine and translational research extend beyond high-income countries and contribute to global health equity.",
-      "authors": [
-        "Lawal, Olabisi Promise",
-        "Orobator, Enibokun Theresa",
-        "Dorcas, Sokoya Itunuoluwa",
-        "Ezeamii, Victor Chiedozie",
-        "Foster-Pagaebi, Evelyn",
-        "Attahiru, Muhammad"
-      ],
-      "doi": "10.69739/jlsph.v1i1.538",
-      "created": "2026-12-04T21:43:24.015962+00:00",
-      "updated": "2026-12-04T21:43:24.247904+00:00",
-      "publication_date": "2025-06-20",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-28T09:30:03.338477Z",
-  "feed_updated": "2026-12-28T09:30:03.338477Z",
+  "last_checked": "2026-12-28T10:25:52.474660Z",
+  "feed_updated": "2026-12-28T10:25:52.474660Z",
   "published": true,
   "format_revision": 2
 }
