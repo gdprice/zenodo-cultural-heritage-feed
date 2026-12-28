@@ -1,5 +1,20 @@
 {
   "records": {
+    "25726272": {
+      "id": "25726272",
+      "title": "Can You Trust AI Information?",
+      "description": "Can you trust AI? Is ChatGPT accurate? AI chatbots can give useful answers, but they can also be wrong or make things up, including references. This short paper explains why AI gets things wrong and how to fact-check AI answers, drawing on the book Artificial Intelligence for Libraries and survey research with 236 students at U.S. universities.\n\nShort answer: use AI as a starting point and verify before relying on it\nEvidence: student confidence in, and satisfaction with, AI compared with other sources\nPractical guide: six steps for checking AI-generated information\nLimits: the research did not test the accuracy of AI answers\n\nQuestions this paper addresses: Can I trust what AI tells me? Is AI information accurate? Can you trust AI answers? How do I check if AI is correct? Do college students trust AI? Is ChatGPT accurate? Why does AI get things wrong? Does AI make up sources?",
+      "authors": [
+        "Lund, Brady"
+      ],
+      "doi": "10.5281/zenodo.25726272",
+      "created": "2026-12-28T18:54:24.521297+00:00",
+      "updated": "2026-12-28T18:54:25.357282+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25723310": {
       "id": "25723310",
       "title": "FUTURE DIRECTIONS OF AI-ENABLED LIBRARIES: EMERGING  TECHNOLOGIES AND STRATEGIC TRANSFORMATION",
@@ -7823,27 +7838,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24859720": {
-      "id": "24859720",
-      "title": "Role of Libraries in Preserving Traditional and Folk Music: A Community-Centred Digital Preservation Framework",
-      "description": "Traditional and folk music is a living form of intangible cultural heritage through which communities’ express identity, memory, language, beliefs and social experience. Its continuity is increasingly challenged by migration, urbanisation, changing patterns of cultural participation, the deterioration of analogue recordings and the weakening of intergenerational transmission. Libraries can respond by combining their established expertise in collection development, knowledge organisation and preservation with digital technologies and community-led cultural safeguarding. This conceptual paper examines the role of academic, public, special and community libraries in the preservation of traditional and folk music. It synthesises scholarship and institutional guidance on intangible cultural heritage, sound archives, digital preservation and participatory archiving. On this basis, it develops a four-dimensional framework comprising (1) cultural documentation and contextual description, (2) trustworthy digital preservation, (3) community participation and rights-based governance, and (4) access, learning and intergenerational transmission. The paper argues that digitisation is necessary but insufficient: a recording detached from its performers, language, occasion, customary protocols and community authority may survive technically while losing much of its cultural meaning. Libraries should therefore adopt lifecycle-based preservation policies, interoperable metadata, sustainable storage, informed-consent procedures and shared decision-making arrangements. Artificial intelligence may improve discovery and preliminary description, but human and community validation remains essential, particularly for under-represented languages and culturally specific forms. The proposed framework offers a basis for institutional planning and future empirical evaluation. It positions libraries not merely as custodians of recorded sound, but as accountable partners in sustaining living musical heritage.",
-      "authors": [
-        "Rakesh Pant",
-        "Manoj Pandey",
-        "Dwijesh Upadhyay"
-      ],
-      "doi": "10.58806/ijmir.2026.v3i12n01",
-      "created": "2026-12-05T10:29:25.564726+00:00",
-      "updated": "2026-12-05T10:29:25.794746+00:00",
-      "publication_date": "2026-12-05",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-28T18:28:31.758606Z",
-  "feed_updated": "2026-12-28T17:25:19.088702Z",
+  "last_checked": "2026-12-28T19:25:25.851210Z",
+  "feed_updated": "2026-12-28T19:25:25.851210Z",
   "published": true,
   "format_revision": 2
 }
