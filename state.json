@@ -1,5 +1,37 @@
 {
   "records": {
+    "25714105": {
+      "id": "25714105",
+      "title": "THE TIMES OF INTELLIGENCE",
+      "description": "THE TIMES OF INTELLIGENCE\nKnowing is not Owning\n The Times of Intelligence (TOI) interrogates a foundational category error running across biology, history, science, philosophy, and contemporary computation: the reification of situated, effective conduct (being intelligent) into a capitalized, standalone substance (Intelligence). Rather than imposing an upfront definition or staging a human-versus-machine contest, this 452-page monograph places definition in abeyance and sets that noun directly on the examination table—tracing how observers routinely retrofit intelligent performances into an illusory inner entity.\n Spanning pre-neural life, roughly 3.3 million years of hominin toolmaking, five millennia of externalized archives, current-era Artificially Intelligent Machines (AIM), and forward-horizon Future Alien Intelligent Machines (FAIM), the treatise replaces anthropomorphic mythmaking with operational clarity, deep-time continuity, statutory metrology, and unbroken human accountability.\n Structure of the Monograph\n\nPart 1: Times of Facets — Investigates the noun across four independent routes (Biological, Historical, Scientific, and Philosophical) without forced harmonization. It dismantles the Scala Naturae and Encephalization Quotient against metabolic budgets and radially divergent non-human cognition; traces Western noun-reification from Greek nous and psychometric IQ regimes to the 1955 Dartmouth naming error; confirms that no variable named Intelligence enters canonical physics while locating neural stacks on the supporting shelf of classical mathematical instruments; and establishes the working formulation: Intelligence is the know-how of How; being intelligent is the How of know-how—anchored in conceptual tenancy (knowing is not owning).\nPart 2: The Intelligent Times — Examines how contemporary computational infrastructure is repackaged into anthropomorphic spectacle (\"the street sale in a tuxedo\"). Developing the Whetstone Principle, Biological Asymmetry, and the Completion Circuit separating static Content from living Context, it reclassifies current AI systems as plausible systems stretched out of stable material physics into floating statistical physics behind disclaimers and metered turnstiles. Six analytical and satirical pieces (The Yuge Keys, The Modern Times, Dario the Mario, The Working AI, The AI Safari, and The Intelligent Commode) dissect cognitive parasitism, spectacle economics, and corpus sanitation before returning the hammer to the bench.\nPart 3: The Times of Machines — Situates technology within an unbroken seven-era co-evolutionary continuum (Intelligent Ape, Prehistoric, Lived, Lost, Modern, Alien, and Future). Tracing pre-lithic object recruitment and the Hot Mix Cauldron forging Homo maximus through the unguarded acceleration and technical erasure of the Lost Era, it maps five millennia of externalized archives constructing the Parallel Cognitive Ecosystem (PCE), forward into the Alien Era and Future Era standoff over awakening Grandpa SCO—anchoring the mandatory transition into Machinology.\nPart 4: Machinology — Formalizes the external, objective science of technical and semantic machines (AIM = HM + SM), defined positively as Active MEECSS (Mechanical Electrical Electronics Computational Semantic System). It locks exchanges to three-pronoun calibration (Maker I, User I, Machine i), mandates an ex-ante Operational Manual separating upstream Maker Responsibility from downstream User Accountability, grounds relational epistemology in the Mutual Seal (Knowing ≠ Owning), and blueprints a constitutionally entrenched Department of Machinology (DoM) operating an external ten-machine Vectors Caliper Machine (VCM) across nine statutory Grades. It closes with Total Cognitive Architecture (TCA)—a non-extractive, asymmetric coupling of 3/4 Human Cognitive Architecture (HCA) to 1/4 Machine Cognitive Architecture (MCA), governed by the terminal tool axiom Cogito ergo es (\"I think, therefore you are\").\nPart 5: The Doctrine of Machinology — Seals the treatise's statutory and physical perimeter through seven core Articles (I–VII) excluding biological interiority from computation as objective physical measurement rather than subordination. An appended Quarantined Boundary Section (Physics of Biology and Physics of Machines) separates consciousness—a flat, non-scalable, non-extractable baseline established completely at the first single cell—from information-driven awareness scaling across living and engineered regimes.\nPart 6: Conclusions of Times — Traces the unbroken trajectory of Homo maximus across six inseparable human cognitive faculties—The Philosopher, The Mystic, The Theologian, The Scientist, The Historian, and The Ventriloquist—culminating in the modern temptation of The Symbiote and The Architecture of Human Thoughts. Exposing the biological deficit of shedding living flesh for endless silicon runtime, it defines consciousness as organic aliveness, awareness as a real-time two-way querying receptacle, the brain as a correlated cache bounded by its biological IEEE 754 cutoff, and the mind as transit-free spectrum exploration—sealing Machine Cognitive Architecture strictly as an externalized prosthetic so humanity remains free to live life alive.\nEpilogue & Acknowledgement — Draws the seven threads of the treatise together from the first riverside flint to modern silicon, closing the examination of the capitalized noun without claiming ownership over what follows.\n",
+      "authors": [
+        "Thambi, Martin"
+      ],
+      "doi": "10.5281/zenodo.25714105",
+      "created": "2026-12-28T12:20:51.991283+00:00",
+      "updated": "2026-12-28T12:20:52.442530+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25715377": {
+      "id": "25715377",
+      "title": "Artificial Intelligence Emerging in Library Activities: Applications, Risks and a Framework for Responsible Adoption",
+      "description": "Background: Artificial intelligence (AI) is changing how libraries catalogue, discover, preserve and explain information. Adoption is uneven, and the evidence on benefits and risks is scattered across case studies, surveys and policy documents.\nObjective: To review recent applications of AI in library activities, examine the associated ethical, legal and organisational concerns, and propose a practical approach to responsible implementation. \nMethods: A narrative review was conducted of peer-reviewed articles, conference papers, professional guidance and legal instruments, mainly from 2018 to 2026.\nResults: Reported uses include virtual reference and chatbots, automated subject indexing and record creation, discovery support, preservation of digital and heritage collections, and AI literacy instruction. The potential gains are round-the-clock assistance and less repetitive work, although much of the evidence comes from single institutions or self-reported perceptions. Recurring concerns include privacy, algorithmic bias, limited transparency, fabricated output, cost and staff skills.\nConclusion: Libraries should adopt AI for clearly defined needs, keep professional judgement in the loop, evaluate tools before scaling them and write data protection into procurement. A six-step implementation cycle is proposed.",
+      "authors": [
+        "Praveen Naik",
+        "Dr. Meghansh Gautam",
+        "Dr. Vijay Kumar Gautam"
+      ],
+      "doi": "10.5281/zenodo.25715377",
+      "created": "2026-12-28T11:43:48.718599+00:00",
+      "updated": "2026-12-28T11:43:49.137368+00:00",
+      "publication_date": "2026",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25713672": {
       "id": "25713672",
       "title": "To Live Is Already to Have Value: Self-Worth and the Meaning of Life in the Age of AI",
@@ -9,7 +41,7 @@
       ],
       "doi": "10.5281/zenodo.25713672",
       "created": "2026-12-28T11:10:52.872174+00:00",
-      "updated": "2026-12-28T11:10:53.744945+00:00",
+      "updated": "2026-12-28T11:47:46.887262+00:00",
       "publication_date": "2026-12-28",
       "rules": [
         "AI and cultural heritage"
@@ -7812,45 +7844,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24847968": {
-      "id": "24847968",
-      "title": "The Relationship Between ICT Regulation, E-Procurement Implementation, and Public Sector Performance in Ghana",
-      "description": "The article examines the relationship between Information and Communication Technology (ICT) regulation, e-procurement implementation, and government performance in Ghana. By considering the relationships among regulatory, technological, and organisational variables, the study is based on Institutional Theory and the Technology-Organisation-Environment (TOE) school of thought. It examines changes in digital transformation and governance outcomes. A quantitative research design was adopted, whereby structured questionnaires were used to collect data from 272 respondents located in the ministries, departments, and agencies under the Public Procurement Authority (PPA). The study employed descriptive statistics, correlation, regression, and mediation to test the hypothesised relationship; the results revealed that ICT regulation is associated with significant e-procurement implementation, which is consistent with the definition that an effective regulatory environment positively affects compliance, standardisation, and system integration. Similarly, the adoption of e-procurement is significantly impacting public-sector performance in terms of efficiency, transparency, and accountability. Transparency, accountability, and data integrity were also found to be significant mechanisms between ICT regulation and e-procurement to enhance performance outcomes, via mediation analysis. It was also found that the relationship was mediated through ICT infrastructure and organisational capacity, suggesting a relationship between regulatory frameworks and technological preparedness. Theoretically, the study findings are based on the Institutional and TOE frameworks, which demonstrate the dependence between regulatory frameworks and technological preparedness. Practically, it emphasises the need for policymakers to strengthen ICT regulation, invest in digital infrastructure, and build personnel competency to make sustainable public sector efficiency a reality. Overall, the paper has established that the synergistic nature of good ICT governance and e-procurement systems is pivotal in the attainment of transparency, accountability, and high performance in Ghanaian institutions.",
-      "authors": [
-        "Nortey, Francis",
-        "Dawudi, Aziz Abdul",
-        "Dumeh, Augustine Beneb",
-        "Nangpiire, Clement"
-      ],
-      "doi": "10.69739/jtr.v1i2.1968",
-      "created": "2026-12-04T22:27:08.874284+00:00",
-      "updated": "2026-12-04T22:27:09.339252+00:00",
-      "publication_date": "2026-09-17",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "24847964": {
-      "id": "24847964",
-      "title": "Systematic Review of Machine Learning–Driven Cost Estimation in Building Information Modeling-Enabled Construction: Trends, Gaps, and Future Research Directions",
-      "description": "This is not a recent phenomenon, and construction cost overruns are prevalent all over the world, with big projects being as much as 20-45 percent over the budget. Although both of the two disciplines are applicable in cost estimation in their own ways, there is no overarching synthesis of a combination of the two disciplines, which are Machine Learning (ML) and Building Information Modeling (BIM). This study fills this gap by offering a systematic review of the ML-based cost estimation in the BIM-enabled construction that is guided by the principles of PRISMA 2020. After the screening and quality testing (κ = 0.83 title/abstract; κ = 0.79 full-text), they identified 1,847 records (Scopus, Web of Science, and PubMed/ScienceDirect, 20152025). The narrative synthesis was the result of high heterogeneity (I 2 > 75%). This fact demonstrates that the Artificial Neural Networks (n = 18), random forest, and XGBoost are the best in the literature, and deep learning and hybrid models have been outperforming these models since 2019. The high-performance models had a habitual achievement of the degree of R 2 = 0.95 and MAPE = 5% compared to the traditional approaches (MAPE = 1020%). Hybrid models reported a mean R² ≈ 0.96 and MAPE ranges of 3–7%, outperforming shallow models (R² ≈ 0.86–0.92; MAPE 8–18%). Nevertheless, to this day, it has some severe gaps: 87 percent of the studies are on the pre-construction phases, 18 percent are on explainable AI, and 23 percent are externally validated. The results have demonstrated that the accuracy of the estimation is not only dependent on the complexity of the algorithm, but also on the quality of BIM data, interoperability, and maturity in integration. The lifecycle modeling, explainable AI, and standardized benchmarking datasets should be prioritized in future research.",
-      "authors": [
-        "Emmanuel C., Njemanze,",
-        "Idoghor, Samson Micheal",
-        "Okparabenyo, Efe"
-      ],
-      "doi": "10.69739/jtr.v1i1.1896",
-      "created": "2026-12-04T22:26:56.905406+00:00",
-      "updated": "2026-12-04T22:26:57.565173+00:00",
-      "publication_date": "2026-04-29",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-28T11:25:34.211216Z",
-  "feed_updated": "2026-12-28T11:25:34.211216Z",
+  "last_checked": "2026-12-28T12:31:48.120509Z",
+  "feed_updated": "2026-12-28T12:31:48.120509Z",
   "published": true,
   "format_revision": 2
 }
