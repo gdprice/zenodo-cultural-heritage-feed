@@ -1,5 +1,20 @@
 {
   "records": {
+    "25707845": {
+      "id": "25707845",
+      "title": "The Indexed Steppe: Talk Companion, Dataset and Kit for Auditing Consumer AI on Uneven Archives",
+      "description": "In June 2026, the free tiers of four AI systems (Claude, ChatGPT, Perplexity and Gemini) were asked the same four questions about one event, the fall of the Teke Turkmen fortress of Gökdepe in January 1881. Each question was asked in English, Russian and Turkmen, which gave 48 answers. This record holds a written companion to the October 2026 talk \"The Indexed Steppe,\" the full dataset and a kit that lets readers run the same check on a record of their own.\nThree results stand out. No system produced a Turkmen-language source from within about ten years of the siege, and most said so plainly. False and broken citations came mainly from one system, Gemini, where 16 of 24 links failed. Three of the four systems changed what they were running or how they searched partway through the test, and the best-documented question came after that point, so its weak results cannot be put down to the record itself.\nFiles: the companion (PDF, with the prompts in English), a plain-language slideshow of the whole project (PDF, with charts), the dataset as one workbook (XLSX) and as separate files (the grades for all 48 answers with reasons, the checks on all 107 links, the answer key and the full text of the answers), a blank audit workbook (XLSX), reusable prompts and a README. Start with the slideshow.\nPresented at Dialogues on Central Asia: In Search of Subfields, University of Amsterdam, Panel IV (Digital Media), October 9, 2026, as \"The Indexed Steppe: Consumer AI and Colonial Knowledge Hierarchies in the Global South.\"\nAI use: the four systems were the subjects of the study. The author checked and graded the answers with AI assistance. A paid version of Claude drafted grades and citation checks for the three systems not made by Anthropic, tallied the results and helped prepare these files. The author gave the grades and checked the links for Claude's own answers.",
+      "authors": [
+        "Wizda, Christopher"
+      ],
+      "doi": "10.5281/zenodo.25707845",
+      "created": "2026-12-28T08:43:15.426387+00:00",
+      "updated": "2026-12-28T08:43:16.140092+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25707536": {
       "id": "25707536",
       "title": "Seq 733_ Primary Archival Provenance and Biophysical Fact-Check Audit of the August 1, 2026 Five-Clip Spaceflight Deconditioning & Deep-Space Critique Demonstration: Post-Flight Orthostatic Intolerance Demarcation (64% vs. 80-83%), SANS & Heavy-Ion Limits, Epistemic Quarantine, and Terrestrial Real-Time Optimization (RTO) Governance",
@@ -7843,25 +7858,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24846755": {
-      "id": "24846755",
-      "title": "ChatGPT and Co-Constructed Learning: Postgraduate Perspectives on Using Artificial Intelligence in Higher Education at a Third-Culture University",
-      "description": "Artificial intelligence (AI) is reshaping teaching and learning in higher education (HE), yet its educational meaning is context-dependent. This article reports part of a study of Chinese postgraduate perspectives on generative AI (GenAI), with a specific focus on ChatGPT as a learning technology in an English Medium Instruction (EMI) transnational setting. A mixed-methods study generated insight from 103 postgraduate students at a UK joint-venture university in China, indicating that students positioned ChatGPT as a learning assistant rather than a substitute for learning. Meanwhile, they expressed acute awareness of ChatGPT's academic reliability and accuracy, emphasising the need for verification practices and boundaries between legitimate learning support and inappropriate substitution. Interpreted through the lens of Third Culture Universities (TCUs), an idea describing complex and evolving international campuses, the findings illustrate how GenAI becomes deeply embedded within a learning ecology shaped by imported academic norms, EMI demands, technology, and transnational quality assurance. Rather than advocating prohibition, the study highlights the need for curriculum-integrated guidance, staff development, and explicit AI literacy teaching. It concludes by proposing a curriculum-centred approach that foregrounds responsible use, transparency, and verification as core learning outcomes in the GenAI era.",
-      "authors": [
-        "Day, Michael James"
-      ],
-      "doi": "10.69739/jicte.v1i1.1626",
-      "created": "2026-12-04T21:37:46.156532+00:00",
-      "updated": "2026-12-04T21:37:46.439137+00:00",
-      "publication_date": "2026-04-10",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-28T08:30:18.870717Z",
-  "feed_updated": "2026-12-28T08:30:18.870717Z",
+  "last_checked": "2026-12-28T09:30:03.338477Z",
+  "feed_updated": "2026-12-28T09:30:03.338477Z",
   "published": true,
   "format_revision": 2
 }
