@@ -1,5 +1,20 @@
 {
   "records": {
+    "25755218": {
+      "id": "25755218",
+      "title": "Book of Abstracts: Sixteenth Archival Education and Research Institute (AERI 2024)",
+      "description": "This Book of Abstracts records the Sixteenth Archival Education and Research Institute (AERI 2024), hosted by Sorbonne University Abu Dhabi in partnership with the National Library and Archives of the United Arab Emirates, in Abu Dhabi from 7 to 11 October 2024. It reproduces the Institute's programme as originally scheduled and brings together the abstracts of papers, lightning talks, posters and workshops presented over five days, on archival education, records management, digital preservation, artificial intelligence, displaced and community archives, and archival theory. Abstracts appear where available, in programme order. Where a presentation has since been published in fuller form, a link to that publication follows the abstract.",
+      "authors": [
+        "Chaterera-Zambuko, Forget"
+      ],
+      "doi": "10.5281/zenodo.25755218",
+      "created": "2026-12-29T14:26:17.449673+00:00",
+      "updated": "2026-12-29T14:26:17.658950+00:00",
+      "publication_date": "2026-12-29",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25722586": {
       "id": "25722586",
       "title": "Formalization and Execution of Multi-Criteria Decision Analysis (MCDA) Using Large Language Models: Methodology Development, Executable Prompts and Comparative Testing",
@@ -7821,25 +7836,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24907586": {
-      "id": "24907586",
-      "title": "chauxlab/aibio-gu-supplementary: v1.2.0 — Published version (Medical Research Archives)",
-      "description": "Records the publication of the article in Medical Research Archives, Volume 14, Issue 11 (2026-11-30): Chaux A, Britos P. Artificial Intelligence–Driven Biomarker Discovery in Genitourinary Oncology: An Integrative Review. doi:10.18103/mra.2026.0777 — https://esmed.org/MRA/mra/article/view/8055. README updated with the published citation and status. Datasets, protocol, logs and manuscript files unchanged.",
-      "authors": [
-        "Alcides Chaux, M.D., M.Sc."
-      ],
-      "doi": "10.5281/zenodo.24907586",
-      "created": "2026-12-06T21:40:49.877835+00:00",
-      "updated": "2026-12-06T21:40:50.131563+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-29T14:25:50.406418Z",
-  "feed_updated": "2026-12-29T14:25:50.406418Z",
+  "last_checked": "2026-12-29T15:26:30.443507Z",
+  "feed_updated": "2026-12-29T15:26:30.443507Z",
   "published": true,
   "format_revision": 2
 }
