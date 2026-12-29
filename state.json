@@ -201,6 +201,21 @@
         "AI and cultural heritage"
       ]
     },
+    "25722973": {
+      "id": "25722973",
+      "title": "Il desiderio in formato prompt. Immaginari di genere e pedagogia visuale nell'intelligenza artificiale generativa",
+      "description": "Generative artificial intelligence is commonly described as a tool that translates users’ intentions into images. This account overlooks the historically and culturally situated nature of the visual archives on which generative models are trained. The article offers an educational interpretation of text-to-image systems as devices that do not merely represent desire but participate in defining what can be seen, imagined, and acknowledged as desirable. Drawing on research on algorithmic imaginaries, feminist critiques of technology, and visual education, the paper examines the relationship between computational probability, gender stereotypes, and the symbolic construction of the possible. Recent empirical evidence indicates that automated image generation can reproduce both representational neglect and stereotypical modes of presenting bodies, occupations, and social qualities attributed to women and men. From this perspective, prompting is not a fully autonomous creative act but a negotiation with a cultural and computational archive that precedes the user. The paper concludes by framing critical visual education as a practice for reopening the possible through output comparison, attention to absences, deliberate prompt variation, and the production of counter-imaginaries. Educating desire in the age of AI therefore entails resisting the reduction of social normality to statistical frequency.\n \nKeywords: desire; generative artificial intelligence; algorithmic imaginaries; gender stereotypes; visual education",
+      "authors": [
+        "Rossi, Martina"
+      ],
+      "doi": "10.5281/zenodo.25722973",
+      "created": "2026-12-28T16:45:55.108108+00:00",
+      "updated": "2026-12-29T11:24:49.736700+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25723310": {
       "id": "25723310",
       "title": "FUTURE DIRECTIONS OF AI-ENABLED LIBRARIES: EMERGING  TECHNOLOGIES AND STRATEGIC TRANSFORMATION",
@@ -7821,25 +7836,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24898926": {
-      "id": "24898926",
-      "title": "Дигитална нумизматика – иновативни перспективи към традиционен извор",
-      "description": "Дигиталната хуманитаристика, и особено областта на античната нумизматика, променя не само начина, по който събираме и систематизираме изворовия материал и данните. Интензивното развитие на дигиталните технологии доведе до качествена промяна в способността ни да ги анализираме, интерпретираме и буквално да ги виждаме, като въвежда и понятието дигитално културно наследство. Спецификата на монетните извори поставя нумизматичните проекти сред водещите в областта на дигиталната хуманитаристика. Събраното количество нумизматични данни вече е огромно, което внася съществена промяна в усилията за разработване на Графа на свързаните данни за античния свят (Graph of Linked Ancient World Data), предоставяйки по този начин иновативен и безпрецедентен изследователски поглед към историческата реалност на античния свят.",
-      "authors": [
-        "Грозданова, Лили"
-      ],
-      "doi": "10.60053/JBLAE.1.8-2.63-70",
-      "created": "2026-12-06T16:56:48.799694+00:00",
-      "updated": "2026-12-06T16:56:49.083863+00:00",
-      "publication_date": "2021-12-31",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-29T10:26:13.283220Z",
-  "feed_updated": "2026-12-29T09:27:21.192799Z",
+  "last_checked": "2026-12-29T11:26:32.570131Z",
+  "feed_updated": "2026-12-29T11:26:32.570131Z",
   "published": true,
   "format_revision": 2
 }
