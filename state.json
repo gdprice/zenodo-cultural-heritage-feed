@@ -1,5 +1,51 @@
 {
   "records": {
+    "25740170": {
+      "id": "25740170",
+      "title": "Ordinal Multichannel Stability, Algebraic Cancellation, and Intrinsic Event-Time Scaling Across Chaotic and Real-World Dynamical Systems",
+      "description": "Ordinal Multichannel Stability, Algebraic Cancellation, and Intrinsic Event-Time Scaling Across Chaotic and Real-World Dynamical Systems (Revised Foundational Edition v2.0.0 — Complete English and Spanish Flagship Articles, Standalone Bilingual Technical & Mathematical Supplements, Machine-Checked Lean 4.14.0 Proofs [0 sorry], and Zero-Leakage Pre-Registered Confirmatory Suite; updating and superseding Version 1 [10.5281/zenodo.17127368, 15 September 2025] under Concept DOI 10.5281/zenodo.17127367).Detecting regime shifts across coupled chaotic, environmental, ecological, and financial networks requires metrics that remain invariant under nonlinear sensor distortion without collapsing when opposing regional or cross-asset dipoles cancel in a simple mean. Our September 2025 foundational deposit introduced Systemic Tau (τs) as average pairwise Kendall concordance across multichannel records, yet relied on heuristic analogies to Feigenbaum’s period-doubling constant (δ ≈ 4.6692), uncompiled draft source files, and linear gap interpolation.This Revised Foundational Edition (v2.0.0) places τs on constructive mathematical and pre-registered empirical footing. We prove exact period-2 antiphase lower bounds (−1/[N − 1] for even N, −1/N for odd N, explaining the −1/5 = −0.200 noiseless floor behind the five-station logistic configuration of Version 1, plus intra-branch noisy tie attenuation W/[2(W − 1)]), decompose edge-correlation shifts into net signed drift plus canceled mass (DE = |Δ̄E| + CE, κ = CE/DE), and replace δ with the intrinsic three-tick majority renormalization slope λRECD = 3/2 (νRECD = ln 3 / ln(3/2) ≈ 2.709511) and parameter-free correlated Markov flow. All harmonic deseasonalization parameters, baseline edge vectors, and stress cutoffs were locked on disjoint calibration records (115,462 calibration channel observations; MANIFEST.sha256 8/8 verified) before single-pass confirmatory testing (B = 100,000 paired sign-flip permutations or exact 2n enumeration for n ≤ 16, 20,000 BCa bootstrap resamples, Holm–Bonferroni α = 0.05) against pairwise Pearson, PCA top-eigenvalue, Scheffer–Dakos critical-slowing-down (CSD), and Bandt–Pompe permutation-entropy baselines across Logistic, Hénon, and Lorenz networks and 94,198 held-out public-domain empirical channel observations (209,660 total channel observations).Summary of Pre-Registered Hypotheses (4/6 Confirmed at α = 0.05; 2 Unconfirmed Preserved Intact):H1 Confirmed (pHolm = 0.0404): Under eight-channel strictly increasing monotone nonlinear transducers and 4% Student-t2 bursts across 50 held-out seeds (600 chaotic networks), τs had 0.0000 pure monotone-transducer drift (vs. 0.0881 Pearson) and achieved mean AUROC = 0.987 vs. 0.972 Pearson (Δ = +0.015, 95% BCa CI [+0.004, +0.029]), 0.966 PCA, 0.615 PE3, and 0.420 Scheffer CSD.H2 Confirmed (pHolm = 6.0 × 10−5): In period-2 antiphase bifurcations (κ̄ = 0.855), cancellation-aware DE achieved AUROC = 1.000 across 50/50 seeds vs. 0.056 signed |Δ̄E| (Δ = +0.944, [+0.921, +0.961]) and 0.444 signed Pearson.H3 Confirmed (pHolm = 6.0 × 10−5): Three-tick majority scaling at νRECD ≈ 2.709511 reduced multiscale collapse RMSE 15.4-fold vs. Version 1’s Feigenbaum δ (0.0131 vs. 0.2021; 50/50 seed wins) and 12.9-fold vs. Gaussian diffusion ν = 2.0 (0.1691), with 0.0000 joint wall-clock frame-stuttering drift on active RECD ticks.H4 Confirmed (pHolm = 0.0103): Across 12 held-out 2015–2025 NOAA GHCN-Daily stations in Puerto Rico and the continental U.S. (47,928 station-days, κ̄stress = 0.705), DE outperformed signed Pearson shift during continental synoptic dipoles (block AUROC = 0.908 vs. 0.695, Δ = +0.213, [+0.094, +0.371]; global 0.893 vs. 0.702 Pearson and 0.899 CSD; rate-ratio E-value = 46.6).H5 Not Confirmed (pHolm = 0.473) & H6 Not Confirmed (pHolm = 0.844): Across held-out USGS estuarine and riverine water-quality stations and NOAA/CDC dengue surveillance (19,370 channel observations; DE highest mean block AUROC at 0.644 vs. 0.600 Pearson and 0.593 CSD) and daily Federal Reserve H.15/H.10 & EIA cross-asset markets (26,900 channel-days; 5/176 overlapping 60-trading-day windows [15-day stride] crossing the 2008-era STLFSI4 cutoff; DE = 0.585 vs. 0.655 Pearson at W = 60 d, CSD = 0.898), results indicate the exact information-theoretic boundary where raw epidemic variance surges and implied-volatility indices outweigh pure rank reconfiguration.Edición completa en español y Suplementos Técnicos independientes incluidos: Incluye el artículo principal en inglés (Padilla-Villanueva_2026_SystemicTau_Foundations_v2_EN.pdf), el artículo principal en español (Padilla-Villanueva_2026_TauSistemico_Fundamentos_v2_ES.pdf), ambos Suplementos Técnicos y Matemáticos independientes (*_Supplement_EN.pdf y *_Suplemento_ES.pdf) y el paquete reproducible completo (Padilla-Villanueva_2026_SystemicTau_Foundations_v2_Archive.zip) con 18 teoremas formales (25 declaraciones theorem, 24/25 libres de Classical.choice) verificados en Lean 4.14.0 (0 sorry, cero axiomas propios).AI-Assisted Writing and Verification Disclosure (ICMJE): In accordance with ICMJE transparency recommendations, the author discloses that generative artificial intelligence assistance was utilized for bilingual manuscript and supplement drafting and editing, reproducible Python 3.13 analysis and vector figure programming, and Lean 4.14.0 formal proof engineering. All empirical datasets, statistical outputs, SHA-256 digests, and bibliographic references were audited directly against primary public-domain archives and CrossRef/DataCite, and Johel Padilla-Villanueva, DrPH (J.P.-V.) reviewed, edited, and assumes full scientific responsibility for the integrity of the work.Open-Access Distribution & Explicit Anthropic PBC License Exclusion (Not MIT License): Distributed free of charge for human readers, clinicians, students, educators, libraries, and non-excluded researchers under the Padilla-Villanueva Open Academic & Software License v1.0 (see LICENSE). Nothing in this work, its Lean 4 formal proofs, or its Python code is licensed under the MIT License or unrestricted Creative Commons terms: Anthropic PBC (including its affiliates, contractors, automated crawlers, and artificial-intelligence models or services such as Claude) is expressly excluded from all license grants, and all rights are strictly reserved and withheld as to Anthropic PBC.",
+      "authors": [
+        "Padilla-Villanueva, Johel"
+      ],
+      "doi": "10.5281/zenodo.25740170",
+      "created": "2026-12-29T05:32:22.808418+00:00",
+      "updated": "2026-12-29T05:32:23.598895+00:00",
+      "publication_date": "2026-12-29",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25739599": {
+      "id": "25739599",
+      "title": "Integrating Lifelong Learning and Inclusive Education to Advance Public Health and Community WellBeing: A Narrative Review",
+      "description": "Abstract: This narrative review has analyzed links between lifelong learning, inclusive education, public health, and community well-being. Particular attention is paid to how these areas contribute to health equity and sustainable community development. The literature search was conducted using Google Scholar, including peer-reviewed papersin the Scopus and Web of Science databases, as well as documents issued by UNESCO and WHO. Evidence, mainly dated from 2020 to 2026, has been thematically analyzed. Four related dimensions have been revealed. First, lifelong learning improves people’s skills in health literacy, digital competency, empowerment, and resilience throughout the life course. Second, inclusive education enhances people’s involvement, sense of belonging, equal access opportunities, and health-related capabilities within diverse populations. Thirdly, combining lifelong learning and inclusive education supports community wellbeing through social integration, collective resilience, community participation, and intersectoral cooperation. Fourthly, some issues persist, namely, socioeconomic disparities, disability-related issues, rural and digital marginalization, lack of governance coherence, misinformation, and intersectoral incoherence in education and health sectors. This paper argues that lifelong learning and inclusive education should be understood as a combination of public health approaches rather than distinct policy areas. Combining these approaches can help develop healthier, more resilient, and more inclusive communities through access, participation, technology inclusion, and cross-sectoral policies.  Future studies may focus on implementing and evaluating such approaches to education and public health interventions.",
+      "authors": [
+        "Ashok Kumar Yadav"
+      ],
+      "doi": "10.35940/ijmh.E1918.13050127",
+      "created": "2026-12-29T05:12:01.457076+00:00",
+      "updated": "2026-12-29T05:12:01.688760+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25739217": {
+      "id": "25739217",
+      "title": "Digital Vocal Identity Theft: Applying the INTERPOL–United Nations Responsible AI Framework to Voice Cloning and International Fraud Prevention",
+      "description": "Disclaimer: Independent analysis; no INTERPOL, United Nations, or UNICRI affiliation, certification, or endorsement is claimed.\n \nA cloned voice can now be produced from a short audio clip and used, within minutes, to impersonate a family member in distress, an executive authorising a payment, or a public official giving an instruction. This paper names that harm Digital Vocal Identity Theft (DVIT): the unauthorised capture, simulation, or use of a person's identifiable voice to deceive others, obtain money or access, or exercise authority the impersonator does not hold. Building on the author's DVIT Framework (Zenodo DOI 10.5281/zenodo.24964055), this companion paper applies the five core principles of the INTERPOL–UNICRI Toolkit for Responsible AI Innovation in Law Enforcement — Lawfulness, Minimization of Harm, Human Autonomy, Fairness, and Good Governance (first issued June 2023; revised February 2024) — to voice-cloning systems, the platforms that distribute them, the institutions that receive voice-based instructions, and the families who receive voice-based appeals. For each principle, the paper maps concrete DVIT safeguards: prior specific consent, disclosure, contestability, recourse, and independent verification — summarised for the public as \"verify before you pay.\" The paper then sets out an international fraud-prevention agenda and a public education program that communities, schools, faith groups, libraries, and small businesses can run without specialist technology. It closes with limitations and a call for voice to be treated, in law and in institutional practice, as identity — not as proof of identity.",
+      "authors": [
+        "Neely, Michael T."
+      ],
+      "doi": "10.5281/zenodo.25739217",
+      "created": "2026-12-29T04:55:29.395089+00:00",
+      "updated": "2026-12-29T04:55:29.916569+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage",
+        "Responsible AI policy and practice"
+      ]
+    },
     "25737994": {
       "id": "25737994",
       "title": "Digital Transformation of Academic Libraries through Artificial Intelligence: A Pathway to Sustainability",
@@ -7791,58 +7837,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24894365": {
-      "id": "24894365",
-      "title": "Regulatory Spectrum — Custom AI Governance Artefact for Single-Jurisdiction Analysis v1.1",
-      "description": "Regulatory Spectrum — Custom AI Governance Artefact for Single-Jurisdiction Analysis v1.1\nThis release archives the single-jurisdiction implementation of the Regulatory Spectrum, a dictionary-based NLP research instrument designed to identify trends and patterns in artificial intelligence governance.\nThe artefact enables researchers to construct their own documentary corpus for a selected jurisdiction, providing the relevant documents and associated metadata.\nLegislative, strategic and policy instruments are positioned along two independent analytical dimensions:\n\nRights- and citizen-oriented safeguards versus innovation.\nVoluntary/soft-law versus mandatory/control orientation.\n\nThe methodology incorporates predefined analytical vocabularies, normalised vocabulary frequencies, document-level legal-force calibration and regulatory spectrum visualisations.\nThe artefact supports the examination of regulatory orientations, the identification of patterns across different policy and legal instruments, and the analysis of the evolution of AI governance within a jurisdiction.\nThis release preserves the existing v1.1 implementation for academic citation, reproducibility and permanent archiving through Zenodo.\nAuthor: Nikos Archontas\nORCID: https://orcid.org/0009-0003-5941-4291",
-      "authors": [
-        "Archontas, Nikos"
-      ],
-      "doi": "10.5281/zenodo.24894365",
-      "created": "2026-12-06T15:16:15.182490+00:00",
-      "updated": "2026-12-06T15:40:38.775760+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
-    },
-    "24894191": {
-      "id": "24894191",
-      "title": "Regulatory Spectrum — Custom AI Governance Artefact for Two-Jurisdiction Analysis v1.3",
-      "description": "Regulatory Spectrum — Custom AI Governance Artefact for Two-Jurisdiction Analysis v1.3\nThis release archives the configurable implementation of the Regulatory Spectrum, a dictionary-based NLP research instrument designed for comparative analysis of AI governance across any two jurisdictions.\nUnlike the EU–US replication artefact, this implementation enables researchers to define their own jurisdictions, select their documentary corpora and provide the corresponding document metadata.\nThe artefact positions legislative, policy and strategic instruments along two analytical dimensions:\n\nRights- and citizen-oriented safeguards versus innovation.\nVoluntary/soft-law versus mandatory/control orientation.\n\nThe methodology incorporates predefined analytical vocabularies, document-level legal-force multipliers, vocabulary frequency analysis and regulatory spectrum visualisations.\nThe artefact supports comparative regulatory analysis, the identification of governance patterns and the examination of convergence and divergence between jurisdictions.\nThis release preserves the existing v1.3 implementation for academic citation, reproducibility and permanent archiving through Zenodo.\nAuthor: Nikos Archontas\nORCID: https://orcid.org/0009-0003-5941-4291",
-      "authors": [
-        "Archontas, Nikos"
-      ],
-      "doi": "10.5281/zenodo.24894191",
-      "created": "2026-12-06T15:11:55.269113+00:00",
-      "updated": "2026-12-06T15:39:33.260067+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
-    },
-    "24894006": {
-      "id": "24894006",
-      "title": "Regulatory Spectrum — Comparative EU–US AI Governance Artefact v1.3",
-      "description": "Regulatory Spectrum — Comparative EU–US AI Governance Artefact v1.3\nThis release archives the research artefact developed for the comparative analysis of artificial intelligence governance in the European Union and the United States.\nThe artefact applies dictionary-based natural language processing to legislative, policy and strategic documents, positioning them along two analytical dimensions:\n\nRights- and citizen-oriented safeguards versus innovation.\nVoluntary/soft-law versus mandatory/control orientation.\n\nThe methodology incorporates predefined analytical vocabularies, document-level legal-force multipliers, vocabulary frequency analysis and regulatory spectrum visualisations.\nThe artefact supports the identification of regulatory trends, patterns, convergence and divergence between the two jurisdictions, including the trade-offs between innovation, competitiveness and societal protection.\nThis release preserves the existing v1.3 implementation for academic citation, reproducibility and permanent archiving through Zenodo.\nAuthor: Nikos Archontas\nORCID: https://orcid.org/0009-0003-5941-4291",
-      "authors": [
-        "Archontas, Nikos"
-      ],
-      "doi": "10.5281/zenodo.24894006",
-      "created": "2026-12-06T15:07:36.039693+00:00",
-      "updated": "2026-12-06T15:38:59.016758+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-29T04:37:02.282661Z",
-  "feed_updated": "2026-12-29T04:37:02.282661Z",
+  "last_checked": "2026-12-29T05:34:18.748026Z",
+  "feed_updated": "2026-12-29T05:34:18.748026Z",
   "published": true,
   "format_revision": 2
 }
