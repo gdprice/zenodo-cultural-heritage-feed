@@ -1,5 +1,20 @@
 {
   "records": {
+    "25744428": {
+      "id": "25744428",
+      "title": "Finding unnoticed texts in digitised archives with AI",
+      "description": "Machines have begun to turn photographs of manuscripts and archives into text that few people have read. Over three days in December 2026 we used an AI system to look through such collections for texts that, as far as we could find, nobody had recognised for what they are. We present twelve. Among them are a third manuscript of al-Ya'qubi's History, with two passages missing from the printed text; nine lines of a letter by Kepler that its editors give as lost; letters by Captain Kidd; a theology from the Karramite school, whose teaching about God is known almost wholly from opponents; and a story by O. Henry that his bibliographer could not find. All twelve came from page images, nine of them through machine transcriptions made by other projects, and none was found in text that scholars had typed or printed. Of 111 identifications that we then tried to refute, 48 held, 36 proved smaller than claimed, 23 stayed undecided and 4 were already known. Each text is given with a link to its source and, where needed, a translation. No specialist has yet confirmed any of them.How this paper was made. The identifications, transcriptions and translations in this paper were produced by AI systems in research directed by the author at XTT.Texts. https://github.com/xttglobal/unnoticed-texts: a page on each text, with the evidence and links to the photographs, and the transcriptions with English translations. The attached unnoticed-texts-ff9aae2aa980.zip is a snapshot of commit ff9aae2aa980.Licence: CC BY 4.0, except the material listed in ATTRIBUTION.md; the Sanskrit quoted beside text 6 is CC BY-NC-SA 4.0. Sources and transcriptions by others are credited in the paper and in ATTRIBUTION.md.",
+      "authors": [
+        "Chandler, Julius"
+      ],
+      "doi": "10.5281/zenodo.25744428",
+      "created": "2026-12-29T07:51:57.807740+00:00",
+      "updated": "2026-12-29T07:51:58.217040+00:00",
+      "publication_date": "2026-12-29",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25740170": {
       "id": "25740170",
       "title": "Ordinal Multichannel Stability, Algebraic Cancellation, and Intrinsic Event-Time Scaling Across Chaotic and Real-World Dynamical Systems",
@@ -538,7 +553,7 @@
       ],
       "doi": "10.5281/zenodo.25698258",
       "created": "2026-12-27T21:15:49.910702+00:00",
-      "updated": "2026-12-28T11:11:01.774051+00:00",
+      "updated": "2026-12-29T08:10:09.084219+00:00",
       "publication_date": "2026-12-27",
       "rules": [
         "AI and cultural heritage"
@@ -7821,26 +7836,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24894557": {
-      "id": "24894557",
-      "title": "Regulatory Spectrum v1.3: sensitivity analysis",
-      "description": "Regulatory Spectrum v1.3 — Sensitivity Analysis and Replication Material\nThis release archives the sensitivity analysis and replication material for the Regulatory Spectrum, a dictionary-based NLP research instrument designed to position AI governance documents along two analytical dimensions:\n\nRights- and citizen-oriented safeguards versus innovation.\nVoluntary versus mandatory-binding orientation.\n\nThe sensitivity analysis examines four EU AI governance instruments representing different legal and policy categories: the Ethics Guidelines for Trustworthy AI, the AI Act, the Apply AI Strategy and the General-Purpose AI Code of Practice.\nThree methodological checks are conducted:\n\nAssessment of the impact of document-level legal-force multipliers on regulatory spectrum placement.\nComparison with independent document assessments produced by three large language models, comprising 36 recorded runs.\nComparison between the Python-based implementation and the browser-based application.\n\nThe repository contains the reference notebook, a quick reproduction notebook, numerical results in CSV format and graphical outputs.\nThe original preprocessing procedures, analytical vocabularies and scoring functions of the v1.3 replication artefact are preserved.\nThis release supports methodological transparency, reproducibility, independent evaluation and academic citation of the Regulatory Spectrum.\nAuthor: Nikos Archontas\nORCID: https://orcid.org/0009-0003-5941-4291",
-      "authors": [
-        "Archontas, Nikos"
-      ],
-      "doi": "10.5281/zenodo.24894557",
-      "created": "2026-12-06T15:21:21.354545+00:00",
-      "updated": "2026-12-06T15:40:58.658445+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-29T07:27:31.152380Z",
-  "feed_updated": "2026-12-29T05:34:18.748026Z",
+  "last_checked": "2026-12-29T08:29:08.284877Z",
+  "feed_updated": "2026-12-29T08:29:08.284877Z",
   "published": true,
   "format_revision": 2
 }
