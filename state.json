@@ -1,5 +1,20 @@
 {
   "records": {
+    "25737994": {
+      "id": "25737994",
+      "title": "Digital Transformation of Academic Libraries through Artificial Intelligence: A Pathway to Sustainability",
+      "description": "Artificial Intelligence (AI) is becoming a revolutionary technology in academic libraries, which is shaping the current library service, academic information service, research support and knowledge management in academic libraries. AI has ushered in a new era of possibilities for enhancing library efficiency, accessibility, and satisfaction through the use of machine learning, NLP, chatbots, predictive analytics, and generative AI. In addition to technological development, AI-enabled digital transformation can help academic libraries build a sustainable future by providing resource efficiency, cost-effectiveness, environmental sustainability, and information equality. This paper investigates the potential applications of Artificial Intelligence in changing the academic library landscape and its impact on economic, environmental and social sustainability. It covers significant AI use cases, evolving career roles, challenges of AI implementation, and responsible using AI. A special focus is on the connection between AI supported library services and the United Nations Sustainable Development Goals (SDGs). The paper highlights the importance of a holistic perspective to achieve sustainable digital transformation, encompassing technological advancements, ethical governance, professional growth, and environmental sustainability. It concludes that AI (Artificial Intelligence) is one of the effective ways to build an intelligent academic library for inclusive, efficient and sustainable development. \n ",
+      "authors": [
+        "Bherwani, Mohini T."
+      ],
+      "doi": "10.5281/zenodo.25737994",
+      "created": "2026-12-29T03:58:11.582790+00:00",
+      "updated": "2026-12-29T03:58:11.905313+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25735176": {
       "id": "25735176",
       "title": "MechVal v1.3.1 — a confidence-graded reference set of gut-microbial drug biotransformations, with scoring code and tests",
@@ -7824,26 +7839,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "24893482": {
-      "id": "24893482",
-      "title": "Regulatory Spectrum — EU AI Governance Corpus Replication v1.3",
-      "description": "Regulatory Spectrum — EU AI Governance Corpus Replication v1.3\nThis release archives the reproducible research artefact accompanying the article Trends and patterns of EU AI governance: A text-mining-supported analysis.\nThe repository contains the Python/Google Colab analytical notebook and the corpus of eighteen EU AI governance documents.\nThe artefact applies dictionary-based natural language processing to map AI governance instruments along two dimensions:\n\nRights- and citizen-oriented safeguards versus innovation.\nVoluntary/soft-law versus mandatory/control orientation.\n\nThe methodology incorporates document-level legal-force multipliers, vocabulary frequency analysis, regulatory spectrum visualisations and analytical outputs.\nThis release preserves the existing v1.3 implementation for academic citation, reproducibility and permanent archiving through Zenodo.\nNote on EU_18. EU_18 is a consolidated reading version of the AI Act with the provisionally agreed Digital Omnibus, assembled by Bird & Bird LLP (21 May 2026). It is reproduced unchanged for replication purposes only and is not covered by the licence of this deposit. Original source: https://sites-twobirds.vuture.net/113/18356/uploads/eu-ai-act-reading-version-with-digital-omnibus.pdf\nAuthor: Nikos Archontas\nORCID: https://orcid.org/0009-0003-5941-4291",
-      "authors": [
-        "Archontas, Nikos"
-      ],
-      "doi": "10.5281/zenodo.24893482",
-      "created": "2026-12-06T14:55:51.693050+00:00",
-      "updated": "2026-12-07T17:54:58.478882+00:00",
-      "publication_date": "2026-12-06",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2026-12-29T03:35:04.357554Z",
-  "feed_updated": "2026-12-29T02:40:28.887645Z",
+  "last_checked": "2026-12-29T04:37:02.282661Z",
+  "feed_updated": "2026-12-29T04:37:02.282661Z",
   "published": true,
   "format_revision": 2
 }
