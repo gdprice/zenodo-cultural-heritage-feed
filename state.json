@@ -1,5 +1,51 @@
 {
   "records": {
+    "25790838": {
+      "id": "25790838",
+      "title": "Placements and checkers for the tree packing conjecture up to order 16",
+      "description": "The tree packing conjecture of Gyárfás (Erdős problem 743) says that any trees T_2, ..., T_n, where T_i has i vertices, can be packed into the complete graph K_n without using an edge twice. This record contains explicit placements for all n up to 16 and programs that check them one by one. Version 1.1.0 adds the case n = 16 to version 1.0.0, which covered n up to 15.This is an independent verification of a known finite result. We claim no priority. Two public records are earlier than this version: Kevin Russell, The Erdős Frontier Atlas, all n up to 18, 16 December 2026 (https://github.com/techno-optimist/erdos-frontier-atlas), and Alberto Carmona, all n up to 15, 21 December 2026 (https://github.com/tatet/erdos-743-tree-packing). Both are also earlier than version 1.0.0 (28 December 2026), whose text does not mention them. We learned of both on 29 December 2026, after our computation for n = 16 and its first check were finished. No data and no program from them is used here.The structure theorem of the paper that belongs to version 1.0.0 (a k-universal graph with k >= 4 has exactly one vertex of degree k-1, and deleting it leaves a (k-2)-universal graph) is also proved in Russell's repository, in the note experiments/codex-tree-lab-20261216/packing/incidence.md of 16 December 2026.The new archive holds four lists of graphs, the placements for n = 16 and two checkers, one in C and one in Python. The checkers share no code, but they share the mathematical argument and the files of placements. Both archives are needed; the README explains how to run the check. The programs that searched for the placements are not included for n = 16.Use of artificial intelligence: Claude (Anthropic) wrote the search programs, both checkers and the accompanying text, and ran the computations, under the direction of the author. The two checkers are therefore independent as programs but not in authorship. No other person has reviewed the programs, and the paper has not been refereed yet. The author takes responsibility for the content.",
+      "authors": [
+        "Koç, Ahmet"
+      ],
+      "doi": "10.5281/zenodo.25790838",
+      "created": "2026-12-30T18:56:57.121605+00:00",
+      "updated": "2026-12-30T18:56:57.707212+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25804313": {
+      "id": "25804313",
+      "title": "Artificial Intelligence-Enabled Knowledge Management in Academic Libraries: Developing a Framework for Knowledge Creation, Sharing and Application",
+      "description": "Purpose: Research on artificial intelligence (AI) in academic libraries has concentrated on service-facing applications, chatbots, discovery, recommendation, metadata generation and retrieval, while knowledge management (KM) research has examined creation, sharing, storage and application largely without reference to AI. This paper addresses the intersection of the two: it conceptualises AI not as a set of discrete service tools but as an infrastructure for the complete organisational knowledge cycle of the academic library. It develops a framework to guide research and practice in that space. Methodology: The paper is conceptual and theory-building in nature. It synthesises Nonaka's SECI model of knowledge creation, the knowledge-based view (KBV) of the firm, and the technology–organisation–environment (TOE) framework into a single multi-level architecture, drawing on a structured reading of recent AI-in-libraries, AI-in-KM and AI-adoption literature. Twelve testable propositions are derived, and a measurement instrument, the AI-Enabled Academic Library Knowledge Management Scale (AI-AKLMS), is specified for subsequent empirical validation. Finding: The proposed AI-Enabled Academic Library Knowledge Management (AI-ALKM) framework comprises four layers: enabling conditions, AI knowledge capability, knowledge processes, and knowledge effectiveness, bound by a cross-cutting governance and trust spine. Its central theoretical claim is one of asymmetric amplification: AI accelerates combination and externalisation far more readily than socialisation and internalisation, so that unmanaged AI-enabled KM tends to produce libraries rich in codified artefacts but poorer in embodied professional competence. Originality/value: The paper offers a theorised framework, a propositional agenda, and a ready-to-validate instrument, with explicit attention to resource-constrained African university library contexts, which remain underrepresented in the evidence base",
+      "authors": [
+        "Adetola Adebisi Akanbiemu"
+      ],
+      "doi": "10.5281/zenodo.25804313",
+      "created": "2026-12-30T18:48:11.865596+00:00",
+      "updated": "2026-12-30T18:48:12.324601+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25804297": {
+      "id": "25804297",
+      "title": "Do Digital Libraries Still Need Librarians? A Random-Effects Meta-Analysis of Librarian-Mediated Services and Learning Outcomes",
+      "description": "Whether digital libraries require human librarians is contested, but only a question answerable function-by-function and by pooled quantitative evidence, which has been absent from most debate. This review sought to estimate the pooled association of librarian-mediated services with both information-literacy learning outcomes and institutional attainment outcomes, examine moderators, and rate the certainty of evidence using GRADE. Following PRISMA 2020 guidelines, systematic searches of Crossref and OpenAlex (51 queries, 23 July 2026) and hand searching identified 221 records, of which 40 were included in the review. Of these, two  publications provided verifiable primary effect-size statistics, whose 29 primary studies (34 effect sizes) were re-analyzed independently on Fisher's z using fixed-effect, DerSimonian-Laird and REML random-effects models with Hartung-Knapp adjustment, prediction intervals, subgroup and sensitivity analyses, Egger's test, trim-and-fill, and fail-safe N, the engine validated by reproducing three published estimates to <0.001. Librarian-mediated instruction produced a moderate pooled effect on proximal information-literacy outcomes (random-effects r = 0.382, 95% CI 0.225–0.521) that was strongly moderated by assessment type (test-based r = 0.519 vs authentic r = 0.168; Q-between = 9.62, p = .002), reduced to 0.281 after trim-and-fill, with a prediction interval of −0.311 to 0.810 that crosses zero. The same services showed only small associations with institutional grade-point average (instruction r = 0.125, 95% CI 0.022–0.226; library use r = 0.229, 95% CI 0.039–0.403) with extreme heterogeneity (I² ≥ 98%). Evidence supports human mediation for instruction and for the curation, integrity, and equity work that machines cannot perform but not for routine retrieval and triage. Certainty is graded low to very low; the pooled estimates should guide allocation of human effort, not staffing abolition",
+      "authors": [
+        "Alice A. Bamigbola",
+        "Johnson Oladapo Ade Bamigbola"
+      ],
+      "doi": "10.5281/zenodo.25804297",
+      "created": "2026-12-30T18:47:45.307340+00:00",
+      "updated": "2026-12-30T18:47:45.643889+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25803336": {
       "id": "25803336",
       "title": "Veritarchism – A Theory of Epistemic Sovereignty in the Age of Machine-Certified Reality",
@@ -7718,56 +7764,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25164906": {
-      "id": "25164906",
-      "title": "Comparative Evaluation of Pre-trained Molecular Language Models for De Novo Generation of BACE-1 Inhibitor-Like Molecules",
-      "description": "First Research Release (v1.0.0)\nThis release archives a comparative research project investigating the adaptation of three pretrained molecular language models for de novo generation of BACE-1 inhibitor-like molecules.\nThe project uses a curated dataset of 691 experimentally validated active BACE-1 inhibitors and explores different model architectures, molecular representations and adaptation strategies.\nModels Investigated\n\nMolGPT: SMILES-based generation with full fine-tuning.\nChemGPT-19M: SELFIES-based generation with full fine-tuning.\nMolGen-large: SELFIES-based generation using Low-Rank Adaptation (LoRA).\n\nKey Findings\n\nMolGPT provided the strongest overall balance under the investigated conditions, achieving 87% molecular validity, 97.7% uniqueness and 64.71% novelty.\nChemGPT-19M showed improving training and validation loss, but post-training generation degraded, preventing comparable molecular quality evaluation.\nMolGen-large achieved 100% validity and novelty but only 7% uniqueness, highlighting substantial limitations in molecular diversity.\n\nThese experiments demonstrate that successful model adaptation and favourable individual metrics do not necessarily translate into effective molecular generation.\nResearch Limitations\nThe models differed in architecture, molecular representation and adaptation strategy, so this is a practical experimental comparison rather than a fully controlled benchmark. The relatively small target-specific dataset and computational constraints also influenced the experiments.\nGenerated molecules have not been experimentally validated for BACE-1 inhibition, biological activity, safety or therapeutic efficacy. They should be considered computational hypotheses, not validated drug candidates.\nThe repository includes the complete experimental notebook, documentation, molecular-generation figures and dependency requirements.\nThis project is intended for research and educational purposes.",
-      "authors": [
-        "Mansour, Fabienne"
-      ],
-      "doi": "10.5281/zenodo.25164906",
-      "created": "2026-12-13T19:28:26.253528+00:00",
-      "updated": "2026-12-13T19:28:26.590867+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25162104": {
-      "id": "25162104",
-      "title": "Scenario-Based Software Integration Testing of Railway Control Systems with SCSL Templates and Generative AI",
-      "description": "Testing safety-critical railway control systems requires the systematic elaboration of large numbers of test scenarios covering both normal and exceptional behaviours. While scenario-based testing reduces the modelling effort compared to comprehensive model-based testing, the manual construction of complete scenario libraries remains time-consuming and error-prone. This article investigates how GPT-based large language models can support the automated production of formally specified software integration test scenarios from manually prepared templates. The presentation focus of this article is on experimental evaluation of the approach for software integration testing in the railway domain. To this end test scenarios are generated for software implementing a train detection system (TDS) conforming to the EULYNX standard. Templates and concrete scenarios are expressed in the formal the SCenario Specification Language (SCSL), which enables subsequent automated test data generation and test execution. The GPT is not used for open-ended formal specification synthesis. Instead, it is constrained to instantiate reviewed SCSL templates according to natural-language instantiation rules, generation targets derived from the domain standard, and a task description specifying the scenarios to be produced. The experiments show that example-based single-shot or multi-shot prompting is not required for this form of template-based scenario generation. Moreover, the availability of detailed EULYNX scenario descriptions makes it possible to use more abstract template parameters than in previous work: parameters may denote classes of values whose concrete instantiation depends on their occurrence context in the template. This increases template reuse and reduces the manual effort required to construct families of related test scenarios. Together with previous results on SCSL-based system testing and GPT-supported scenario generation for railway interlocking systems, the results presented here provide further evidence that SCSL is applicable across different domains and test levels, and that GPT-based template instantiation can produce rule-conformant scenarios with high reliability, provided that the instantiation rules have been carefully reviewed for completeness and unambiguity. ",
-      "authors": [
-        "Brüning, Felix",
-        "Peleska, Jan"
-      ],
-      "doi": "10.5281/zenodo.25162104",
-      "created": "2026-12-13T17:38:42.426204+00:00",
-      "updated": "2026-12-13T17:38:43.163364+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25160678": {
-      "id": "25160678",
-      "title": "When Does AI Make Problem Finding More Valuable?",
-      "description": "When artificial intelligence (AI) makes evidence easier to combine, does it become more important to notice what others overlook? A question can help someone who missed a distinction, but early AI access may already have supplied it. We define the value of sharing a question by its effect on other people’s predictions. Two settings can have identical distributions of missed distinctions and verification gains yet show opposite changes in this value. In a constructed archive, nine simple rules match every initial source-based decision but diverge from it when four labels change position. A proposed experiment records initial accounts, randomizes the question shared, and varies access to AI before inquiry and during execution. Four exploratory reanalyses examine the limits of indirect evidence. In a creative learning experiment, guided participants’ probability of outranking unrestricted users on originality rose from 32.0% on the assisted task to 62.7% on a new unaided task, counting ties as half. The observed distributions allow anywhere from 0% to 81.4% to face both an immediate loss and a later gain. A reversal across groups can leave individual trade-offs unresolved. None of the archives records the discovery needed to test the proposed mechanism.\nThis preprint includes seven appendices, figures, analysis code and selected aggregate results. The replication guide explains how to obtain the original data from the source studies. Third-party record-level data are excluded. The new human studies are proposals and have not been conducted.",
-      "authors": [
-        "Yang, Dekun"
-      ],
-      "doi": "10.5281/zenodo.25160678",
-      "created": "2026-12-13T16:58:33.091395+00:00",
-      "updated": "2026-12-13T16:58:34.092401+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T18:28:54.943534Z",
-  "feed_updated": "2026-12-30T18:28:54.943534Z",
+  "last_checked": "2026-12-30T19:25:30.289685Z",
+  "feed_updated": "2026-12-30T19:25:30.289685Z",
   "published": true,
   "format_revision": 2
 }
