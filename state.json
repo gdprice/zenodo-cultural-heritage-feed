@@ -1,5 +1,50 @@
 {
   "records": {
+    "25793876": {
+      "id": "25793876",
+      "title": "RETHINKING MEDIEVAL HISTORY EDUCATION: DIGITAL TECHNOLOGIES, PEDAGOGICAL INNOVATION, AND HISTORICAL THINKING",
+      "description": "The digital transformation of contemporary society has significantly changed the ways history is taught, learned, and interpreted. This paper examines the challenges and opportunities associated with teaching medieval history in the digital age, with particular attention to the impact of digital technologies on historical education and students historical thinking. The study aims to explore how digital resources, AI, online archives, interactive platforms, and multimedia tools can enhance the teaching of medieval history while addressing the risks posed by misinformation, historical simplification, and the growing influence of non-academic sources. Using an interdisciplinary approach that combines history education and digital pedagogy, the paper analyses contemporary methods of engaging students with medieval topics through technology. The findings suggest that digital tools facilitate access to historical sources, encourage active learning, and strengthen critical thinking skills. At the same time, they require educators to develop new strategies for evaluating information and promoting evidence-based historical understanding.",
+      "authors": [
+        "CHEPTENE, Ion"
+      ],
+      "doi": "10.5281/zenodo.25793876",
+      "created": "2026-12-30T13:26:20.938094+00:00",
+      "updated": "2026-12-30T13:26:21.264631+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25793274": {
+      "id": "25793274",
+      "title": "ScreenForge: Retrospective Multi-Library Benchmarking — Data and Reproducibility Materials",
+      "description": "This dataset contains the materials required to reproduce the retrospective evaluation of ScreenForge, an integrated platform for large language model (LLM)-based literature screening, intelligent prioritization, and human reviewer assessment.\nThe study evaluated 24 systematic review libraries comprising 31,770 records across five knowledge domains, distinguishing between initial screening and final inclusion. The repository includes derived statistical data, library-level performance estimates, moderation and sensitivity analyses, figures, historical software configurations, source documentation, and executable statistical analysis scripts.\nThe materials enable computational reproduction of the reported findings without additional AI requests. To respect third-party licensing conditions, the original bibliographic records and record-linked historical labels are not redistributed. Instead, the repository provides the aggregate data required to reproduce the statistical analyses, together with information on the original data sources",
+      "authors": [
+        "Galindo-Domínguez, Héctor"
+      ],
+      "doi": "10.5281/zenodo.25793274",
+      "created": "2026-12-30T13:08:48.212492+00:00",
+      "updated": "2026-12-30T13:08:48.457289+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25788222": {
+      "id": "25788222",
+      "title": "Myanmar AI Cultural Contribution Initiative (MACCI) Dataset v1.1 — Bilingual Myanmar Cultural Images with Verified Provenance",
+      "description": "The Myanmar AI Cultural Contribution Initiative (MACCI) Dataset v1.1 is a curated collection of 10,455 Myanmar cultural images with bilingual (English/Burmese) captions and verified provenance, compiled by Nang Htike Aung, Independent AI Researcher & Dataset Creator, to improve Myanmar representation in generative and multimodal AI. Version 1.1 expands v1.0 (9,998 images) with 457 additional rights-screened images, including traditional clothing and historical material.\nThe collection covers Myanmar traditional clothing (longyi, htamein, acheik, thanaka), historical dress, culture and festivals, architecture, environments and daily life. Every record carries its source, creator, original URL and per-record license (public domain, CC0, CC BY or CC BY-SA) in the included license and source registries; third-party images remain under their original licenses and attribution requirements.\nThe dataset is distributed as split zip parts (part01 also contains the README, CITATION.cff, data/metadata.jsonl and metadata registries). The same release is available on Hugging Face: https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset and documentation on GitHub: https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution",
+      "authors": [
+        "Aung, Nang Htike"
+      ],
+      "doi": "10.5281/zenodo.25788222",
+      "created": "2026-12-30T12:47:35.273841+00:00",
+      "updated": "2026-12-30T12:47:38.069207+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25788762": {
       "id": "25788762",
       "title": "The Inheritance of Intellectual Obligations: Artificial Intelligence and the Transfer of a Promise",
@@ -7721,60 +7766,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25155136": {
-      "id": "25155136",
-      "title": "MADANIY MEROSNI SAQLASH VA RIVOJLANTIRISHDA SUN'IY INTELLEKT: MUAMMOLAR VA YECHIMLAR",
-      "description": "Mazkur maqolada madaniy meros obyektlarini muhofaza qilish, restavratsiya qilish, hujjatlashtirish va raqamli makonda ommalashtirish jarayonlarida sun'iy intellekt (SI), kompyuterda ko'rish (Computer Vision) hamda mashinali o'rgatish (Machine Learning) texnologiyalarining qo'llanilish holati tahlil qilingan. Tadqiqotda tarixiy obidalarning 3D modellarini shakllantirish, qadimiy qo'lyozmalarni avtomatik o'qish va profilaktik monitoring yuritishning afzalliklari bilan bir qatorda, ma'lumotlar xavfsizligi, algoritmik noaniqlik, autentiklik (haqiqiylik) va intellektual mulk huquqiga oid muammolar o'rganilgan. O'zbekistondagi madaniy merosni raqamlashtirish tajribasi va milliy ilmiy-amaliy kontekst asosida aniqlangan kamchiliklarni bartaraf etishga qaratilgan kompleks yechimlar ilgari surilgan.",
-      "authors": [
-        "Vaxobov Ulug'bek Bahodir o'g'li"
-      ],
-      "doi": "10.5281/zenodo.25155136",
-      "created": "2026-12-13T13:09:31.269279+00:00",
-      "updated": "2026-12-13T13:09:31.972170+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25152061": {
-      "id": "25152061",
-      "title": "From Strong Solving to Conditional Modeling:A Cross-Domain Reconstruction of the Process-Critical-Trigger Framework in Open Coupled Systems",
-      "description": "After artificial intelligence surpassed top human levels in perfect-information games like chess and Go, a common inference is that \"the way of chess has been exhausted.\" However, this inference confuses two different levels: overwhelming superiority at the practical level, and provable strong solving in the game-theoretic sense. Starting from this distinction, this paper proposes a cross-domain descriptive framework for analyzing open coupled systems whose state spaces cannot be completely enumerated or solved.\nThe framework consists of four levels: the Process / Dominant Term determines \"whether and how strongly the system can\"; the Release Structure determines \"where it releases\"; the Perturbation Term determines \"when and whether it is triggered\"; and the Risk Layer manages rare events weighted by \"probability × consequence.\" On this basis, the paper delves into four epistemological premises in complex system analysis: the artificiality of initial values and the objectivity of conditional distributions, the hierarchical decoupling of perturbation terms from normal dominant terms, the analytical priority of process over release points, and the parallel legitimacy of the representational path (empirical observation) and the internal path (equation solving). Furthermore, the paper proposes an epistemological framework for multi-model integration domain boundaries (independent libraries first, mutual verification as enhancement).\nThe core argument is: perturbation terms are not the determining factor of normalcy; treating rare events as the main thread will lead to a loss of analytical focus. However, rare events should not be ignored; they should be incorporated into conditional probability and redundancy management, rather than pursuing absolute elimination. This paper does not propose new mathematical theorems or algorithms, but provides a hierarchical framework for organizing cross-domain problems. The engineering applicability of this framework has been tested in empirical fields such as \"fluid mechanics / aerospace\" (see the author's related series of applied papers for details).\n \nThis is the Main Framework Manuscript.\nArchival Context: This paper is the theoretical reconstruction of the \"Dynamic Theory\" framework.OSF Foundation Repository: https://doi.org/10.17605/OSF.IO/WV9UC\nThe Empirical Proofs in this system include:\nAviation Series 1: Event-based Early Warning of Separated Flow (NASA Hump LES) -> [https://doi.org/10.5281/zenodo.25150693]Aviation Series 2: Early Warning of Laminar-Turbulent Transition (T3A Flat Plate) -> [https://doi.org/10.5281/zenodo.25151207]Aviation Series 3: Robustness Analysis of NLF Airfoil Transition (DLR Probabilistic) -> [https://doi.org/10.5281/zenodo.25151496]",
-      "authors": [
-        "Fu, Wenju"
-      ],
-      "doi": "10.5281/zenodo.25152061",
-      "created": "2026-12-13T11:34:53.844129+00:00",
-      "updated": "2026-12-13T11:34:54.316086+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25147571": {
-      "id": "25147571",
-      "title": "Replication Code and Data for \"Supra-competitive prices from learning algorithms depend on rival responsiveness and emerge slowly\"",
-      "description": "This archive provides the complete replication code, derived station-week data, and pre-computed simulation and empirical outputs for the study \"Supra-competitive prices from learning algorithms depend on rival responsiveness and emerge slowly.\"\nContents of code_and_data.zip:1. Simulation code and outputs (code/sim/, run_simulations.py, simulation_specs.json, simout/, simres/): logit Bertrand duopoly market model, stage-game Nash enumeration, tabular Q-learning, expected SARSA, Boltzmann Q-learning, deterministic expected-value dynamics, one-shot deviation tests, exact value-iteration best-response checks, continuation runs, and competitor entry experiments.2. Empirical analysis code, derived inputs, and outputs (code/fetch_data.py, code/parse_fr.py, code/emp/, data/weekly_diesel.npz, parsed/, panel/, empout/): streaming XML parser, station-day panel builder, structural-break detector (sup-F), nearest-neighbor covariate matching, event-study estimation, joint cohort and département-cluster bootstrap inference, block-bootstrap null calibration, and rival-tracking validation markers for French retail fuel prices (2013–2025).3. Figure and number verification scripts (code/figs/make_figs_v2.py, code/ms/make_numbers.py, code/ms/si_tables.py, code/ms/build_ms.py): standalone scripts to regenerate all main and SI figures (Figs. 1–4 and Figs. S1–S5) and verify every number reported in the manuscript and SI Appendix.4. Documentation and environment manifest (README.md, environment_manifest.md, requirements.txt, LICENSE).\nNote on data licensing: All code is released under the MIT License. Raw French retail fuel price archives (2013–2025) are openly published by the French Ministry of the Economy under Licence Ouverte / Open Licence 2.0 (https://www.prix-carburants.gouv.fr/rubrique/opendata/) and can be downloaded via code/fetch_data.py with MD5 checksums verified against parsed/raw_md5.json.",
-      "authors": [
-        "Cao, Li",
-        "Huang, Shuai",
-        "Han, Feng",
-        "Qi, Xuankai",
-        "Jiang, Yi",
-        "Tu, Chengyi"
-      ],
-      "doi": "10.5281/zenodo.25147571",
-      "created": "2026-12-13T08:21:11.561379+00:00",
-      "updated": "2026-12-15T05:32:56.881675+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T12:31:25.635918Z",
-  "feed_updated": "2026-12-30T12:31:25.635918Z",
+  "last_checked": "2026-12-30T13:26:53.325002Z",
+  "feed_updated": "2026-12-30T13:26:53.325002Z",
   "published": true,
   "format_revision": 2
 }
