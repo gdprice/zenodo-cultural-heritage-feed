@@ -1,5 +1,20 @@
 {
   "records": {
+    "25782517": {
+      "id": "25782517",
+      "title": "Artificial Intelligence in Library Services: A Bibliometric and Informetric Analysis (2005-2025)",
+      "description": "The present study examines the evolution of artificial intelligence (AI) research in library science from 2005 to 2025 through a bibliometric analysis of 807 Scopus-indexed publications. Findings reveal a 21.28% annual growth rate, with publication activity accelerating sharply after 2019. The United States, China, and India emerged as leading contributors, while Library Hi Tech News and Lecture Notes in Computer Science were the top publishing sources. Bradford's and Lotka's Laws show partial conformity, indicating a dispersed and emerging research domain. Keyword analysis highlights \"artificial intelligence\" as the central theme, interconnected with \"machine learning,\" \"digital libraries,\" and \"academic libraries.\" The research trajectory reveals a shift from technical experimentation to human-centered and ethical Al applications, signalling a maturing field that increasingly integrates technology with library service innovation and user engagement.",
+      "authors": [
+        "Volvaikar, Novelty"
+      ],
+      "doi": "10.5281/zenodo.25782517",
+      "created": "2026-12-30T07:36:22.860128+00:00",
+      "updated": "2026-12-30T07:36:23.248713+00:00",
+      "publication_date": "2026",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25782327": {
       "id": "25782327",
       "title": "Cross-Disciplinary Practices, Evidence Levels, and Governance Boundaries: A China–Australia Comparison of Technological Intervention in Cultural Affairs",
@@ -1392,7 +1407,7 @@
       ],
       "doi": "10.5281/zenodo.25768304",
       "created": "2026-12-29T20:30:53.226364+00:00",
-      "updated": "2026-12-29T22:43:02.907176+00:00",
+      "updated": "2026-12-30T07:59:13.815863+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -7758,26 +7773,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25137150": {
-      "id": "25137150",
-      "title": "Human-Centred Deep Technology for Sustainable Rural Wellbeing: The TRAIL–Lycian Odyssey Digital Rural–Urban Enabler",
-      "description": "Rural trekking routes can support physical wellbeing, cultural engagement, and local economic development. However, users often face fragmented information, weak mobile connectivity, and limited access to reliable route, service, and heritage content. This study presents TRAIL–Lycian Odyssey, an AI-supported, offline-first Digital Rural–Urban Enabler developed for the Lycian Way in Türkiye. The project investigates how mobile geospatial technologies, personalised recommendations, and cross-sector co-creation can improve the accessibility and quality of rural trekking experiences while strengthening the visibility of cultural assets and rural tourism services.The system integrates iOS and Android applications, a Node.js backend, a PostgreSQL/PostGIS geospatial database, a media-delivery service, a web-based administration panel, and an internal AI-supported point-of-interest recommendation service. Users can explore trails, download offline route and media packages, record GPSbased hike sessions, access weather and practical information, discover location-linked cultural stories, and receive personalised point-of-interest recommendations. The AI component applies K-Means clustering to geographic, categorical, rating, and contentavailability features. A Genetic Algorithm then re-ranks and sequences points of interest according to preferred categories, audio preference, quality, diversity, cluster relevance, and approximate geographic coherence. The module operates within a trail selected by the user and does not generate exact network-based walking routes or provide official safety guidance.The project followed an applied design-science and case-study approach combining stakeholder consultation, iterative system development, laboratory integration, real-device testing, and field validation. ATAM Technology led the software, data, and AI development; Artemis Outdoor contributed route expertise and real-environment testing; and Antalya SKAL supported cultural-content validation and tourism-sector engagement. The Phase 2 technical environment included 48 trail records, 44 structured route segments, and 399 active locations across 24 categories. Field evidence covered 60 hike sessions, including 38 completed sessions. During the documented beta period, no application crashes were reported, the API error rate remained below 0.3%, and consolidated positive satisfaction among beta users and participating stakeholders reached at least 80%.The results demonstrate the feasibility of integrating geospatial mobile computing, offline services, explainable AI-supported recommendations, and stakeholder participation within a single rural innovation platform. Preliminary impacts include improved digital representation of rural heritage and services, stronger collaboration between technology and tourism actors, and increased capacity for field-based data validation and service refinement. Broader effects on wellbeing, visitor distribution, environmental behaviour, institutional uptake, and commercial sustainability remain to be validated during the next project phase. TRAIL provides a transferable model for human-centred deep technology in rural tourism by combining digital innovation, cultural heritage, user empowerment, and sustainable territorial development.",
-      "authors": [
-        "Güzey, Alparslan",
-        "Erdoğan, Arda Yaşar"
-      ],
-      "doi": "10.5281/zenodo.25137150",
-      "created": "2026-12-13T00:29:16.511805+00:00",
-      "updated": "2026-12-13T00:29:16.786920+00:00",
-      "publication_date": "2026-10-06",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T07:26:51.569529Z",
-  "feed_updated": "2026-12-30T07:26:51.569529Z",
+  "last_checked": "2026-12-30T08:29:19.804782Z",
+  "feed_updated": "2026-12-30T08:29:19.804782Z",
   "published": true,
   "format_revision": 2
 }
