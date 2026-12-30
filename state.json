@@ -1,5 +1,51 @@
 {
   "records": {
+    "25758766": {
+      "id": "25758766",
+      "title": "THE MYTHOLOGICAL MEMORY OF ARTIFICIAL INTELLIGENCE: RE-REPRESENTING CHARACTERS FROM TURKIC MYTHOLOGY IN GENERATIVE VISUAL MODELS",
+      "description": "The growing use of generative artificial intelligence in visual production raises questions about how figures belonging to cultural heritage are re-represented in digital environments. This study aims to examine the formal and cultural features through which text-to-image models depict characters from Turkic mythology and how prompts informed by source texts alter these representations. \"Mythological memory\" is used metaphorically to describe visual patterns observed in model outputs; it does not attribute human-like memory to artificial intelligence. The study is designed as a practice-based comparative visual analysis. Erlik Khan, Umay Ana, and Tulpar will constitute the sample. Variants of relevant mythological narratives and scholarly sources will first be examined to prepare a documented set of attributes for each figure. Two text-to-image models will then be tested under two conditions: a brief prompt containing only the character's name and a detailed prompt based on source descriptions. Four images will be generated for each character, model, and prompt condition, producing a planned dataset of 48 images. Prompt language, image ratio, and stylistic instructions will be held constant, while model versions and available generation settings will be recorded. The images will be analyzed in terms of correspondence with sources, visualization of mythological functions, cultural signifiers, additions unsupported by the selected sources, and iconographic elements reminiscent of other mythological traditions. Narrative variants will not be reduced to a single fixed appearance, and cross-cultural similarities will not be treated as proof of training-data transfer. The study is expected to clarify the limits of cultural representation in generative visual models and propose a replicable approach to source-informed prompt development for character design based on Turkic mythology.",
+      "authors": [
+        "Sönmez, Ülkü"
+      ],
+      "doi": "10.5281/zenodo.25758766",
+      "created": "2026-12-30T06:36:05.566249+00:00",
+      "updated": "2026-12-30T06:36:05.886730+00:00",
+      "publication_date": "2026-12-02",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25780570": {
+      "id": "25780570",
+      "title": "Foundations of Library and Information Science. A Beginner's Guide for Undergraduate Students",
+      "description": "PREFACE\nLibrary and Information Science (LIS) has evolved from a traditional concern with books and buildings into a multidisciplinary profession shaped by digital technologies, knowledge management, artificial intelligence, and information systems. Yet the foundations remain constant: people need reliable information, and societies need trained professionals who can organize it, preserve it, and help others use it well.\nThis textbook is written primarily for undergraduate students taking introductory courses in LIS. It offers a comprehensive foundation across sixteen chapters, moving from basic concepts and the history of libraries, through the types of libraries, information resources, and the organization and development of collections, to core professional services, information literacy, digital and ICT applications, artificial intelligence, management, research, ethics, and the trends now shaping the future of the field.\nHow this book is organized\nThe chapters are arranged so that each builds on those before it. Chapters 1 to 3 introduce the discipline, its history, and the institutions in which it is practised. Chapters 4 to 9 cover the everyday work of libraries: resources and services, organizing knowledge, cataloguing and classification, collection development, reference service, and information literacy. Chapters 10 to 12 address the digital transformation of libraries, from digital collections to integrated systems and artificial intelligence. Chapters 13 to 15 treat management, research, and professional ethics, and Chapter 16 looks ahead.\nHow to use this book\nEvery chapter follows the same pattern so that students can study efficiently:\n•          Learning objectives state what you should be able to do after reading.\n•          Boxed features appear throughout: Key Points summarize essentials, In Practice boxes show how ideas work on the ground, Nigerian Context boxes connect concepts to local realities, and Case Studies invite analysis.\n•          Figures and tables condense and compare information; refer to them as you read.\n•          Check-your-understanding questions appear at intervals so that you can test yourself before moving on.\n•          End-of-chapter materials include a summary, key terms, review questions, multiple-choice questions with an answer key (Appendix F), practical assignments, discussion activities, further reading, and references in APA 7th edition style.\nLecturers will find that each chapter can be taught in roughly two to three weeks of a standard semester, and that the practical assignments can be adapted to local library facilities. The appendices provide model documents (a collection development policy, a catalogue record, a reference-interview transcript, a research proposal outline) that may be adapted for classroom use.\nThe authors hope that this book will stimulate critical thinking, encourage professional excellence, and inspire students to contribute meaningfully to the development of libraries and information services. We sincerely appreciate the colleagues, students, reviewers, and institutions whose support made this publication possible.\nMusa Hussaini &Garba Shambo Mohammed2026",
+      "authors": [
+        "Musa, Hussaini",
+        "SHAMBO MOHAMMED, GARBA"
+      ],
+      "doi": "10.5281/zenodo.25780570",
+      "created": "2026-12-30T06:20:02.118770+00:00",
+      "updated": "2026-12-30T06:20:03.403145+00:00",
+      "publication_date": "2026-12-15",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25780746": {
+      "id": "25780746",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "description": "Archival release v5 of SPOF-Bench (v0.7.5), an open deterministic benchmark for sequential fourth-party operational risk over hidden two-hop and three-hop vendor dependency graphs with hidden Markov core degradation and silent mid-horizon migrations.\nWhat is included in v5:- Author Preprint + Appendices A–G (SPOF-Bench_v0.7.5_Preprint_arXiv_2612.46406.pdf, 22 pages, identical to arXiv:2612.46406v1): Unified 10-page main paper and 12-page Supplementary Material (Appendices A–G) covering the 21-model evaluation across 13 organizations (10 tool-calling LLMs and 11 System-1 decision models) alongside a classical budgeted Bayesian HMM filter (BayesHMM-EV), five-provider Mode B probability-quality audits, matched-memory ablation, 9-LLM evaluation-awareness audit, and 23-regime scoring sensitivity suite.- Modular Offline Reproducibility Archives (unchanged from v4; extract all three into the same folder to run PYTHONPATH=src python scripts/reproduce_tables.py [add --replay for full 1,500-path Monte Carlo replay verification] and PYTHONPATH=src python scripts/run_bayes_hmm_ev_baseline.py):  1. SPOF-Bench_v0.7.5_Code_and_Scripts_v3.tar.gz: Frozen spof-bench v0.7.5 snapshot (commit 2f4f256), unit/replay/security test suite (604 collected tests; core engine, harness, replay, and privacy tests run offline, while static-site and CI-workflow tests require the full GitHub checkout), BayesHMM-EV solver (reproducing Table S4), and offline table-verification script covering Tables II–III, S8, the Table IV Mode B 7-contrast multiplicity audit, and 33/33 0.000000 replay checks.  2. SPOF-Bench_v0.7.5_Frozen_Packs_v3.tar.gz: All four frozen v0.7.x benchmark packs with SHA-256 verification and pack audit reports.  3. SPOF-Bench_v0.7.5_Submissions_and_Baselines_v3.tar.gz: 35 compact replay-verifiable .submission.json bundles — all 33 primary paper submissions (21 Matched-Budget, 11 Full-Context, and BayesHMM-EV, all verified at 0.000000 maximum replay discrepancy) plus 2 post-submission Drex Max V2 bundles (Matched-Budget and Full-Context; subsequent live-scoreboard additions such as Nemotron 3 Ultra are tracked on GitHub and the live scoreboard).- Checksums: SHA256SUMS_ZENODO_V5.txt covering all four artifact files above.\nLinks:- arXiv Preprint: https://arxiv.org/abs/2612.46406 (DOI: https://doi.org/10.48550/arXiv.2612.46406)- GitHub Repository: https://github.com/UAIRI/SPOF-Bench- Live Scoreboard: https://spof-bench.uairi.org- PyPI Package: https://pypi.org/project/spof-bench/- Hugging Face Dataset: https://huggingface.co/datasets/UAIRI/SPOF-Bench- Every Eval Ever Datastore: https://huggingface.co/datasets/evaleval/EEE_datastore",
+      "authors": [
+        "Zhu, Zidan"
+      ],
+      "doi": "10.5281/zenodo.25780746",
+      "created": "2026-12-30T06:16:35.696843+00:00",
+      "updated": "2026-12-30T06:18:24.906571+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25778626": {
       "id": "25778626",
       "title": "Data governance for intelligent systems",
@@ -5151,7 +5197,7 @@
       ],
       "doi": "10.5281/zenodo.25159507",
       "created": "2026-12-21T08:53:27.020368+00:00",
-      "updated": "2026-12-21T09:51:46.575138+00:00",
+      "updated": "2026-12-30T05:46:51.570240+00:00",
       "publication_date": "2026-12-21",
       "rules": [
         "AI and cultural heritage"
@@ -7730,55 +7776,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25128321": {
-      "id": "25128321",
-      "title": "Perceived Irreplaceability of Academic Library Functions in the Age of Artificial Intelligence Among Second-Year Science Education Students at Cavite State University-CCAT Campus",
-      "description": "This study examined the utilization and perceived irreplaceability of academic library functions in the age of artificial intelligence among second-year Science Education students at Cavite State University–CCAT Campus. It aimed to describe students’ utilization, determine perceived irreplaceability, and compare ratings across four functions: Information Searching and Retrieval, Reference and Research Assistance, Information Literacy Instruction, and Access to Academic Resources. The study employed a quantitative descriptive-survey research design involving 40 second-year Science Education students. Data were collected using a structured questionnaire. Responses were analyzed using frequency distributions, means, standard deviations, the Shapiro-Wilk test, and Q-Q plot inspection. The respondents obtained an overall mean utilization score of 72.75 (SD = 25.20) and an overall mean perceived irreplaceability score of 71.90 (SD = 17.25). Utilization scores did not significantly deviate from normality (W = 0.9695, p = .348), whereas perceived irreplaceability scores significantly deviated from normality (W = 0.9011, p = .002). Among the four functions, Access to Academic Resources received the highest perceived irreplaceability mean (M = 18.33, SD = 4.352), followed by Information Searching and Retrieval (M = 18.05, SD = 4.814), Information Literacy Instruction (M = 17.83, SD = 4.701), and Reference and Research Assistance (M = 17.70, SD = 5.029). The findings indicate that respondents recognized the importance of all four academic library functions and the Access to Academic Resources is the highest average perceived irreplaceability rating in this study.\n ",
-      "authors": [
-        "Diezmo, Angielyn"
-      ],
-      "doi": "10.5281/zenodo.25128321",
-      "created": "2026-12-12T15:28:55.114067+00:00",
-      "updated": "2026-12-12T15:28:55.406744+00:00",
-      "publication_date": "2026-12-12",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25127142": {
-      "id": "25127142",
-      "title": "Natural Intelligence (NI): A First Integrated Pilot of Certificate-Governed Reasoning and Auditable Formal-Proof Reconstruction",
-      "description": "This preprint presents the first integrated scientific pilot of Natural Intelligence (NI), developed at Invariant Computing Lab (ICL), combining certificate-governed reasoning, formal mathematical representation, and auditable proof reconstruction.\nThe study evaluates four computational configurations across 96 synthetic CNF/XOR reasoning tasks. NI achieved 56 independently verifiable task certificates, matching the tool-assisted language model configuration while recording zero language-model decision calls. The accompanying public verifier successfully re-scored all 128 accepted arm-case certificates.\nThe formal mathematics pilot investigates a pinned Lean formalization related to the four-dimensional smooth Poincaré conjecture. NATURA V11 processed 132,902 declarations and 72,053,852 exported mathematical expression nodes, reporting zero unresolved dependencies and complete reversible transcription of the exported fields.\nA subsequent human/AI-assisted NATURA V12 semantic reconstruction pilot successfully passed Lean kernel verification, exposing four typed proof contexts with no unexpected axioms.\nThe accompanying archive includes the manuscript, benchmark evidence, cryptographically signed transcription records, independent certificate verification code, and a public Lean reproduction script.\nProprietary NI libraries, internal algorithms, model identities, model weights, and infrastructure details are intentionally excluded.\nThis work establishes a scoped experimental foundation for certificate-governed intelligence and auditable formal-proof reconstruction. It does not claim a new Millennium Prize Problem solution, a fully autonomous semantic translation system, or independent replication of the complete proprietary engine.",
-      "authors": [
-        "Yıldırım, Emirhan"
-      ],
-      "doi": "10.5281/zenodo.25127142",
-      "created": "2026-12-12T14:40:51.228270+00:00",
-      "updated": "2026-12-12T14:40:51.501251+00:00",
-      "publication_date": "2026-12-12",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25121764": {
-      "id": "25121764",
-      "title": "GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components",
-      "description": "Neural attention and gating code can train and preserve tensor shapes while silently ignoring a mask, option, branch, or gradient path. We present GateCheck, executable semantic contracts for component dynamics, forward effect, gradient connectivity, batch independence, protected-input invariance, and declared-option influence. GateBench-v2 contains 63 semantic-mutant configurations and 33 valid controls evaluated through 17,280 executions. The full suite detects every controlled mutant and flags no controls (exact 95% intervals: recall 0.943–1.00; specificity 0.894–1.00), whereas runtime/shape checks detect 9.5%. Matched PyTorch and JAX implementations yield identical decisions for five definitions. A public-patch pilot contributes five buggy/fixed micro-replay pairs: every buggy replay violates its prespecified contract and every fixed replay passes, although these reductions are not full historical environments and the exact interval is wide (0.478–1.00). Retrospective verification by two external engineers identifies nine unanimous inclusion candidates in a frozen 35-change pool; four remain unexecuted. A patient-grouped brain-tumor study proves that singleton softmax creates an identity gate with zero parameter gradient. Repairs restore mechanism but do not establish a clean Dice benefit on 35 held-out patients. GateCheck supports pre-training software-integrity checks; passing contracts does not establish model quality or universal defect detection.",
-      "authors": [
-        "Agarwal, Siddhant"
-      ],
-      "doi": "10.5281/zenodo.25121764",
-      "created": "2026-12-12T11:20:12.383883+00:00",
-      "updated": "2026-12-12T11:20:12.888301+00:00",
-      "publication_date": "2026-12-12",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T05:26:35.709080Z",
-  "feed_updated": "2026-12-30T05:26:35.709080Z",
+  "last_checked": "2026-12-30T06:35:23.400913Z",
+  "feed_updated": "2026-12-30T06:35:23.400913Z",
   "published": true,
   "format_revision": 2
 }
