@@ -1,5 +1,20 @@
 {
   "records": {
+    "25803336": {
+      "id": "25803336",
+      "title": "Veritarchism – A Theory of Epistemic Sovereignty in the Age of Machine-Certified Reality",
+      "description": "This article synthesises Herbert R. Sim’s Veritarchism as a theory of epistemic sovereignty examining authority over the institutional recognition of knowledge, testimony and evidence. It distinguishes truth, authenticity, availability and recognition, while treating evidentiary standing separately from access and discoverability. The discussion consolidates eight theoretical contributions, including the Veritarchic Paradox, Epistemic Orphan, Certification Dividend, Recognition Monopoly and Principle of Independent Contradiction. It presents eight governing principles and proposes the eight-dimensional Veritarchic Concentration Index as a conceptual framework requiring empirical validation, without assigning numerical scores or weights. Applications encompass artificial intelligence, synthetic media, digital identity, scientific authorship, political accountability, historical archives and prospective neural evidence. The article distinguishes retrospective historical perspectives from independently established publication chronology and addresses objections concerning expertise, misinformation, privacy and investigative costs. Its central commitment is preserving humanity’s capacity to establish and challenge consequential knowledge through plural verification, independent evidentiary pathways and accountable human judgement.",
+      "authors": [
+        "Sim, Herbert R."
+      ],
+      "doi": "10.5281/zenodo.25803336",
+      "created": "2026-12-30T18:28:19.498196+00:00",
+      "updated": "2026-12-30T18:28:19.821462+00:00",
+      "publication_date": "2026-12-28",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25799739": {
       "id": "25799739",
       "title": "The Grounds of Equivalence: Advice and the Differences a Copy Leaves Out",
@@ -7749,25 +7764,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25158428": {
-      "id": "25158428",
-      "title": "Explanation-Guided Rule Revision for Adaptive Symbolic Controllers (Conference Poster, IOCTe 2026)",
-      "description": "This record archives the conference poster associated with the contribution \"Explanation-Guided Rule Revision for Adaptive Symbolic Controllers\", presented at the 1st International Online Conference on Technologies (IOCTe 2026), held online on 11–13 November 2026.\nThe research investigates an explanation-guided rule-revision mechanism for adaptive symbolic controllers operating within agent-based simulations. It addresses the problem of translating diagnostic evidence from simulation trajectories into transparent, auditable modifications of controller logic.\nThe experimental study uses a stylized emissions-regulation agent-based model in which policy actions are represented through defeasible symbolic rules with explicit predicates, conflicts, and priorities. The baseline controller lacks a relaxation rule, producing a controlled over-conservatism failure.\nA predefined machine-coaching template identifies this failure from diagnostic evidence and introduces a symbolic relaxation rule when emissions remain safely below the regulatory cap.\nThe experimental design separates 40 fixed diagnosis seeds (1000–1039) from 40 non-overlapping held-out evaluation seeds (2000–2039). Evaluation seeds are not used for threshold specification, template selection, or rule revision.\nOn held-out runs, the revision reduces the mean conservatism gap from 6.952 to 0.770 and tracking error from 10.667 to 4.241. Over-conservatism recurrence decreases from 0.875 to 0.000. No violations, mean overshoot, or post-burn policy volatility are introduced.\nUncertainty is assessed through 5,000 nonparametric percentile bootstrap resamples of paired seed-level differences. Additional robustness checks examine three conservatism thresholds and four initial policy signals.\nThe findings support the feasibility of finite, template-constrained coaching for auditable local repair of diagnosed symbolic-controller failures under controlled conditions.\nThe evidence is limited to one stylized environment, one failure class, and one predefined revision template. It does not establish global optimality or unrestricted autonomous controller repair.\nRelated research\nThis conference contribution presents the inventory-control experiments developed within the broader methodological research:\nGarrone, R. (2026). Machine-Coached Policy Revision in Adaptive Agent-Based Regulatory Simulation: A Controller-Level Contestability Layer. arXiv:2606.20700. https://doi.org/10.48550/arXiv.2606.20700\nOriginal conference record: https://sciforum.net/paper/36914\nConference: The 1st International Online Conference on Technologies (IOCTe 2026), Session S1 – Information and Communication Technologies.\nAuthor: Roberto Garrone, Open University of Cyprus.\nCitation: Roberto Garrone, Explanation-Guided Rule Revision for Adaptive Symbolic Controllers, in Proceedings of The 1st International Online Conference on Technologies, 11 November–13 November 2026, MDPI: Basel, Switzerland",
-      "authors": [
-        "Garrone, Roberto"
-      ],
-      "doi": "10.5281/zenodo.25158428",
-      "created": "2026-12-13T15:41:40.337650+00:00",
-      "updated": "2026-12-13T16:05:07.615397+00:00",
-      "publication_date": "2026-11-06",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T17:25:09.687374Z",
-  "feed_updated": "2026-12-30T17:25:09.687374Z",
+  "last_checked": "2026-12-30T18:28:54.943534Z",
+  "feed_updated": "2026-12-30T18:28:54.943534Z",
   "published": true,
   "format_revision": 2
 }
