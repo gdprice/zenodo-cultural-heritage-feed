@@ -1,5 +1,20 @@
 {
   "records": {
+    "25806839": {
+      "id": "25806839",
+      "title": "When Should One Agent Run Change a Forecast? Repeated Attempts and Transfer Across Tasks",
+      "description": "An evaluator has one new run of an agent and forecasts for hundreds of tasks. Which forecasts should change? We compare two uses of the same observation in public records from METR and Terminal-Bench 2.0. When a forecast that borrows task difficulty from other agents loses to a simpler model on one run, we switch to the simpler model. With about 10% of tasks observed, this rule reduced log loss on further attempts at the same task by 0.020 and 0.032 nats per trial, respectively. Applying the identical decision to other tasks in the same family increased loss by 0.019 and 0.056. We then asked whether a smaller, learned response would transfer. Trained on some families and scored on others, the best weight on the simpler model was near 0.9 for repeats and near 0.1 for other tasks, where it gave no detectable gain. For repeats, a beta-binomial update improved on the original posterior update in both archives, although a fixed blend that needs no refit did about as well on METR. Estimating a whole benchmark score is a different problem, and there the best method changed with the benchmark and the budget. The value of a run depends on which prediction it will change.\nPreprint, not peer reviewed. Related software: midas-eval, https://github.com/kupitzc/midas-eval. It holds the hierarchical model and the METR data loader this study was built on. The analysis code and result tables specific to this paper are not released with this version. Generative AI tools were used extensively under the author's direction, as the paper states.",
+      "authors": [
+        "Kupitz, Colin N."
+      ],
+      "doi": "10.5281/zenodo.25806839",
+      "created": "2026-12-30T19:53:21.222355+00:00",
+      "updated": "2026-12-30T19:53:21.623739+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25790838": {
       "id": "25790838",
       "title": "Placements and checkers for the tree packing conjecture up to order 16",
@@ -1572,7 +1587,7 @@
       ],
       "doi": "10.5281/zenodo.25769668",
       "created": "2026-12-29T21:23:47.246414+00:00",
-      "updated": "2026-12-30T14:13:38.140850+00:00",
+      "updated": "2026-12-30T19:54:38.173775+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -1712,7 +1727,7 @@
       ],
       "doi": "10.5281/zenodo.25756288",
       "created": "2026-12-29T13:54:02.921004+00:00",
-      "updated": "2026-12-30T15:17:10.615289+00:00",
+      "updated": "2026-12-30T20:23:51.729821+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -7749,25 +7764,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25162169": {
-      "id": "25162169",
-      "title": "Historical Membership Leakage after Deletion in Repaired Vector Graph Indexes: Software (v2.0.0)",
-      "description": "Scientific companion v2.0.0 for Topological Scars of Forgotten Vectors: Mechanisms, Persistence, and Mitigations in Repaired Graph Indexes. The original v2, revision, and revision2 ZIPs are independent ordered overlays with frozen scientific bytes. All original v1 attachments are retained by Zenodo version inheritance. Download every attachment from both v2 records, extract the inherited v1 archives first, then extract the companion overlays into the same project root. The original v1 records remain unchanged.Controlled paired histories share identical current vectors and identifiers. The artifacts cover native FreshDiskANN and a community C++ IP-DiskANN implementation, repair interventions, adaptive historical-membership attacks, calibration, canonical controls, and a controlled Dolt comparison. Strict disjoint-pool privacy validation reaches 10k vectors; separate cost/quality and geometry cohorts reach 20k and 50k. Empirical local mitigations do not establish history independence.README.md gives extraction order and fixed-result verification commands. COMPANION_ARCHIVE_INDEX.json gives exact companion archive sizes and SHA-256/MD5 checksums, plus the inventory of inherited attachments. The inherited ARCHIVE_INDEX.json continues to describe v1. No models are refitted and no scientific results are regenerated for publication. Native recompilation on a fresh platform has not been validated. Manuscripts and journal-submission materials are separate.MIT applies to first-party research wrappers and analysis code; upstream notices and third-party terms remain applicable.The three v2 Dataset ZIPs are provided as 26 ordered byte segments for reliable transport. Download all Dataset attachments and run python assemble_dataset.py --directory . to reconstruct the original ZIPs; per-segment and complete-ZIP SHA-256/MD5 checksums are verified. The three Software ZIPs remain complete archives. Scientific bytes, models, thresholds, predictions and snapshots are unchanged. The companion index records scientific verification without a publication-stage flag.",
-      "authors": [
-        "Cai, Siyu"
-      ],
-      "doi": "10.5281/zenodo.25162169",
-      "created": "2026-12-13T19:40:02.312661+00:00",
-      "updated": "2026-12-13T19:40:02.698572+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T19:25:30.289685Z",
-  "feed_updated": "2026-12-30T19:25:30.289685Z",
+  "last_checked": "2026-12-30T20:25:29.878457Z",
+  "feed_updated": "2026-12-30T20:25:29.878457Z",
   "published": true,
   "format_revision": 2
 }
