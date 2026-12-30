@@ -1,5 +1,35 @@
 {
   "records": {
+    "25810771": {
+      "id": "25810771",
+      "title": "TDP-43 cryptic exon readout: results from public archives in Alzheimer's disease and GTEx, corrections, and plan D1",
+      "description": "Sixth deposit for the study preregistered at https://doi.org/10.17605/OSF.IO/79TPB. All files from version 5 are carried over unchanged.\nNew in this version (summary in RESULTS_v6.md; data, code, figures and supplementary tables in tdp43score_results_v6.zip). These analyses are exploratory and were not registered. No registered result or verdict has changed.\n1. Alzheimer's disease, fusiform gyrus (public bulk RNA-seq, GSE95587 and GSE125583): cryptic splicing of STMN2 and ARHGAP32 is 13.3 times the control rate (95% CI 4.4 to 41; 242 vs 75 donors), with STMN2 cryptic reads in 19 Alzheimer's donors and no control in the main analysis (23 and 1 if the deeper sample is used for people sequenced twice).\n2. Exon check: 2 of 25 tier-1 cryptic last exons (STMN2, SYNJ2) are both silent in GTEx brain and responsive to TDP-43 depletion.\n3. GTEx: 7 of 396 brain donors show STMN2 cryptic splicing in two or more regions with support from other TDP-43-dependent junctions. Their neuropathology is not known to us.\n4. Corrections to version 5: test X1 (LATE-NC, in situ) remains a registered pass, but much of the rise follows lower detection depth (2.40 before and 1.56 after adjustment) and is not specific to neurons. The B3 interval is corrected to 0.90 to 1.69.\n5. Plan D1 (PLAN_D1_banner_tdp43_staging.md): a test of whether Alzheimer's donors with STMN2 cryptic reads have TDP-43 pathology, deposited before any TDP-43 result for these donors was seen.\nNone of the Alzheimer's donors has TDP-43 staging that we have seen. Code was drafted with the assistance of a generative AI tool (Claude, Anthropic).",
+      "authors": [
+        "Nguyen, James"
+      ],
+      "doi": "10.5281/zenodo.25810771",
+      "created": "2026-12-30T21:36:02.907984+00:00",
+      "updated": "2026-12-30T21:36:03.822212+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25810798": {
+      "id": "25810798",
+      "title": "py_bdq_qc",
+      "description": "A Python implementation of the TDWG Biodiversity Data Quality (BDQ) Tests: all 110 SingleRecord Tests and 144 MultiRecord Measures, with a registry, typed Responses and source-authority providers, validated against the BDQ validation data. Developed with the assistance of generative AI tools (Claude Sonnet 5.5, Kimi K3.1 Pro, GPT-6 Luna and Claude Opus 5.5, through GitHub Copilot) under the direction and review of the authors; correctness is established by the BDQ validation data and the test suites.",
+      "authors": [
+        "Morris, Paul J."
+      ],
+      "doi": "10.5281/zenodo.25810798",
+      "created": "2026-12-30T21:35:27.846339+00:00",
+      "updated": "2026-12-30T22:11:54.524595+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25806839": {
       "id": "25806839",
       "title": "When Should One Agent Run Change a Forecast? Repeated Attempts and Transfer Across Tasks",
@@ -100,7 +130,7 @@
       ],
       "doi": "10.5281/zenodo.25798054",
       "created": "2026-12-30T15:31:07.087962+00:00",
-      "updated": "2026-12-30T15:47:12.282724+00:00",
+      "updated": "2026-12-30T21:36:59.448159+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -115,7 +145,7 @@
       ],
       "doi": "10.5281/zenodo.25797258",
       "created": "2026-12-30T15:05:20.943617+00:00",
-      "updated": "2026-12-30T15:47:58.050376+00:00",
+      "updated": "2026-12-30T21:36:43.023103+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -175,7 +205,7 @@
       ],
       "doi": "10.5281/zenodo.25788762",
       "created": "2026-12-30T10:44:18.815227+00:00",
-      "updated": "2026-12-30T10:44:19.143257+00:00",
+      "updated": "2026-12-30T21:38:28.614022+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -7734,40 +7764,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25165427": {
-      "id": "25165427",
-      "title": "Verification debt in machine-generated mathematics: provenance, release regimes and trust in the OpenAI and Anthropic corpora (October to December 2026)",
-      "description": "Between 6 October and 12 December 2026 two artificial-intelligence laboratories released, as public repositories, hundreds of machine-generated mathematical results that include claimed proofs of the Riemann hypothesis, the abc conjecture, Schanuel's conjecture, the refutation of the Exponential Time Hypothesis and the separation of Valiant's classes VP and VNP. This article treats the releases as a natural experiment in how a scientific system absorbs knowledge produced faster than it can be understood.\nWe build a reproducible dataset from the OpenAI mathematics corpus (747 current manuscripts in 379 result families, snapshot of 12 December 2026), the Anthropic formal-math repository (six Lean projects) and the Lean archives released by Levent Alpoge with Claude. We define verification coverage at three units of analysis, an internal provenance graph of 598 citations among machine-generated manuscripts, and exposure, the number of unverified manuscripts on which a result transitively rests. We audit the citation parser against the LaTeX sources and test every headline statistic against alternative definitions, collapsed citation cycles, two permutation null models with 10,000 draws, bootstrap intervals and a logistic regression.\nFour findings stand out. First, coverage depends on the unit chosen: 26.4 percent of manuscripts, 66.5 percent of families and about 42 percent of top-line results by the publisher's own count. Second, the corpus increasingly builds on itself: the mean number of earlier corpus manuscripts behind a new result rose from 1.3 (95 percent bootstrap interval 1.1 to 1.5) in October to 27.4 (25.8 to 28.8) in December, and the claimed proof of the Riemann hypothesis rests on 29 earlier machine-generated manuscripts, four of them without formal verification. Third, 227 unverified manuscripts (41 percent of the unverified total) depend on at least one other unverified manuscript, and verification status clusters along dependency chains: within release waves, observed exposure is 15 percent higher than under random reassignment of formalization status (z = 4.3, p = 0.0001). Fourth, the most-cited manuscripts of the October release are unverified, yet across the corpus in-degree and formalization status are uncorrelated (Spearman rho = 0.05, p = 0.19).\nWe characterise three release regimes (informal-first with partial formalization, formal-first with continuous integration, and formal-only), document two cases in which unverified machine results have entered human-authored preprints, give the recently proposed concept of verification debt its first corpus-level measurement, and state, as implications, what the measures suggest for journals, prize committees, research evaluation and organisations outside the frontier laboratories.",
-      "authors": [
-        "Nájera Ramírez, Luis Rodolfo"
-      ],
-      "doi": "10.5281/zenodo.25165427",
-      "created": "2026-12-13T20:04:43.387419+00:00",
-      "updated": "2026-12-13T20:04:43.916206+00:00",
-      "publication_date": "2026-12-13",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25162175": {
-      "id": "25162175",
-      "title": "Historical Membership Leakage after Deletion in Repaired Vector Graph Indexes: Dataset (v2.0.0)",
-      "description": "Scientific companion v2.0.0 for Topological Scars of Forgotten Vectors: Mechanisms, Persistence, and Mitigations in Repaired Graph Indexes. The original v2, revision, and revision2 ZIPs are independent ordered overlays with frozen scientific bytes. All original v1 attachments are retained by Zenodo version inheritance. Download every attachment from both v2 records, extract the inherited v1 archives first, then extract the companion overlays into the same project root. The original v1 records remain unchanged.Controlled paired histories share identical current vectors and identifiers. The artifacts cover native FreshDiskANN and a community C++ IP-DiskANN implementation, repair interventions, adaptive historical-membership attacks, calibration, canonical controls, and a controlled Dolt comparison. Strict disjoint-pool privacy validation reaches 10k vectors; separate cost/quality and geometry cohorts reach 20k and 50k. Empirical local mitigations do not establish history independence.README.md gives extraction order and fixed-result verification commands. COMPANION_ARCHIVE_INDEX.json gives exact companion archive sizes and SHA-256/MD5 checksums, plus the inventory of inherited attachments. The inherited ARCHIVE_INDEX.json continues to describe v1. No models are refitted and no scientific results are regenerated for publication. Native recompilation on a fresh platform has not been validated. Manuscripts and journal-submission materials are separate.Multiple open licences apply (Other Open): author-generated measurements/results are CC BY 4.0; BeIR SciDocs/FiQA text and derived vectors retain CC BY-SA 4.0; MiniLM/GloVe inputs retain Apache 2.0. DATA_LICENSES.md and DATA_LICENCE_MAP.json specify path-level terms; third-party content is not relicensed.The three v2 Dataset ZIPs are provided as 26 ordered byte segments for reliable transport. Download all Dataset attachments and run python assemble_dataset.py --directory . to reconstruct the original ZIPs; per-segment and complete-ZIP SHA-256/MD5 checksums are verified. The three Software ZIPs remain complete archives. Scientific bytes, models, thresholds, predictions and snapshots are unchanged. The companion index records scientific verification without a publication-stage flag.",
-      "authors": [
-        "Cai, Siyu"
-      ],
-      "doi": "10.5281/zenodo.25162175",
-      "created": "2026-12-13T19:40:04.521611+00:00",
-      "updated": "2026-12-13T19:40:07.900679+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T21:26:37.252401Z",
-  "feed_updated": "2026-12-30T21:26:37.252401Z",
+  "last_checked": "2026-12-30T22:25:17.930231Z",
+  "feed_updated": "2026-12-30T22:25:17.930231Z",
   "published": true,
   "format_revision": 2
 }
