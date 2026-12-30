@@ -1050,13 +1050,13 @@
     "25770906": {
       "id": "25770906",
       "title": "VB Kinetic Echo Simulator: interactive training simulator for regional wall motion assessment on transthoracic echocardiography",
-      "description": "VB Kinetic Echo Simulator is a browser-based training tool for the assessment of regional left ventricular wall motion on transthoracic echocardiography, created for physicians in training. The learner grades the motion of each segment on animated schematic views (parasternal long axis; basal, mid and apical short axis; apical four-, two- and three-chamber) and receives immediate feedback with the solution, a bull's-eye display and the wall motion score index.Cases cover randomly generated ischaemic patterns and specific patterns (apical aneurysm, apical and mid-ventricular Takotsubo, left bundle branch block, pacing, post-cardiac surgery, dilated cardiomyopathy) at three levels of difficulty. Error analysis (recognition by grade, agreement by view, most frequently missed segments), case review, targeted practice on errors, a visual atlas of segments and coronary territories, and a personal progress page are included. The interface is in Italian.This record archives version 1.6 of the participant interface used in the KINETIC randomised study. The page must be served by the KINETIC server, which handles pseudonymous log-in and records usage for research; the server is not included. Opened as a standalone file, the page only displays a message asking to start the server.The files are restricted until 31 December 2028 to avoid contamination of the control group during the KINETIC study.Developed by the author, a cardiologist, with the assistance of generative artificial intelligence. Educational prototype under evaluation in the KINETIC study; it has not yet undergone independent expert audit. Not a medical device; for education and research only.",
+      "description": "VB Kinetic Echo Simulator is a browser-based training tool for the assessment of regional left ventricular wall motion on transthoracic echocardiography, created for physicians in training. The learner grades the motion of each segment on animated schematic views (parasternal long axis; basal, mid and apical short axis; apical four-, two- and three-chamber) and receives immediate feedback with the solution, a bull's-eye display and the wall motion score index.Cases cover randomly generated ischaemic patterns and specific patterns (apical aneurysm, apical and mid-ventricular Takotsubo, left bundle branch block, pacing, post-cardiac surgery, dilated cardiomyopathy) at three levels of difficulty. Error analysis (recognition by grade, agreement by view, most frequently missed segments), case review, targeted practice on errors, a visual atlas of segments and coronary territories, and a personal progress page are included. The interface is in Italian.This record archives version 1.6 of the participant interface developed for the KINETIC randomised study, which is planned and has not yet started. The page must be served by the KINETIC server, which handles pseudonymous log-in and records usage for research; the server is not included. Opened as a standalone file, the page only displays a message asking to start the server.The files are restricted until 31 December 2028 to avoid contamination of the control group in the planned KINETIC study.Developed by the author, a cardiologist, with the assistance of generative artificial intelligence. Educational prototype, to be evaluated in the planned KINETIC study; it has not yet undergone independent expert audit. Not a medical device; for education and research only.",
       "authors": [
         "Beltrani, Vittorio"
       ],
       "doi": "10.5281/zenodo.25770906",
       "created": "2026-12-29T22:13:45.571952+00:00",
-      "updated": "2026-12-29T22:13:47.754991+00:00",
+      "updated": "2026-12-30T10:25:18.911349+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -7773,8 +7773,8 @@
       ]
     }
   },
-  "last_checked": "2026-12-30T09:27:57.250779Z",
-  "feed_updated": "2026-12-30T09:27:57.250779Z",
+  "last_checked": "2026-12-30T10:27:11.671334Z",
+  "feed_updated": "2026-12-30T10:27:11.671334Z",
   "published": true,
   "format_revision": 2
 }
