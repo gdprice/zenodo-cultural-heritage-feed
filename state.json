@@ -1,5 +1,22 @@
 {
   "records": {
+    "25778626": {
+      "id": "25778626",
+      "title": "Data governance for intelligent systems",
+      "description": "Intelligent systems spanning machine learning pipelines, large language models, autonomous agents, and sensor-driven cyber-physical infrastructures are only as trustworthy as the data that feeds them. This chapter examines data governance as the structural discipline that determines whether artificial intelligence (AI) systems are accurate, fair, secure, explainable, and compliant across their lifecycle. It traces the evolution of data governance from traditional database stewardship toward AI-native governance regimes that must contend with data drift, algorithmic bias, provenance tracking, synthetic data, and cross-border regulation. Drawing on regulatory frameworks such as the General Data Protection Regulation (GDPR), the NIST AI Risk Management Framework, ISO/IEC 38505, ISO/IEC 42001, and DAMA-DMBOK, alongside empirical evidence on data quality failures and recent scholarship on AI, machine learning, and data-science convergence, the chapter develops an integrated five-pillar governance model spanning data quality, provenance and metadata, privacy and security, fairness, and organizational accountability. The chapter is illustrated with seven data tables and five original figures, including a global data-growth projection, a five-pillar governance diagram, an AI data-governance lifecycle map, an empirical account of data-quality failure rates in high-stakes AI projects, and a governance maturity model. Sectoral illustrations from healthcare, agriculture, environmental monitoring, digital libraries, and materials science demonstrate how governance choices shape real-world AI outcomes. The chapter concludes with a forward-looking research agenda for governing increasingly autonomous, data-hungry, and self-improving intelligent systems.",
+      "authors": [
+        "Mishra, Divyansh",
+        "Mishra, Rajesh Kumar",
+        "Agarwal, Rekha"
+      ],
+      "doi": "10.5281/zenodo.25778626",
+      "created": "2026-12-30T04:53:15.595162+00:00",
+      "updated": "2026-12-30T04:53:16.314060+00:00",
+      "publication_date": "2026-07-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25778052": {
       "id": "25778052",
       "title": "Artificial Intelligence (AI) and the Evolving Landscape of Education: Opportunities, Challenges, and Limitations for Libraries",
@@ -34,13 +51,13 @@
     "25776736": {
       "id": "25776736",
       "title": "The Critical Technical Pluralism Body of Knowledge (CTPBOK)",
-      "description": "The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a standardized methodological reference system for thinking and analysis: it helps a reader decide how to investigate a question, assess a claim, or compare possible actions by selecting, in proportion to the stakes and reversibility of the judgment, the intellectual operations that address the decisive uncertainty. It is not a universal methodology, not a mandatory sequence, and not an algorithm, and it prescribes no single discipline's method. The reference is organized as eight domains containing 64 components and 143 operations, with applied synthesis (§9), tools and techniques with quick-reference tables and reusable working forms (§10), appendices including a cross-referenced glossary, and a scholarly reading map.\n#Version 3.0 (December 29, 2026) archives the Version 3.0 web edition published at https://averyarijos.github.io/ctpbok/ (source commit 7ef5a5e). It builds on Reference Edition Version 2.0, which formally integrated Totality and Particularity as a transversal constitutive dimension complementary to Actuality and Possibility.\nWhat's New\nWhat is new in 3.0: five new articles — \"The Mode of Coordination and the origin of the CTPBOK,\" practitioner pathways, a scholarly reading map tracing comparative disciplinary grounding and its limits for every component, a guide to choosing between adjacent operations, and a computational reference describing the structured draft operation registry; 221 new analytical-aid figures with captions across the components and operations; and scholarly-context cross-links from all 64 components into the reading map. The eight domains, 64 components, and 143 operations are unchanged in number.\nThe web edition is a living, revisable text published for open review; this deposit is its fixed archival snapshot, validated article-by-article, table-by-table, and figure-by-figure against the web edition (171 articles, 186 tables, 289 figure placements; the website's interactive search and its draft registry data downloads are functionality/data, not article text, and are linked rather than reproduced).\nFiles in this version: CTPBOK-Reference-Edition-v3.0.pdf (958 pages, fixed layout, linked contents and cross-references); CTPBOK-Reference-Edition-v3.0.epub (reflowable EPUB 3, one chapter per article); CTPBOK - Obsidian 3.0 (Knowledge Corpus).zip (551 linked Markdown notes — domains, components, operations, glossary, tools, worksheets — with all 288 figures, for use in Obsidian); CTPBOK-v3.0-Validation.md (the 1:1 validation document recording the article-by-article, table-by-table, and figure-by-figure comparison of the PDF, EPUB, and Obsidian corpus against the Version 3.0 web edition). The PDF, EPUB, and Obsidian corpus each contain the complete Version 3.0 text.\nVersion history: 3.0 (2026-12-29, this version); 2.0 — DOI 10.5281/zenodo.25736733; 1.4.3 — 10.5281/zenodo.25647196; 1.4.2 — 10.5281/zenodo.25645169; 1.4.1.2 — 10.5281/zenodo.25644131; 1.4.1 — 10.5281/zenodo.25643800; 1.4 — 10.5281/zenodo.25643321; 1.3 — 10.5281/zenodo.25642890; 1.2 — 10.5281/zenodo.25642389; 1.1 — 10.5281/zenodo.25641623; 1.0 — 10.5281/zenodo.25640934. All versions: 10.5281/zenodo.25640933.\nStatus and licensing: Open access under CC BY 4.0. The CTPBOK is constitutively revisable under its own reflexivity and validation requirements (§§8.5, 8.9); scholarly lineage, conceptual boundaries, and computational semantics remain open to correction and comparative test, and claims for the framework's effectiveness require comparative validation rather than favorable examples. Artificial intelligence tools were used to assist with aspects of the elaboration, organization, editing, and refinement of this publication, as acknowledged in the reference itself; the intellectual direction, underlying research program, and authorship of the framework belong to Avery Rijos, and AI assistance should not be interpreted as independent scholarly validation or endorsement.",
+      "description": "The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a standardized methodological reference system for thinking and analysis: it helps a reader decide how to investigate a question, assess a claim, or compare possible actions by selecting, in proportion to the stakes and reversibility of the judgment, the intellectual operations that address the decisive uncertainty. It is not a universal methodology, not a mandatory sequence, and not an algorithm, and it prescribes no single discipline's method. The reference is organized as eight domains containing 64 components and 143 operations, with applied synthesis (§9), tools and techniques with quick-reference tables and reusable working forms (§10), appendices including a cross-referenced glossary, and a scholarly reading map.\nVersion 3.0 (December 29, 2026) archives the Version 3.0 web edition published at https://averyarijos.github.io/ctpbok/ (source commit 7ef5a5e). It builds on Reference Edition Version 2.0, which formally integrated Totality and Particularity as a transversal constitutive dimension complementary to Actuality and Possibility.\nWhat's New\nWhat is new in 3.0: five new articles — \"The Mode of Coordination and the origin of the CTPBOK,\" practitioner pathways, a scholarly reading map tracing comparative disciplinary grounding and its limits for every component, a guide to choosing between adjacent operations, and a computational reference describing the structured draft operation registry; 221 new analytical-aid figures with captions across the components and operations; and scholarly-context cross-links from all 64 components into the reading map. The eight domains, 64 components, and 143 operations are unchanged in number.\nThe web edition is a living, revisable text published for open review; this deposit is its fixed archival snapshot, validated article-by-article, table-by-table, and figure-by-figure against the web edition (171 articles, 186 tables, 289 figure placements; the website's interactive search and its draft registry data downloads are functionality/data, not article text, and are linked rather than reproduced).\nFiles in this version: CTPBOK-Reference-Edition-v3.0.pdf (958 pages, fixed layout, linked contents and cross-references); CTPBOK-Reference-Edition-v3.0.epub (reflowable EPUB 3, one chapter per article); CTPBOK - Obsidian 3.0 (Knowledge Corpus).zip (551 linked Markdown notes — domains, components, operations, glossary, tools, worksheets — with all 288 figures, for use in Obsidian); CTPBOK-v3.0-Validation.md (the 1:1 validation document recording the article-by-article, table-by-table, and figure-by-figure comparison of the PDF, EPUB, and Obsidian corpus against the Version 3.0 web edition). The PDF, EPUB, and Obsidian corpus each contain the complete Version 3.0 text.\nVersion history: 3.0 (2026-12-29, this version); 2.0 — DOI 10.5281/zenodo.25736733; 1.4.3 — 10.5281/zenodo.25647196; 1.4.2 — 10.5281/zenodo.25645169; 1.4.1.2 — 10.5281/zenodo.25644131; 1.4.1 — 10.5281/zenodo.25643800; 1.4 — 10.5281/zenodo.25643321; 1.3 — 10.5281/zenodo.25642890; 1.2 — 10.5281/zenodo.25642389; 1.1 — 10.5281/zenodo.25641623; 1.0 — 10.5281/zenodo.25640934. All versions: 10.5281/zenodo.25640933.\nStatus and licensing: Open access under CC BY 4.0. The CTPBOK is constitutively revisable under its own reflexivity and validation requirements (§§8.5, 8.9); scholarly lineage, conceptual boundaries, and computational semantics remain open to correction and comparative test, and claims for the framework's effectiveness require comparative validation rather than favorable examples. Artificial intelligence tools were used to assist with aspects of the elaboration, organization, editing, and refinement of this publication, as acknowledged in the reference itself; the intellectual direction, underlying research program, and authorship of the framework belong to Avery Rijos, and AI assistance should not be interpreted as independent scholarly validation or endorsement.",
       "authors": [
         "Avery Rijos"
       ],
       "doi": "10.5281/zenodo.25776736",
       "created": "2026-12-30T03:23:11.120464+00:00",
-      "updated": "2026-12-30T03:23:11.672382+00:00",
+      "updated": "2026-12-30T04:41:30.896528+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -7758,25 +7775,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25121958": {
-      "id": "25121958",
-      "title": "DEVELOPING ARTIFICIAL INTELLIGENCE-BASED LEARNING TOOLS USING THE PYTHON PROGRAMMING LANGUAGE",
-      "description": "This article examines the theoretical, technological, and methodological foundations for developing artificial intelligence-based learning tools using the Python programming language. It explores opportunities for individualising the learning process, analysing students' learning performance, recommending adaptive tasks, and providing timely feedback. The functional capabilities of Python libraries are analysed, and a modular architecture for an intelligent learning tool is proposed. A software prototype that recommends task difficulty on the basis of logistic regression is developed, and its operation is demonstrated using synthetically generated data. The article also presents methodological recommendations concerning the criteria for evaluating pedagogical effectiveness, data privacy, algorithmic fairness, and the maintenance of teacher oversight. The prototype results are not interpreted as outcomes of a real pedagogical experiment.",
-      "authors": [
-        "Amangeldiyeva, A.A."
-      ],
-      "doi": "10.5281/zenodo.25121958",
-      "created": "2026-12-12T11:07:33.549188+00:00",
-      "updated": "2026-12-12T11:07:33.915452+00:00",
-      "publication_date": "2026-12-12",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T04:28:45.685628Z",
-  "feed_updated": "2026-12-30T04:28:45.685628Z",
+  "last_checked": "2026-12-30T05:26:35.709080Z",
+  "feed_updated": "2026-12-30T05:26:35.709080Z",
   "published": true,
   "format_revision": 2
 }
