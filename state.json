@@ -1,5 +1,37 @@
 {
   "records": {
+    "25775271": {
+      "id": "25775271",
+      "title": "Unveiling Systemic Tau: Redefining the Fabric of Time, Stability, and Emergent Order Across Complex Chaotic Systems in the Age of Interdisciplinary Discovery",
+      "description": "Unveiling Systemic Tau: Redefining the Fabric of Time, Stability, and Emergent Order Across Complex Chaotic Systems in the Age of Interdisciplinary Discovery — Ordinal Rank Concordance, Period-2 Antiphase Bounds, Algebraic Cancellation, Intrinsic Majority Event Scaling, and Multi-Domain Empirical Verification (English and Spanish Single-Column Treatises, Standalone Bilingual Technical & Mathematical Supplements, 26 Figures per Treatise, 22 Numbered Lean 4.14.0 Theorems [31 theorem declarations, 0 sorry], and Pre-Registered Confirmatory Suite under Concept DOI 10.5281/zenodo.17127367).Systemic Tau (τs) quantifies collective stability across multichannel dynamical systems through mean pairwise Kendall rank concordance, emerging from entomological surveillance of fluctuating Aedes aegypti populations along Puerto Rico’s Caño Martín Peña (10.17605/OSF.IO/A6QR4). Across coupled chaotic trajectories, τs clusters near 0.5–0.6 during coherent phases, drops below 0.41 across bifurcations, decays near 0.036 beyond period-doubling accumulation, and turns negative during antiphase locking.Constructive Mathematical Theory & Empirical Benchmark Diagnostics:Exact Period-2 Antiphase Bounds & Algebraic Cancellation: Period-2 anti-synchronization obeys exact partition floors (−1/[N − 1] for even N; −1/N = −0.2000 uniquely attained at {2, 3} for N = 5, explaining the −0.1734 five-orbit finite-transient excursion at r = 3.30, with continuous-noise tie factor W/[2(W − 1)] yielding −0.1006 vs. −0.1001 analytical, and negative asymptotic Lyapunov exponent λ = ½ ln 0.29 ≈ −0.619 < 0). Edge correlation shifts decompose identically into net signed drift plus canceled bipolar mass (DE = |Δ̄E| + CE, κ = CE/DE).Intrinsic 3-Tick Majority Renormalization & Active RECD Clock: Discrete event coarse-graining on active increment signs obeys the exact three-tick Fourier–Walsh majority renormalization cubic R3(θ) = ½θ(3 − θ2) with critical slope λRECD = 3/2, Boolean quantization exponent νRECD = ln 3 / ln(3/2) ≈ 2.709511 (superseding unimodal Feigenbaum δ ≈ 4.6692), and parameter-free two-state Markov renormalization (0.1510 RMSE vs. 0.1521 fixed νRECD, 0.1647 fixed δ, and 0.2001 Gaussian diffusion across 39 real empirical macro-blocks of length L = 243).Benchmark Diagnostics & 50-Seed Continual-Learning Replay: (i) In the 23-row annual U.S. temperature table (usa_stations_temp_2015-2025.csv), raw τs = 0.6002 reflects two 7-station duplicated template cliques (42 identical unit edges) versus 0.2990 across the 9 distinct station records (κ̄ = 0.265); (ii) in BioTIME Study 429 Great Barrier Reef Turbinaria mesenterina corals (2014–2020, N = 4), unclipped 0.2917 vs. non-negative clipped 0.2687 (0.3369 unextrapolated 2014–2018 core) reveals 73.4% post-bleaching cancellation in 2018–2020 (τs = 0.1916 clipped vs. 0.3333 unclipped, DE = 0.7416, CE = 0.5443, κ = 0.734); (iii) in U.S. technology equities (AAPL, MSFT, GOOGL, TSLA, 2010–2024), exact 3-year closing-price sliding windows are evaluated alongside stationary post-IPO annual log-returns (τs = 0.4274); (iv) in the 2-channel chunked attractor (N = 2, W = 3), single-edge zero cross-edge variance (σ2 ≡ 0) and exact discrete spectrum {−1, −1/3, +1/3, +1} are proved; and (v) in a deterministic 50-seed 5-task continual-learning SimpleMLP benchmark, cancellation-aware DE replay raises held-out accuracy from 0.637 (static SGD) and 0.641 (signed τs drop rule, κ̄ = 0.766) to 0.855 (p = 1.0 × 10−5), cutting catastrophic forgetting by 82.0%.Pre-Registered Multi-Domain Confirmatory Suite (MANIFEST.sha256 10/10 Verified; 209,660 Public-Domain Channel Observations = 115,462 Calibration + 94,198 Held-Out Validation; 4/6 Primary Hypotheses Confirmed at Holm α = 0.05):H1 Confirmed (pHolm = 0.0404): Under 8-channel monotone transducers and 4% Student-t2 bursts across 600 coupled Logistic, Hénon, and Lorenz runs, τs achieved 0.0000 pure monotone drift (vs. 0.088 Pearson) and AUROC = 0.987 vs. 0.972 Pearson (Δ = +0.015, 95% BCa CI [+0.004, +0.029]).H2 Confirmed (pHolm = 6.0 × 10−5): In period-2 antiphase bifurcations (κ̄ = 0.855), DE achieved AUROC = 1.000 across 50/50 seeds vs. 0.056 signed |Δ̄E|.H3 Confirmed (pHolm = 6.0 × 10−5): Three-tick majority scaling at νRECD ≈ 2.709511 reduced multiscale collapse RMSE 15.4-fold vs. Feigenbaum δ (0.0131 vs. 0.2021) and 12.9-fold vs. Gaussian CLT (0.1691), with 0.0000 active RECD frame-stuttering drift.H4 Confirmed (pHolm = 0.0103): Across 12 held-out 2015–2025 daily NOAA GHCN-Daily stations in Puerto Rico and the U.S. (47,928 station-days, κ̄stress = 0.705), DE outperformed signed Pearson shift (block AUROC = 0.908 vs. 0.695, Δ = +0.213, [+0.094, +0.371]; rate-ratio E-value = 46.6).H5 Not Confirmed (pHolm = 0.473) & H6 Not Confirmed (pHolm = 0.844): Reported intact across USGS estuarine/riverine stations and weekly NOAA/CDC dengue cohorts (19,370 held-out observations; DE highest mean block AUROC at 0.644 vs. 0.600 Pearson and 0.593 CSD) and daily Federal Reserve H.15/H.10 & EIA markets against STLFSI4 (26,900 channel-days; 5/176 windows crossing the 2008 cutoff; DE = 0.585 vs. 0.655 Pearson at W = 60 d, CSD = 0.898), indicating where raw amplitude variance surges may outweigh pure rank reconfiguration.Bilingual Editions, Standalone Technical Supplements & Lean 4.14.0 Proofs Included: Includes complete English (Padilla-Villanueva_2026_SystemicTau_Foundations_v3_EN.pdf) and Spanish (Padilla-Villanueva_2026_TauSistemico_Fundamentos_v3_ES.pdf) treatises, standalone Technical & Mathematical Supplements (*_Supplement_EN.pdf and *_Suplemento_ES.pdf), and the reproducible archive (Padilla-Villanueva_2026_SystemicTau_Foundations_v3_Archive.zip) containing 22 numbered theorems (31 theorem declarations, 0 sorry, zero custom axioms; 19/22 numbered theorems and 26/31 declarations free of Classical.choice).AI-Assisted Writing and Verification Disclosure (ICMJE): In accordance with ICMJE transparency recommendations, the author discloses that generative artificial intelligence assistance (including initial exploratory drafting support with xAI Grok and subsequent bilingual manuscript and supplement editing, reproducible Python 3.13 analysis and vector figure programming, and Lean 4.14.0 formal proof engineering) was utilized in preparing this work. All empirical datasets, statistical outputs, SHA-256 digests, and bibliographic references (52/52) were audited directly against primary public-domain archives and CrossRef/DataCite, and Johel Padilla-Villanueva, DrPH (J.P.-V.) reviewed, edited, and assumes full scientific responsibility for the integrity of the work.Open-Access Distribution & Explicit Anthropic PBC License Exclusion (Not MIT License): Distributed free of charge for human readers, clinicians, students, educators, libraries, and non-excluded researchers under the Padilla-Villanueva Open Academic & Software License v1.0 (see LICENSE). Nothing in this work, its Lean 4 formal proofs, or its Python code is licensed under the MIT License or unrestricted Creative Commons terms: Anthropic PBC (including its affiliates, contractors, automated crawlers, and artificial-intelligence models or services such as Claude) is expressly excluded from all license grants, and all rights are strictly reserved and withheld as to Anthropic PBC.",
+      "authors": [
+        "Padilla-Villanueva, Johel"
+      ],
+      "doi": "10.5281/zenodo.25775271",
+      "created": "2026-12-30T02:05:27.332168+00:00",
+      "updated": "2026-12-30T02:05:27.886632+00:00",
+      "publication_date": "2026-12-29",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25774849": {
+      "id": "25774849",
+      "title": "Maisha ni Kugharimia: The First Three Pages of the Manuscript and the Cover of the Register, by Mathias E. Mnyampala",
+      "description": "These are the opening pages of Maisha ni Kugharimia, the autobiography that the Tanzanian poet, writer and jurist Mathias E. Mnyampala (1917–1969) wrote by hand in 1968 and 1969. They bear the printed numbers 114, 115 and 116 of the register in which he wrote, and hold the whole of his introduction, Utangulizi.\nThe author explains the title of his book. His parents had not sent him to school: he began to study in village schools only after he had come of age, married and begun to pay tax, and he succeeded nonetheless. He calls on the reader to persevere.\nMathieu Roy found the manuscript in Dodoma in 2007, in the keeping of Charles M. Mnyampala. He edited it and published it for the first time in 2013. These three pages appeared in Maisha ni Kugharimia (DL2A Buluu Publishing, 2013, ISBN 979-10-92789-02-7, pp. 75–77): https://doi.org/10.5281/zenodo.19738559. The text of the introduction, transcribed: https://doi.org/10.5281/zenodo.25772207.\nThe filesP1020307.JPG: cover of the register, photographed in August 2008.P1020308.JPG: page 114, photographed in August 2008.P1000459.JPG: page 115, photographed on November 14, 2007.P1000460.JPG: page 116, photographed on November 14, 2007.The files are raw data, without retouching.\nDescription and inventory of the complete digital archives of Mathias E. Mnyampala: https://doi.org/10.5281/zenodo.25769668.\nDescription drafted in December 2026 with the assistance of Claude Opus 5.6, an artificial intelligence model developed by Anthropic, and reviewed by Mathieu Roy.",
+      "authors": [
+        "Mnyampala, Mathias E.",
+        "Roy, Mathieu",
+        "Mnyampala, Charles M."
+      ],
+      "doi": "10.5281/zenodo.25774849",
+      "created": "2026-12-30T01:39:55.028550+00:00",
+      "updated": "2026-12-30T01:39:55.579613+00:00",
+      "publication_date": "1968",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25772285": {
       "id": "25772285",
       "title": "History of the Manuscript and of the Edition, and Bibliography (Ugogo na Ardhi Yake)",
@@ -740,13 +772,13 @@
     "25771949": {
       "id": "25771949",
       "title": "Taaluma ya Kiswahili, A Precis of Kiswahili: Description of the Folder in the Digital Archives of Mathias E. Mnyampala",
-      "description": "This document describes one part of the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. It is a description only, without images, out of consideration for the author's family.\nThe text\n\nText: dictionary of poetry by Mathias E. Mnyampala. The title page mentions Mpanda, Tanganyika.\nHeld: manuscript and several typescripts.\nStatus: published by UKUTA, 1966 according to Kyamba (2022); edition not seen. The thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48), and saw no edition (p. 769, note 290).\n\nThe folder\nThe folder holds 220 files. The folder names are those given by Mathieu Roy, partly in French.\nTAALUMA YA KISWAHILI/  [tyk]  (220 files)\n├── tapuscrit 2/  (second typescript, 43 files)\n│   └── P1020393.JPG to P1020435.JPG\n├── 51 files directly in this folder\n│   └── tyk0a.JPG to tyk3031.JPG\n├── manuscrit/  (manuscript, 74 files)\n├── premiere_prise_de_vue/  (first set of photographs, 28 files)\n└── autre tapuscrit/  (another typescript, 24 files)\nWhere to read more\n\nDescription and inventory of the complete archives: https://doi.org/10.5281/zenodo.25769668\nAll the published documents of the archives: https://zenodo.org/communities/mnyampala\nDoctoral thesis of Mathieu Roy (2013): https://doi.org/10.5281/zenodo.19852143\n\nCredits\nMathieu Roy made the digital copy in Dodoma, Tanzania, in 2007 and 2008. Charles M. Mnyampala preserved the original documents.\nDescription drafted in December 2026 with the assistance of Claude Opus 5.6, an artificial intelligence model developed by Anthropic, and reviewed by Mathieu Roy.",
+      "description": "This document describes one part of the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. It is a description only, without images, out of consideration for the author's family.\nThe text\n\nText: dictionary of poetry by Mathias E. Mnyampala. The title page mentions Mpanda, Tanganyika.\nHeld: manuscript and several typescripts.\nStatus: the thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48); edition not seen (p. 769, note 290).\n\nThe folder\nThe folder holds 220 files. The folder names are those given by Mathieu Roy, partly in French.\nTAALUMA YA KISWAHILI/  [tyk]  (220 files)\n├── tapuscrit 2/  (second typescript, 43 files)\n│   └── P1020393.JPG to P1020435.JPG\n├── 51 files directly in this folder\n│   └── tyk0a.JPG to tyk3031.JPG\n├── manuscrit/  (manuscript, 74 files)\n├── premiere_prise_de_vue/  (first set of photographs, 28 files)\n└── autre tapuscrit/  (another typescript, 24 files)\nWhere to read more\n\nDescription and inventory of the complete archives: https://doi.org/10.5281/zenodo.25769668\nAll the published documents of the archives: https://zenodo.org/communities/mnyampala\nDoctoral thesis of Mathieu Roy (2013): https://doi.org/10.5281/zenodo.19852143\n\nCredits\nMathieu Roy made the digital copy in Dodoma, Tanzania, in 2007 and 2008. Charles M. Mnyampala preserved the original documents.\nDescription drafted in December 2026 with the assistance of Claude Opus 5.6, an artificial intelligence model developed by Anthropic, and reviewed by Mathieu Roy.",
       "authors": [
         "Roy, Mathieu"
       ],
       "doi": "10.5281/zenodo.25771949",
       "created": "2026-12-29T22:55:08.587538+00:00",
-      "updated": "2026-12-29T22:55:08.788264+00:00",
+      "updated": "2026-12-30T01:57:27.724169+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -7746,43 +7778,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25110835": {
-      "id": "25110835",
-      "title": "Film as a Medium for Preserving Indigenous Knowledge and Promoting Cultural Identity",
-      "description": "In the face of globalisation and increasing cultural homogenisation, film has emerged as an important medium for preserving indigenous knowledge and sustaining cultural identity. As a visual and narrative archive, film documents and transmits oral traditions, indigenous languages, rituals, belief systems, cosmologies and everyday cultural practices that constitute the intangible heritage of communities. Beyond documenting these cultural expressions, film provides opportunities to reinterpret and revitalise indigenous knowledge by transforming collective memory into accessible narratives that resonate with younger generations and audiences across different cultural contexts. Anchored in Cultural Identity Theory, this paper adopts a conceptual approach to examine the role of film in preserving indigenous knowledge and affirming cultural identity. It draws on a critical engagement with relevant theoretical, empirical and interpretive literature, including peer-reviewed journal articles, book chapters, conference papers and credible institutional reports published within the last 20 years. The literature is selected based on its relevance to the intersections of film, indigenous knowledge and cultural identity. The paper argues that film functions not merely as a medium of cultural documentation but also as a platform for identity construction, representation and affirmation. Furthermore, community-driven and participatory filmmaking can promote cultural ownership, intergenerational knowledge transfer, collective memory and the assertion of cultural sovereignty. The paper concludes that film constitutes a significant instrument for safeguarding indigenous knowledge and sustaining cultural identity amid globalisation, technological transformation and the growing influence of homogenising cultural narratives. ",
-      "authors": [
-        "Olugbenga Charles Adewale",
-        "Abdullahi Aliyu Maiwada",
-        "Igwe Chizaram Jessica",
-        "Mobolaji Grace Akintaro"
-      ],
-      "doi": "10.5281/zenodo.25110835",
-      "created": "2026-12-12T03:12:50.733969+00:00",
-      "updated": "2026-12-12T03:12:50.977026+00:00",
-      "publication_date": "2026-12-12",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25110304": {
-      "id": "25110304",
-      "title": "TARIX VA TARIXIY TADQIYQOTLARNING ZAMONAVIY MUOMOLARI",
-      "description": "Ushbu maqolada zamonaviy tarix fani va tarixiy tadqiqotlar oldida turgan dolzarb nazariy-metodologik, manbashunoslik va raqamli muammolar tahlil qilinadi. Tadqiqotda raqamli gumanitar fanlar, sun'iy intellekt, katta hajmdagi raqamli arxivlar va fanlararo yondashuvlarning kirib kelishi natijasida an'anaviy manba tanqidini qayta ko'rib chiqish jarayoni yoritilgan. Xususan, raqamlashtirilgan manbalardagi noaniqliklar, algoritmik qidiruv cheklovlari, tarixiy xotira hamda fanlararo integratsiya masalalari maqola ichida ifodalangan va asoslab berilgan.",
-      "authors": [
-        "Abdujabborova Ruxshona Sadriddin qizi"
-      ],
-      "doi": "10.5281/zenodo.25110304",
-      "created": "2026-12-12T02:17:07.633427+00:00",
-      "updated": "2026-12-18T10:48:49.659475+00:00",
-      "publication_date": "2026-12-04",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-30T01:25:45.777388Z",
-  "feed_updated": "2026-12-30T01:25:45.777388Z",
+  "last_checked": "2026-12-30T02:29:11.403923Z",
+  "feed_updated": "2026-12-30T02:29:11.403923Z",
   "published": true,
   "format_revision": 2
 }
