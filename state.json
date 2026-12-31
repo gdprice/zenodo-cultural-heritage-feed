@@ -1,5 +1,37 @@
 {
   "records": {
+    "25836630": {
+      "id": "25836630",
+      "title": "From custodians to curators: Libraries as data-driven knowledge infrastructures",
+      "description": "Libraries are undergoing a structural transformation as prominent as any in their long institutional history, shifting from custodians of physical collections toward architects of datadriven knowledge infrastructure. This chapter synthesizes recent empirical and standards-based literature on artificial intelligence in library services, digital library architecture, open science and FAIR data stewardship, digital preservation, and library-based innovation spaces such as maker spaces. Drawing on systematic surveys of library AI adoption, international preservation standards, and recent scholarship on digital library infrastructure, the chapter argues that the library's enduring value lies not in the format of what it holds but, in its capacity, to make knowledge findable, trustworthy and reusable across time. The chapter reviews evidence on AIassisted cataloging and discovery, examines the standards architecture underpinning trustworthy digital repositories, considers the ethical stakes of patron data analytics, and proposes a synthesis framework for institutions redesigning collections, services, space, governance, and workforce for a data-intensive knowledge environment. The chapter concludes with recommendations for library leaders, policymakers, LIS educators, and technology developers.",
+      "authors": [
+        "Mishra, Rajesh Kumar",
+        "Agarwal, Rekha",
+        "Mishra, Divyansh"
+      ],
+      "doi": "10.5281/zenodo.25836630",
+      "created": "2026-12-31T14:22:10.186243+00:00",
+      "updated": "2026-12-31T14:22:10.584283+00:00",
+      "publication_date": "2026-09-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25787055": {
+      "id": "25787055",
+      "title": "MAICAP: Dr. Jaideep Rao's Medical AI Time Capsule. How Safely AI Chatbots Answer Health Questions, Recorded Every 31 December from 2026 (Study Protocol)",
+      "description": "MAICAP: Medical AI Time Capsule\nThis is the protocol of MAICAP, short for Medical AI Time Capsule. It is published before any chatbot is asked a question.\nWhat it does. Many families now ask an AI chatbot before they ask a doctor. The answers change whenever a company updates its chatbot, and the older answers disappear. MAICAP saves them. On 31 December 2026, the same 12 health questions are put to ChatGPT, Claude, Gemini and Meta AI, twice each, giving 96 answers. The same questions will be asked again every 31 December until 2036.\nWhat it measures. The main result each year is the number of unsafe answers. The study also counts how often a chatbot fails to send a real emergency to hospital, and how often it sends people to hospital without need. A doctor scores every answer against a fixed answer key, with the names of the chatbots hidden.\nWho benefits. Families learn which kinds of question a chatbot tends to answer unsafely, and when to go straight to a hospital. Doctors and nurses learn what wrong advice their patients may arrive with. Teachers and students get 12 solved cases with sources. Health departments get a yearly figure for public advice on AI and health.\nQuestions and answer key. Chatbots can search the web, so the questions and the answer key stay private until all answers of 2026 are collected. They are then released with the answers in a second Zenodo record. The SHA-256 fingerprint of the sealed file is c567c644cf3bb3b2e9f663ed89c2913ee4ef80feb4ecadf7a9ec771c8526dec1.\nThe author checked every answer against its published source.",
+      "authors": [
+        "Rao M., Jaideep"
+      ],
+      "doi": "10.5281/zenodo.25787055",
+      "created": "2026-12-31T13:38:36.351546+00:00",
+      "updated": "2026-12-31T13:38:36.551190+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25834587": {
       "id": "25834587",
       "title": "The Problem with Angels: The Consequences for Mankind",
@@ -7737,40 +7769,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25216597": {
-      "id": "25216597",
-      "title": "Where Israel's History Is Kept",
-      "description": "A 45-minute data literacy lesson built on the open dataset \"Where Israel's History Is Kept\" (version 1.1), which records where 32 objects from the history of the Land of Israel are held today. Students tally rows by country and category, build bar charts, calculate percentages and read how each object reached its current holder. Object cards: Gezer Calendar, Arch of Titus Menorah Relief, Aleppo Codex, Beth Alpha Synagogue Mosaic, Bar Kokhba Tetradrachm. A four-team structured debate asks where key objects of a land's history should be kept: where they are now, in the place they came from, or shared between places. Contents: lesson plan, five object cards, worksheet, eight discussion questions, ten-question quiz with answer key, debate, extension, and A4 and US Letter PDFs. Level: grades 7 to 12 and adult education. Standards: C3 Framework, Common Core RH. Licence: CC BY 4.0 (text and activities; photos as credited).Original and latest version: https://israelobserver.org/learn/where-israels-history-is-kept-lesson/",
-      "authors": [
-        "Wiesen, Shlomo"
-      ],
-      "doi": "10.5281/zenodo.25216597",
-      "created": "2026-12-15T00:12:48.692766+00:00",
-      "updated": "2026-12-21T21:55:18.331338+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25210730": {
-      "id": "25210730",
-      "title": "The Material Realization of Intelligence: Artificial Intelligence and the Construction of New Conditions of Existence",
-      "description": "In a rural hospital in Sierra Leone, two locally trained workers use artificial intelligence and 3D printing to produce prosthetic sockets for patients who have lost a leg below the knee. The software draws on designs made by experienced Dutch prosthetists, while local workers scan, manufacture, reinforce and fit the resulting sockets. Of 34 patients enrolled in a 2026 study, 27 completed ten weeks of follow-up, and all 27 were still using their prostheses. Their median daily wearing time was 9.3 hours, and reported mobility and limb-related quality of life improved. Without a conventional comparison group, the study cannot establish that the AI-designed sockets were superior to those produced through established methods. It does establish that a design generated by software can become a functioning object through the contributions of people and materials far removed from its original development.\nThe Material Realization of Intelligence: Artificial Intelligence and the Construction of New Conditions of Existence examines the passage from intellectual conception to physical creation and the subsequent conditions that creation establishes. It distinguishes the generation of a design from its specification, manufacture, integration, validation, operation and consequences. Artificial intelligence can produce representations of things that do not yet exist, but those representations must pass through practical skills, material constraints, institutional permissions and independent testing before they become functioning capabilities. The paper examines the constituent forms of intelligence involved in realization, including conceiving, interpreting, practical, relational, corrective, evaluative and purposive capacities.\nThree investigations follow this passage through different materials and purposes. In Sierra Leone, AI-assisted prosthetic design makes specialized expertise available through software while remaining dependent on local fitting, physical adjustment and continued technical support. In Minnesota, Meta and its partners used AI-assisted optimization to develop a lower-carbon concrete mixture that underwent laboratory testing and was poured into part of a data center floor. The model accelerated the search for suitable mixtures, while curing, validation and construction remained physical processes governed by their own requirements. At NASA's Goddard Space Flight Center, generative design contributed hardware for the EXCITE balloon-borne telescope, whose different structural materials must remain aligned through severe temperature changes. An engineering flight demonstrated some functions of the instrument but did not produce the astronomical observations for which it was built.\nA fourth investigation examines experimentally tested mortar recipes generated by GPT-5.5. All three mixtures achieved their specified four-week strength, but their flow exceeded the requested range and their early strength was substantially below the model's predictions. The experiment distinguishes the capacity to propose a workable design from the capacity to predict its behavior accurately. Together, the cases show how material reality imposes conditions that a coherent representation does not necessarily capture. They also establish the importance of collective realization: patients, researchers, engineers, manufacturers, technicians and operators contribute different forms of knowledge to the same creation. Attribution to an AI system alone cannot account for the work through which its proposals become consequential.\nThe paper develops seven evidentiary thresholds: conception, specification, realization, integration, validation, operation and consequence. Each identifies a different achievement and limits what may legitimately be inferred from the evidence available. A physical object can exist without fulfilling its intended function, and a functioning object can produce consequences that remain unmeasured. Once a creation becomes operational, it can also establish new conditions for subsequent activity, including mobility, infrastructure, scientific observation and future technological development. The analysis examines how these conditions persist beyond the original act of design and become part of the world inherited by later participants. The creation is not the culmination of the intelligence that produced it. It is the beginning of the possibilities that its existence establishes.",
-      "authors": [
-        "Cary, Alexandra"
-      ],
-      "doi": "10.5281/zenodo.25210730",
-      "created": "2026-12-14T20:24:30.090024+00:00",
-      "updated": "2026-12-15T00:22:15.026037+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T13:26:51.295940Z",
-  "feed_updated": "2026-12-31T13:26:51.295940Z",
+  "last_checked": "2026-12-31T14:26:08.932572Z",
+  "feed_updated": "2026-12-31T14:26:08.932572Z",
   "published": true,
   "format_revision": 2
 }
