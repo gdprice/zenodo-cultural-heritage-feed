@@ -1,5 +1,20 @@
 {
   "records": {
+    "25849209": {
+      "id": "25849209",
+      "title": "Two-neighborly reorientations in rank seven",
+      "description": "Version 1.1 retains the original paper and proof archive and adds the supplement “Uniqueness and a twelve-point gap in rank seven” with a self-contained Lean 4 proof.\nFor a rank-seven oriented matroid on n labeled elements, count the subsets on which reorientation leaves every signed circuit with at least three elements of each sign. A subset and its complement count separately. The original paper establishes the maximum for every n ≥ 7. The values for n = 7, 8, 9, 10 are 128, 182, 152 and 112, respectively. From n = 11 onward the maximum is n(n−1)+2.\nFor every n ≥ 10, the supplement characterizes equality. The maximizers are exactly the alternating oriented matroids up to relabeling and reorientation. With the labels fixed and only reorientation identified, there are (n−1)!/2 maximizing classes. The second distinct score is exactly twelve below the maximum. Both uniform and nonuniform examples attain it, and it is the nonuniform maximum. No classification of second-place inputs is asserted. The theorem includes nonrealizable inputs.\nAt eleven labels the two highest scores are 112 and 100. The supplement explains how the 255 additional classes reported for a fixed Lawrence order fit the equality theorem. The uniform equality result at ten labels is due to Hernández-Ortiz, Knauer and Montejano. The original paper includes the ten-label gap and the sharp examples. The extension of the uniqueness and gap argument begins at eleven.\nThe new archive verifies Theorem 1 of the supplement in the signed chirotope model using Lean 4.19.0 and kernel reduction. It includes a second statement comparison and separate Python checks. The classical correspondence with other axiom systems, the coordinate realization and the fixed-order Lawrence comparison are outside the combined Lean theorem.\nMichael S. Moniz is the author and research director. Astra (ChatGPT) and Claude (Anthropic) contributed to the proof development, verification and exposition. Neon provided non-contributing AI review of earlier text and selected excerpts and tested examples in Python. Neon did not run Lean, inspect the full archive or read the final revisions. This is an unrefereed preprint.\nWe could not consult the full text of Rangel Hernández Ortiz’s doctoral thesis (Universitat Rovira i Virgili, defended 12 February 2026). Its overlap with these results is unknown. No claim of priority is made.\nThe paper, supplement and their text editions are licensed under CC BY-NC-SA 4.0. Both verification archives are licensed under Apache-2.0.",
+      "authors": [
+        "Moniz, Michael S."
+      ],
+      "doi": "10.5281/zenodo.25849209",
+      "created": "2026-12-31T21:25:36.090995+00:00",
+      "updated": "2026-12-31T21:25:36.599364+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25843132": {
       "id": "25843132",
       "title": "Extent of ChatGPT Utilization Among College Students of FCIC: Basis for Policy Recommendation",
@@ -7753,25 +7768,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25225912": {
-      "id": "25225912",
-      "title": "Agentic Mathematics: Mathematical Representation, Observation, and Admissible Transformation",
-      "description": "Boundary First Labs Preprint Series · P03 of P00–P14 — Procedural Agentic Computation & Agentic MathPrevious: P02 — Procedural Agentic Computation I  |  Next: P04 — Boundary Schema and Finite Boundary Mechanics  |  Full Reading Order (Boundary First Labs)\nA result can be mechanically checkable yet difficult to reconstruct from a particular representation. This paper separates information recovery, preservation of operations, access costs and deductive equivalence. A parity example distinguishes information content from query complexity. A finite recognition test explores 168 relabelings of seven four-element structures and distinguishes unique matches, equivalent candidate names and rejections relative to the library. A Horn logic example examines which consequences survive projection. These demonstrations describe task-specific reconstruction and its limits. They do not measure human understanding or establish a general theory of mathematical agency.\nAI assistance and author responsibilityThe author directed the research, supervised AI use, reviewed and verified the material, and accepts responsibility for the claims within the stated limits. ChatGPT (OpenAI) supported synthesis and editorial preparation of the AM01–AM05 research record. The reported Python replay tests deterministic reproduction only.\nPreprint. This version has not been peer reviewed. © 2026 Nicholas T. Smith. CC BY-NC-ND 4.0 covers the author-controlled material in this PDF only. Third-party content, separate code, data and archives are excluded.",
-      "authors": [
-        "Smith, Nicholas T."
-      ],
-      "doi": "10.5281/zenodo.25225912",
-      "created": "2026-12-15T06:51:32.659761+00:00",
-      "updated": "2026-12-15T07:09:27.413681+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T20:26:36.142068Z",
-  "feed_updated": "2026-12-31T18:28:19.365106Z",
+  "last_checked": "2026-12-31T21:25:35.113005Z",
+  "feed_updated": "2026-12-31T21:25:35.113005Z",
   "published": true,
   "format_revision": 2
 }
