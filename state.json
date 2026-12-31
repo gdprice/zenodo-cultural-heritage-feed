@@ -1,5 +1,20 @@
 {
   "records": {
+    "25819213": {
+      "id": "25819213",
+      "title": "Return to Authors: ...",
+      "description": "Frontier artificial intelligence laboratories and anonymous contributors have begun releasing multi-million-line Lean archives claiming formal proofs of major open mathematical conjectures. This monograph unifies three complementary investigations into why machine-checked, human-unreadable derivations fail as accepted mathematics. \\textbf{Part~I} establishes the epistemic boundary between provers and verifiers, G\\\"odelian incompleteness, mathematical \\emph{functional zeros} versus physical \\emph{relative zeros}, cognitive exhaustion in Hilbert's Grand Hotel, and an economic editorial filter (\\emph{Return to Authors}). \\textbf{Part~II} analyzes the behavioral dynamics of the \\emph{Human--AI--Lean} loop: fear of missing out (FOMO), the $0 = 1$ display illusion, the $2 + 2 = 5$ boundary, the Intermediate Value Theorem ``ghost zero,'' the \\emph{three-stage whisper game} created by detached $\\mathrm{AI}\\text{-}2$ summaries, the \\textbf{Oral Narration Test}, and \\textbf{Gate~0} against insider self-accreditation. \\textbf{Part~III} moves to institutional engineering: contrasting a human typing clerk's \\emph{power to quit} with Lean's blind obedience, designing an independent third-party policing panel ($\\mathrm{AI}(p)$) outside the generation loop, and modeling unproven dependencies---such as the Tate conjecture and unrefereed Arithmetic Tensor Geometry (ATG)---as a mechanical \\emph{tolerance stack-up} whose visible $\\epsilon$ jams community assembly despite Axiom of Choice decrees. Throughout, one compass holds: abstraction is frictionless, but assembly is physical.",
+      "authors": [
+        "Tantisukarom, Chaiya"
+      ],
+      "doi": "10.5281/zenodo.25819213",
+      "created": "2026-12-31T02:13:39.921428+00:00",
+      "updated": "2026-12-31T02:13:40.314373+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25700392": {
       "id": "25700392",
       "title": "History Washing: Altered Provenance, Platform Design, and the Burden of Proof in Digital Publishing and AI",
@@ -7745,29 +7760,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25187708": {
-      "id": "25187708",
-      "title": "ProVEx: Group-Level Process Explanations with Declarative Constraints (v1.0.0)",
-      "description": "Process Variant Explanations (ProVEx) is a scorer-configurable explainable-artificial-intelligence framework for event data that compares groups of process executions. ProVEx mines structural and temporal declarative constraints, ranks them under a fixed explanation budget, and aligns the retained evidence in a unified swimlane representation. Its contrastive policy provides an auditable margin between target-group support and the strongest competing support, whereas its mutual-information policy prioritises constraints informative of group membership.This record archives the software and reproducibility material of the paper Group-level process explanations with declarative constraints, Engineering Applications of Artificial Intelligence 189 (Part 2), 116919, 2027 (doi:10.1016/j.engappai.2026.116919). It contains the installable Python package and command-line interface, tutorials, a Colab quick-start notebook, the experiment code, the final aggregate results, and the case-study figures. Third-party event logs are not redistributed; their public sources and preparation steps are documented in data/README.md.Source code: https://github.com/sbarbonjr/provex",
-      "authors": [
-        "Grigore, Iuliana Malina",
-        "Moradbeikie, Azin",
-        "Tavares, Gabriel Marques",
-        "Ceravolo, Paolo",
-        "Barbon Junior, Sylvio"
-      ],
-      "doi": "10.5281/zenodo.25187708",
-      "created": "2026-12-14T10:44:18.417220+00:00",
-      "updated": "2026-12-14T10:46:49.874953+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T01:25:44.973537Z",
-  "feed_updated": "2026-12-31T00:39:56.815720Z",
+  "last_checked": "2026-12-31T02:29:06.273508Z",
+  "feed_updated": "2026-12-31T02:29:06.273508Z",
   "published": true,
   "format_revision": 2
 }
