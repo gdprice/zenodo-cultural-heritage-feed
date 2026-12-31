@@ -1,5 +1,22 @@
 {
   "records": {
+    "25838842": {
+      "id": "25838842",
+      "title": "Machine Learning-Based Prediction of River Water Quality: A Streeter-Phelps-Grounded Simulation Framework and Comparative Model Evaluation",
+      "description": "River water quality is governed by the interaction of hydrology, temperature-dependent biochemical kinetics, and episodic pollution loading, making both long-term trend characterization and short-term event forecasting central problems in civil and environmental engineering. This paper (i) reviews the classical Streeter-Phelps oxygen-sag framework and the Water Quality Index (WQI) concept that together underpin most operational water-quality assessment; (ii) reviews the rapidly growing literature applying machine learning (ML) to water quality and dissolved-oxygen (DO) prediction; and (iii) reports two complementary, fully reproducible simulation-based experiments. First, a 20-year daily simulation, grounded in the standard Benson-Krause DO-saturation-temperature relationship, quantifies a thermally-driven decline in DO saturation capacity of 0.072 mg/L per decade under a modest (+0.35 °C/decade) warming trend, with temperature and DO saturation correlated at r = -0.997. Second, an hourly-resolution, 3-year Streeter-Phelps pollution-event simulator, driven by episodic biochemical oxygen demand (BOD) loading pulses analogous in mathematical structure to the injection/decay processes used in companion geophysical forecasting studies, was used to train and evaluate Random Forest, Gradient Boosting, Multilayer Perceptron, and linear baseline models predicting WQI at 6-, 24-, and 72-hour horizons under a chronologically leakage-aware protocol. The best model (Gradient Boosting) achieved RMSE = 3.62 WQI points and R² = 0.441 at 6 hours, degrading to R² ≈ 0.10-0.13 by 24-72 hours, a steeper skill decay than reported for single-variable geophysical indices, attributed to the compounding of independent noise sources across the five WQI sub-indices. Feature-importance and ablation analysis show that recent WQI history dominates short-horizon predictability, while hydrological drivers (temperature, flow) alone are competitive at longer horizons. Because live access to real river-monitoring archives was not available in this environment, both experiments are explicitly disclosed as physically-grounded simulations rather than analyses of observational data, and the paper concludes with a discussion of the sim-to-real gap, operational relevance for water treatment and pollution-control decision-making, and directions for future work. Keywords: machine learning; neural networks; environmental engineering; Random Forest; Water Quality Index; Streeter-Phelps model; dissolved oxygen; pollution forecasting",
+      "authors": [
+        "Mishra, Rajesh Kumar",
+        "Agarwal, Rekha",
+        "Mishra, Divyansh"
+      ],
+      "doi": "10.5281/zenodo.25838842",
+      "created": "2026-12-31T15:32:06.418166+00:00",
+      "updated": "2026-12-31T15:32:09.489382+00:00",
+      "publication_date": "2026-08-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25836630": {
       "id": "25836630",
       "title": "From custodians to curators: Libraries as data-driven knowledge infrastructures",
@@ -7751,28 +7768,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "24355203": {
-      "id": "24355203",
-      "title": "Environmental DNA metabarcoding of rocky intertidal waters across the Point Conception biogeographic boundary, California and Baja California, 2023–2026",
-      "description": "Point Conception, California, is a sharp biogeographic boundary where many marine species reach a range limit. To track whether coastal species ranges are shifting relative to this boundary, we sampled environmental DNA (eDNA) from seawater at rocky intertidal sites. The study had three parts: repeated sampling, about three times a year from October 2023 to January 2026, at Government Point and two nearby beaches in the Jack and Laura Dangermond Preserve; a single summer 2024 survey of 15 sites from central California to Baja California Sur; and single visits to 6 sites in the California Channel Islands. The 661 field samples from 24 sites were sequenced for three markers: 12S rRNA (MiFish-U, fishes), 18S rRNA V9 (eukaryotes, including macroalgae) and COI (invertebrates). Sequences were assigned to taxa with TaxaID, a Bayesian workflow that combines calibrated sequence-match likelihoods with spatial priors from GBIF occurrence records; calls are made separately at each site. An automated review and a post-hoc identity screen flagged doubtful calls, which the study lead then kept, excluded, reported at a coarser rank or renamed; every decision is recorded. The dataset gives each exact sequence variant (ESV), its call and posterior probability at each site, the reads in every PCR library, and a full effort table (libraries, PCR replicates and filter volumes), so that non-detections are explicit. It includes method experiments on filter type and PCR replication (Schulte et al. 2026), documents every quality-control decision, and is limited to fishes, macroinvertebrates and macroalgae. Raw reads are in NCBI BioProject PRJNA1541439.",
-      "authors": [
-        "Altstatt, Jessica M.",
-        "Lafferty, Kevin D.",
-        "Fredston, Alexa L.",
-        "Gaines, Steven D."
-      ],
-      "doi": "10.5281/zenodo.24355203",
-      "created": "2026-12-15T01:30:46.326027+00:00",
-      "updated": "2026-12-15T01:30:46.899152+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T15:26:05.865128Z",
-  "feed_updated": "2026-12-31T15:26:05.865128Z",
+  "last_checked": "2026-12-31T16:27:17.401801Z",
+  "feed_updated": "2026-12-31T16:27:17.401801Z",
   "published": true,
   "format_revision": 2
 }
