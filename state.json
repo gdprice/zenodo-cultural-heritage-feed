@@ -1936,7 +1936,7 @@
       ],
       "doi": "10.5281/zenodo.25756288",
       "created": "2026-12-29T13:54:02.921004+00:00",
-      "updated": "2026-12-30T20:23:51.729821+00:00",
+      "updated": "2026-12-31T08:33:33.393669+00:00",
       "publication_date": "2026-12-29",
       "rules": [
         "AI and cultural heritage"
@@ -4127,6 +4127,22 @@
       "doi": "10.5281/zenodo.25593869",
       "created": "2026-12-24T08:16:39.254408+00:00",
       "updated": "2026-12-26T05:10:03.600005+00:00",
+      "publication_date": "2026-12-24",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25592613": {
+      "id": "25592613",
+      "title": "PROJECT RIEMANN: Computational Methods, Data Architecture & Reproducibility",
+      "description": "PROJECT RIEMANN: Computational Methods, Data Architecture & Reproducibility\nThis publication describes the computational research framework developed for PROJECT RIEMANN, with emphasis on numerical methodology, data architecture, experimental execution, and reproducibility.\nIt establishes a structured approach to documenting computational procedures, including data provenance, numerical representations, software environments, analytical parameters, execution records, generated outputs, and experimental integrity.\nThe publication examines the importance of preserving the complete computational workflow rather than relying exclusively on final numerical results. It outlines documentation standards intended to support independent inspection, verification, and future replication of the project's experiments.\nParticular attention is given to numerical precision, computational assumptions, methodological transparency, and the preservation of original and revised experimental records.\nThe framework is intended to strengthen the reproducibility of computational investigations into numerical behavior associated with the Riemann zeta function. Reproducibility is treated as a research requirement, not as a substitute for mathematical proof.\nThis work forms part of the PROJECT RIEMANN research series under The Greyson Foundation.\nResearch Lead: Blue Greyson PhilipsAI Research Collaborator: Alexander Spencer Philips | ALX\nRelated publication: https://doi.org/10.5281/zenodo.25588224 10.5281/zenodo.25591908\n ",
+      "authors": [
+        "Philips, Blue Greyson",
+        "Philips, Alexander Spencer"
+      ],
+      "doi": "10.5281/zenodo.25592613",
+      "created": "2026-12-24T07:44:18.355570+00:00",
+      "updated": "2026-12-31T08:59:48.419761+00:00",
       "publication_date": "2026-12-24",
       "rules": [
         "AI and cultural heritage"
@@ -7751,25 +7767,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25203073": {
-      "id": "25203073",
-      "title": "Culture and Society",
-      "description": "This book moves through culture and society in a single argument: culture is not an ornament of the cultivated nor a sphere separate from life, it is the whole way of life a society gives itself and disputes. It begins with the contrasts, because between 1780 and 1850 five words changed their meaning under historical pressure —industry, democracy, class, art and culture— and the last came to name at once the cultivation of the mind, the whole way of life of a people and the human answer to the machine and the market; today the disputed words are platform, content, creator, algorithm and intelligence. It continues with the romantic artist, because against a market that buys art as a commodity the artist declared himself a solitary genius and guardian of a truth utilitarian society could not see, a defense that protects the work and encloses it outside the common life it claims to save; today the creator is a brand and a channel, forced to produce without pause for the algorithm. It reaches Mill between Bentham and Coleridge, and Carlyle, because the tradition split between counting happiness and reforming institutions, and defending imagination and community against calculation. It crosses to the industrial novels, Newman and Arnold, because showing the factory and discovering that the worker is a person is not enough if the conflict is resolved by the employer's moral conversion, nor is proposing the best that has been thought and said if the canon leaves out languages, peoples and archives. It passes to the interregnum, because art declared itself autonomous, the poor writer discovered that the literary market also degrades, socialism trusted the expert and the new aesthetics sought hard order. And it reaches Lawrence, Tawney and Eliot, because the twentieth century sought the lost community in the body against the machine, in equality as the condition of a common culture and in the minority that guards the tradition. It continues with Richards, Leavis and Marxism, because criticism learned to read closely, the review declared itself a defense against advertising and the question of the material base forced a look at the working-class culture the canon did not see; today the base is ownership of the platform, the data and the model. It continues with Orwell, because whoever crosses class discovers the decency and solidarity of working-class life and the impossibility of belonging wholly coming from outside, and saying what one sees without the euphemism of power remains an ethic. It reaches the masses and mass communications, the heart of the present: the mass does not exist as a natural mob, it is the way others appear when looked at from above, and communications degrade or liberate according to who controls them and with what right of reply; the feed measures it and sells it its own attention. And it closes with standard English, the reading public and common culture, because the standard language orders and marks class, and the question remains whether there can be a common culture without imposed uniformity. The last two chapters enter the present: culture and society, platform and AI, and what remains. Each chapter opens where the previous one closed: no culture is understood apart from the society that produces and disputes it.The ambition is simple: that whoever reads, creates, teaches, governs or consults a machine distinguish who produces the way of life, who orders it, who charges and who can correct the industry, the state, the platform or the model when the people who were not in the canon answer something else.Today that way of life is also produced on the screen that orders taste, in the subscription that charges for access, in the corpus from which the model learns and in the algorithm that decides what is seen and which creator is replaced, while the word still names the world, art imagines another life, industry sells symbols, class inherits and creates, the state educates, censors and funds, language includes or marks, and the public answers where it can. That dispute already has economic scale: cultural and creative industries were 3.39% of world product and 3.55% of employment, with women at 38% of the cultural workforce and less than 30% of leadership, according to UNESCO in 2025. Connection widens and divides that common sphere: some 6 billion people used the internet in 2025, about 74% of humanity, with 2.2 billion offline, according to the International Telecommunication Union in November 2025; and 5.24 billion social media identities at the start of 2025, 63.9% of world population, according to DataReportal in February 2025. The machine entered the work and the income of whoever makes it: more than 15 billion images generated by August 2023, according to Everypixel Journal in August 2023; and with regulation unchanged, 24% of music creators' income and 21% of audiovisual creators' income would be at risk toward 2028, according to CISAC and PMP Strategy on 04-12-2024. It also disputes the real: 215 generative AI incidents in the 2024 elections, with a harmful role in 69%, according to the International Panel on the Information Environment on 27-05-2025; and the notable models of 2025 counted 59 from the United States, 35 from China and 2 from Europe, according to Stanford HAI in April 2026. In Peru, that way of life is counted and connected unevenly: cultural and creative industries were 1.2% of product and 63,663 jobs in 2017, according to the Culture Satellite Account of the Ministry of Culture and INEI; 12.5% of the population aged 14 and over visited a museum in 2024, according to INEI; households with internet, 62.7%, rural 25.0%, according to INEI in June 2026. Each figure places one part of the question: who gets in, who is left out, who charges and who can answer.The last question is the one the whole argument prepares: if today culture is 3.39% of world product, if 6 billion are on the internet and 2.2 billion are not, if 5.24 billion identities populate the networks and the machine has already generated more than 15 billion images, if the creator's income is at risk and Peru counts its culture at 1.2% of product with rural households with internet at 25.0%, who produces the way of life, who orders it, who charges and who corrects the industry, the state, the platform or the model when the people who were not in the canon answer something else. It does not answer it with a slogan: it leaves it posed with twelve chapters of evidence, asking after the way of life behind each culture and after the voice that can dispute it.",
-      "authors": [
-        "Vicente Gabancho, Juan Diego"
-      ],
-      "doi": "10.5281/zenodo.25203073",
-      "created": "2026-12-14T16:51:46.118871+00:00",
-      "updated": "2026-12-14T16:51:46.496315+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T08:28:46.719703Z",
-  "feed_updated": "2026-12-31T08:28:46.719703Z",
+  "last_checked": "2026-12-31T09:27:05.690633Z",
+  "feed_updated": "2026-12-31T09:27:05.690633Z",
   "published": true,
   "format_revision": 2
 }
