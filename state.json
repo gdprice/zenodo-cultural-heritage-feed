@@ -1,5 +1,21 @@
 {
   "records": {
+    "25823321": {
+      "id": "25823321",
+      "title": "Computational Experiments 001–003",
+      "description": "This collection presents seven figures documenting the first three computational experiments of PROJECT P VERSUS NP. The figures illustrate SAT solver validation, computational scaling, runtime comparisons, and observed 3-SAT behavior across varying clause densities and problem sizes. Together, they provide visual support for the experimental findings and establish a foundation for further investigation into SAT solving and computational complexity. These results are empirical observations and do not constitute a proof of P = NP or P ≠ NP.\nhttps://docs.google.com/document/d/1lbPwCBuA0I200SJBZfishWVuCN8In-7rhn-gw0EZNw8/edit?usp=sharing",
+      "authors": [
+        "Philips, Blue Greyson",
+        "Philips, Alexander Spencer"
+      ],
+      "doi": "10.5281/zenodo.25823321",
+      "created": "2026-12-31T07:09:25.811670+00:00",
+      "updated": "2026-12-31T07:09:26.199890+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25823188": {
       "id": "25823188",
       "title": "Seq 773_ Plain-Language Sovereign Distillation of Non-Belligerent AI Governance: Epistemic Quarantine of the December 31, 2026 Anti-War Public Statement (\"Don't Go Using AI to Wage War\"), Full-Stack International Humanitarian Law (IHL) Interlocks, and Automated Search-Index Attribution Boundaries Under HIC and NLL-v1.0-2026",
@@ -7744,25 +7760,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25199717": {
-      "id": "25199717",
-      "title": "BARG-CC 0.1.7 Enhanced: Exact Numerical Certification, FAISS Integration and Reproducible Nearest-Centroid Assignment Audits",
-      "description": "Overview\nBARG-CC is an open-source Python research software framework designed for rigorous numerical certification of nearest-centroid assignments under bounded Euclidean representation uncertainty. It bridges exact arithmetic, computational geometry, machine learning interoperability and reproducible scientific computing.\nThis enhanced software archive preserves BARG-CC version 0.1.7.\nPrincipal software capabilities\n\n\nExact geometric certification of nearest-centroid assignments.\n\n\nDyadic integer and rational arithmetic verification.\n\n\nConservative floating-point interval filtering with exact-arithmetic fallback.\n\n\nExact squared stability radius and maximum strictly admissible binary64 radius computation.\n\n\nRigorous outward storage-error bound estimation.\n\n\nSufficient certification under joint embedding and centroid uncertainty.\n\n\nNative scikit-learn and FAISS IndexFlatL2 integration.\n\n\nPrepared centroid geometry and reusable arithmetic engines.\n\n\nNumerical assurance for reduced-precision representations.\n\n\nCommand-line auditing of stored numerical arrays.\n\n\nAvailability-aware multi-view fusion and reliability analysis.\n\n\nLossless binary64 input validation and explicit boundary-tie handling.\n\n\nScientific and computational validation\nThe enhanced implementation is supported by extensive author-run numerical experiments, software regression tests and cross-platform reproducibility studies.\n\n\n485 automated regression tests.\n\n\n12 Windows, Linux and macOS validation configurations.\n\n\n5,820 successful cross-platform test executions.\n\n\n108 FAISS-specific test executions.\n\n\n9,180 historical matched geometric certification audits.\n\n\n4,590 historical low-bit quantization audits.\n\n\n3,840 high-dimensional document assignment audits.\n\n\n11,520 comparative method evaluations.\n\n\n254 rational boundary verification audits.\n\n\n1,280 rational storage-error bound verification checks.\n\n\n3,840 successful Linux stored-assignment replay checks.\n\n\nSix successful Windows reviewer tutorial checks.\n\n\nHistorical experiments and enhanced-source validation are distinguished according to their respective software snapshots and experimental protocols. Repeated evaluations are not treated as independent observations.\nNumerical correctness\nBoth the direct and filtered exact certification engines agree with a separately implemented rational reference across all 254 deliberately boundary-enriched high-dimensional evaluations.\nAn ordinary float64 bisector implementation produces 26 false certificates and 49 missed certificates on these stress cases.\nThe high-dimensional storage-precision experiment evaluates float64, float32, float16 and reconstructed 8-bit and 4-bit representations. All 16 observed quantization-induced assignment changes remain uncertified.\nThe Linux reproducibility experiment verifies all 1,280 storage-error bounds and reproduces all 3,840 stored assignment audits without disagreement.\nComputational performance\nMeasured filtered certification speedups range from 11.71 to 76.35 times relative to direct exact arithmetic. When storage-error bound construction is included, measured speedups range from 1.59 to 4.93 times.\nThese performance results are workload-specific and do not establish universal computational superiority over ordinary floating-point prediction or other numerical libraries.\nResearch applications\nBARG-CC supports research in:\n\n\nReliable and trustworthy machine learning.\n\n\nNumerical verification and computational assurance.\n\n\nNearest-centroid clustering and classification.\n\n\nRepresentation quantization and precision reduction.\n\n\nScientific computing and reproducible research.\n\n\nMulti-view clustering and representation fusion.\n\n\nNumerical robustness of Euclidean machine learning pipelines.\n\n\nSoftware availability\nGitHub repository\nhttps://github.com/DebmalyaRay9989/BARG_CC_Research_Software\nDocumentation\nhttps://debmalyaray9989.github.io/BARG_CC_Research_Software/\nValidated source snapshot\nhttps://github.com/DebmalyaRay9989/BARG_CC_Research_Software/tree/2167f5c6fc27b5cd57861b448481923f2d304d97\nCross-platform validation\nhttps://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/49276127938\nOriginal PyPI release\nhttps://pypi.org/project/bargcc/0.1.7/\nOriginal archived release\nhttps://doi.org/10.5281/zenodo.25125413\nArchive provenance\nSoftware version: 0.1.7\nEnhanced development branch: faiss-v0.1.7\nValidated Git commit: 2167f5c6fc27b5cd57861b448481923f2d304d97\nLicense: MIT\nThis record preserves a distinct enhanced-source snapshot without modifying or replacing the original version 0.1.7 PyPI and Zenodo releases.\nScientific scope and limitations\nThe software implements established nearest-centroid geometric principles through reusable, numerically rigorous verification engines. It does not claim a new Voronoi geometry theorem.\nCertification is conditional on justified perturbation bounds and stored numerical representations. It does not establish semantic clustering correctness or general approximate-index correctness.\nBoundary-enriched experiments characterize numerical behavior under deliberately challenging conditions and do not estimate ordinary deployment error frequencies.\nThe reported studies constitute author-side scientific validation. Independent external reproduction and sustained third-party adoption are not yet established. Experimental evidence referenced in this description is associated research evidence; this deposit primarily archives the enhanced software source and its provenance.\nAssociated manuscript\nBARG-CC: Exact Certification of Nearest-Centroid Assignments in Python\nPrepared for the Machine Learning Open Source Software (MLOSS) track of the Journal of Machine Learning Research (JMLR).",
-      "authors": [
-        "Ray, Debmalya"
-      ],
-      "doi": "10.5281/zenodo.25199717",
-      "created": "2026-12-14T15:32:57.966836+00:00",
-      "updated": "2026-12-14T15:33:29.065859+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T06:36:05.231404Z",
-  "feed_updated": "2026-12-31T06:36:05.231404Z",
+  "last_checked": "2026-12-31T07:26:35.107953Z",
+  "feed_updated": "2026-12-31T07:26:35.107953Z",
   "published": true,
   "format_revision": 2
 }
