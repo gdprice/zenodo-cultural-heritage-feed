@@ -1,5 +1,20 @@
 {
   "records": {
+    "25819687": {
+      "id": "25819687",
+      "title": "co-agenticOS: The Culture of AI-Involved Software Engineering",
+      "description": "co-agenticOS is the governance specification of the AgentLoom family: the culture of human-AI collaboration in software and research work, five governance principles every field inherits (accountable human gate, evidence class, supervision level, fail direction, source authority), each with an honest status line, and per-field domain packs (GIS, digital libraries, scientific visualization, general practices) with governance placements and skills. Patterns were harvested from a production research-data platform and screened for generality before publication.",
+      "authors": [
+        "Guan, Boyuan (Keven)"
+      ],
+      "doi": "10.5281/zenodo.25819687",
+      "created": "2026-12-31T02:38:35.561426+00:00",
+      "updated": "2026-12-31T02:38:35.810940+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "Responsible AI policy and practice"
+      ]
+    },
     "25819213": {
       "id": "25819213",
       "title": "Return to Authors: ...",
@@ -7745,25 +7760,10 @@
         "AI and cultural heritage",
         "Responsible AI policy and practice"
       ]
-    },
-    "25193741": {
-      "id": "25193741",
-      "title": "Fourteen or Forty-Four? When to Withhold a Reading in AI-Assisted Collation. Supplement S1",
-      "description": "This supplement follows disputed readings in two Chinese printed witnesses to Qi zheng lüe shu 奇症略述, held at the Bodleian Libraries under the shelfmarks Sinica 1784 and Sinica 2021. It preserves a register of thirty-two editorial decisions concerning thirty-one passages. A case concordance links twenty-four Chinese case histories to John Glasgow Kerr's report for 1868. Measurements of character spacing and shape, comparisons of annotated passages, a TEI example and four recorded AI exchanges document the grounds and limits of the readings.\nVersion 11.6 adds Supplementary Appendix A, with data, source locators and code. In 24 paired cases six narratives agree verbatim under the documented exclusions. The five Chinese counts for crushing total 23 in each transcription. The English summary gives 21 sittings. The counting units may differ. New comparisons cover letterforms beside the death count and the extent fields of 142 annotations in the Sinica 1784 transcription (v0.3.2). The earlier case concordance and the published transcriptions remain unchanged.\nVersion 11.3 added the instructions and image identifiers for a reading exercise involving three extracts from Sinica 1784. The instructions are in Chinese with an English guide. The exercise leaves the historical register unchanged. Individual responses, private correspondence and image files are excluded. The historical materials in the baseline directory retain the numbering and scope of an earlier stage of the research.\nExtract the ZIP file and open START.html for the bilingual guide. The command python3 -B verify.py checks the included records offline with Python 3.9 or later. Additional scripts use the cited source archives and image details. Consult README.md for dependencies and instructions. Each source edition and linked image retains its own rights statement.\nLicences by component. CC BY 4.0 covers original data, editorial arrangement and documentation. MIT covers original Python software. Third-party materials and prior sources retain their own terms. Historical facts and public-domain texts carry no new exclusive claim. See RIGHTS.md, FILE_RIGHTS.csv and SOURCE_RIGHTS.csv for the allocation and credits.",
-      "authors": [
-        "Chu, Chen-Yu"
-      ],
-      "doi": "10.5281/zenodo.25193741",
-      "created": "2026-12-14T13:22:30.379766+00:00",
-      "updated": "2026-12-14T13:22:30.952104+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T02:29:06.273508Z",
-  "feed_updated": "2026-12-31T02:29:06.273508Z",
+  "last_checked": "2026-12-31T03:29:09.711461Z",
+  "feed_updated": "2026-12-31T03:29:09.711461Z",
   "published": true,
   "format_revision": 2
 }
