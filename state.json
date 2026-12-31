@@ -1,5 +1,20 @@
 {
   "records": {
+    "25832594": {
+      "id": "25832594",
+      "title": "The Reality of Photographs in the Age of Artificial Intelligence: A Proposed Sociological Framework",
+      "description": "It is often difficult to tell whether a photograph is real or a product of artificial intelligence simply by looking at it. Viewers therefore turn to the word of a fact-checking organization, a news report, an expert, or a detection tool. This theoretical article asks whose word counts as evidence in such situations, and why, and proposes a sociological framework for examining this question. The framework looks at who says that an image is real or fake, on what they base this, and who accepts their word. Adapted from digital journalism research, these three questions are considered together with the sociology of photography. They are then used to examine four purposively selected images that circulated in 2026, through news reports and fact-checks. The Kerem Aktürkoğlu image was called “fake” on two separate grounds, while the Oğuzhan Uğur image was shown to be fake partly with the help of an old news photograph. The wolf image in South Korea was used in an official briefing before it was found to be fake. In the case of Nicolás Maduro, too, some of the institutions that reached the same judgment had looked at the same watermark. This shows that, in these examples, institutions relied in part on one another, on archives, and on the tools of technology companies when reaching a judgment. For this reason, the article argues that the debate on fake images should not be confined to detection technologies but should also address trust in institutions.Keywords: Sociology of photography; Visual sociology; Artificial intelligence; Epistemic authority; Fact-checking",
+      "authors": [
+        "ÖZAY SÖĞÜTLÜLER, Ece Nur"
+      ],
+      "doi": "10.5281/zenodo.25832594",
+      "created": "2026-12-31T11:57:26.351040+00:00",
+      "updated": "2026-12-31T11:57:26.833485+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25830931": {
       "id": "25830931",
       "title": "PSAC-MM: Reproducibility Package for Persistent Safety-Aware Mission Management in UAV–UGV Precision Agriculture",
@@ -7752,25 +7767,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25206918": {
-      "id": "25206918",
-      "title": "Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage",
-      "description": "Preprint v1.1.0 (not yet peer reviewed). Patent Pending (U.S. Provisional Patent Application No. 64/217,178, filed December 10, 2026). Source-available strictly under the Academic & Non-Commercial Research License (see LICENSE inside archive; free for peer review and non-commercial academic reproduction; NO commercial use and NO patent license granted; commercial inquiries: christopherhamiltonresearch@gmail.com). Evaluates four MIT-licensed diabetic retinopathy architectures (ResNet-50, ConvNeXt-Small, EfficientNet-B0, DINOv2-ViT-Small) across all 1,744 external Messidor-2 fundus images (kindly provided by the Messidor program partners, LaTIM laboratory / ADCIS, https://www.adcis.net/en/third-party/messidor/) and 870 unique bilateral patient exams under simulated relative linear-RGB anterior-segment optics, complete 2^3 factorial mitigation ablation + clean control (17 float32 score archives, 118,592 inferences), alternative open quality gates, OR-Tools CP-SAT monotone triage verified 100% by exhaustive prefix enumeration, Lean 4.33.1 library (14 theorems, standard axioms only), and sanitized replayable FormalGen proof sources (29 theorems, commit 84c9d2a5). Multi-model AI assistants assisted coding, audit review, and editing under full human author oversight; no generative AI modified any clinical image. Staged 100-image blinded clinician gradability packet remains ungraded offline.",
-      "authors": [
-        "Hamilton, Christopher"
-      ],
-      "doi": "10.5281/zenodo.25206918",
-      "created": "2026-12-14T19:24:25.165730+00:00",
-      "updated": "2026-12-14T19:24:25.545894+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T11:25:10.101697Z",
-  "feed_updated": "2026-12-31T11:25:10.101697Z",
+  "last_checked": "2026-12-31T12:30:55.900542Z",
+  "feed_updated": "2026-12-31T12:30:55.900542Z",
   "published": true,
   "format_revision": 2
 }
