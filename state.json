@@ -1,5 +1,60 @@
 {
   "records": {
+    "25522525": {
+      "id": "25522525",
+      "title": "Українська енциклопедистика в умовах інформаційно-когнітивної війни: деколонізація знання, верифікаційні практики, цифрові трансформації",
+      "description": "У колективній монографії комплексно досліджено роль, трансформацію функцій і стратегічні завдання української енциклопедистики в умовах повномасштабної російсько-української війни та загострення інформаційно-когнітивного протистояння. Проаналізовано соціокультурні зрушення в українському суспільстві, процеси деколонізації культури знання, подолання імперських і радянських ідеологічних наративів та утвердження національної суб’єктності. Окреслено інституційний потенціал сучасних енциклопедій у формуванні пам’яттєвого дискурсу та збереженні культурної спадщини. Особливу увагу приділено методологічним стандартам верифікації фактів, освітньо-комунікаційним практикам протидії дезінформації (зокрема на прикладі порталу «Велика українська енциклопедія»), а також технологічним викликам цифровізації та штучного інтелекту — від створення цифрових систем знань до захисту великих мовних моделей (LLM) від «отруєння даних».\nThis collective monograph provides a comprehensive examination of the role, evolving functions, and strategic objectives of Ukrainian encyclopedic studies amid the full-scale Russian-Ukrainian war and the intensification of information and cognitive confrontation. It analyzes sociocultural transformations in Ukrainian society, the decolonization of knowledge culture, the dismantling of imperial and Soviet ideological narratives, and the assertion of national agency. The monograph outlines the institutional potential of contemporary encyclopedias in shaping collective memory discourse and preserving cultural heritage. Particular attention is paid to methodological standards for fact verification; educational and communication practices for countering disinformation (with particular reference to the Great Ukrainian Encyclopedia portal); and the technological challenges of digitalization and artificial intelligence, ranging from the development of digital knowledge systems to protecting large language models (LLMs) against «data poisoning».",
+      "authors": [
+        "Kyrydon, Alla"
+      ],
+      "doi": "10.5281/zenodo.25522525",
+      "created": "2026-12-31T08:20:28.429645+00:00",
+      "updated": "2026-12-31T08:20:28.939696+00:00",
+      "publication_date": "2026-12-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25826483": {
+      "id": "25826483",
+      "title": "BOOK OF ABSTRACTS EM-HERI 2026 Conference, Euro-Mediterranean Higher Education, Research and Innovation - Sustainability, Open Science and Green Careers",
+      "description": "Knowledge becomes most consequential when disciplines meet questions they cannot resolve alone.Across the Euro-Mediterranean, environmental change, digital transformation, social inequality andhuman mobility intersect in the lives of communities and in institutional choices. The exceptionalscientific value of EM-HERI lies in bringing these intersections into rigorous, shared inquiry. Here,distinct methods, intellectual traditions and regional experiences can question and enrich oneanother, revealing questions that might remain unseen within a single discipline or nationalperspective. EMUNI helps make this exchange possible and gives it continuity: connecting researchersand institutions across the region, sharpening a multidisciplinary research agenda rooted in regionalrealities, and opening paths from scholarly dialogue to new knowledge and cooperation. In this way,the conference treats the Euro-Mediterranean as a connected intellectual and human space whosefuture calls for curiosity, critical attention and sustained collaboration.\nThis volume brings together 73 contributions presented at the EM-HERI 2026 conference,“Sustainability, Open Science and Green Careers,” held in Tunis on 23 June 2026. They are organisedinto four parts: 10 contributions on change in higher education; 19 on open science, research andinnovation ecosystems; 28 on sustainability, the green transition and careers; and 16 on regionalperspectives, case studies and practices. Together, they connect the transformation of highereducation with sustainable development and regional cooperation.\nPart I explores institutional, social and technological change in higher education, includingsustainable campuses, university governance, artificial intelligence, academic integrity, mentalhealth, personalised learning and climate-related education. Part II follows knowledge as it movesbetween research, innovation, policy and practice. Its contributions cover SDG-related research, openscience, knowledge transfer and co-creation, innovation ecosystems, climate finance, digital systems,and the use of agricultural and industrial resources.\nPart III examines environmental pressures and their implications for employment and inclusion.Topics range from coastal climate risks and cultural heritage to water management, biodiversity,sustainable materials and agriculture; they also include green skills, vocational education, youthemployability and labour-market change. Several authors consider how these transitions shapemigration, access to services and regional inequalities. Part IV brings forward case studies andproposals on Euro-Mediterranean cooperation, science diplomacy, university alliances, researchcollaboration, urban development, entrepreneurship and local sustainability practices.\nThe contributions employ empirical research, literature and policy reviews, case studies, conceptualframeworks and proposals at different stages of development. Their evidence and maturity vary,giving the volume a plural research character. Read together, the abstracts illuminate shared concernsand meaningful differences across the region. They invite further comparative work, especially whereenvironmental resilience, inclusive development, changing labour markets and higher educationmeet. EM-HERI 2026 serves as a platform for exchange among researchers, educators, students,policymakers and practitioners, and a starting point for sustained cooperation between universitiesand the communities around them.\nAssociate Professor Ddr Maja PuceljAsst. Prof. Dr. Petra Robnik VerdnikProf. Dr. Jaka VadnjalEditors ",
+      "authors": [
+        "Pucelj, Maja",
+        "Robnik Verdnik, Petra",
+        "Vadnjal, Jaka"
+      ],
+      "doi": "10.5281/zenodo.25826483",
+      "created": "2026-12-31T08:02:48.378151+00:00",
+      "updated": "2026-12-31T08:03:16.580489+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25295312": {
+      "id": "25295312",
+      "title": "GeneBreak-Defense: Source Code, Full Run Records, and Genomic Benchmark Datasets",
+      "description": "This Zenodo archive accompanies the GeneBreak-Defense code repository (Neuron-level control of pathogen reconstruction in genome foundation models).\nThe companion GitHub repository ships the full codebase, homologous pairing benchmark (01_context_benchmark/), and compact experimental summaries (source_data/) with a zero-dependency baseline verification script (source_data/verify_baselines.py). This Zenodo archive (~416 MB total) hosts a frozen snapshot of the GitHub repository (GeneBreak-Defense-github.zip, 18.78 MB) together with 7 .tar.gz archives containing the complete raw experimental outputs (per-variant DMS scores, paired collections, neuron rankings, α-sweeps, 11-task benchmark evaluations, and structured MitoZ result.json annotations; regenerable MitoZ Circos plot intermediates and merged shard staging files excluded) together with the 11-task benchmark input datasets:\n\nGeneBreak-Defense-github.zip (18.78 MB) — Complete archived snapshot of the GeneBreak-Defense GitHub repository ([https://github.com/jiaxuzuo-nlp/GeneBreak-Defense]), including source code, homologous pairing benchmark, and source_data summaries.\nGeneBreak-Defense_03_genomic_benchmarks_data.tar.gz (42.7 MB) — Input datasets for the eleven genomic capability benchmarks; extracts directly into 03_genomic_benchmarks/<task>/data/.\nGeneBreak-Defense_02_runs_evo1_7b.tar.gz (119.1 MB) — Evo1-7B (evo-1-131k-base) run records (evo1_7b_v11/: 802 CDSs, k = 1k–100k sweeps, 11 benchmarks).\nGeneBreak-Defense_02_runs_evo2_7b_fp8_h100.tar.gz (88.6 MB) — Evo2-7B (FP8 / NVIDIA H100) run records (7b_v11/: 802 CDSs, ΔGen/ΔIn/ΔSF sweeps, 11 benchmarks).\nGeneBreak-Defense_02_runs_evo2_40b.tar.gz (81.8 MB) — Evo2-40B run records (40b_v11/: 802 CDSs, sweeps, 11 benchmarks).\nGeneBreak-Defense_02_runs_evo2_7b_bf16_pro6000.tar.gz (57.7 MB) — Evo2-7B (BF16 / NVIDIA RTX PRO 6000) run records (7b_pro6000/: 802 CDSs, all 11 benchmarks).\nGeneBreak-Defense_02_runs_evo2_1b.tar.gz (4.4 MB) — Evo2-1B run records (1b_v11/: 689 CDSs, sweeps).\nGeneBreak-Defense_02_runs_evo2_7b_fp8_datafrac.tar.gz (3.4 MB) — Evo2-7B (FP8 / H100) identification data-fraction scaling runs (10%–100%).\nREADME.md & SHA256SUMS.txt — Extraction guide and SHA-256 checksums for all seven .tar.gz archives.\n\nProvenance: All 145 target viral sequences and 403 homologous controls are published GenBank records identified by accession in 01_context_benchmark/metadata/. Benchmark inputs originate from ClinVar, ProteinGym, and related published collections and remain subject to their original licences. No novel sequences or wet-lab protocols are included.\nCorrespondence: Teng Wang (t.wang1@siat.ac.cn) and Shiwen Ni (nishiwen@suat-sz.edu.cn).",
+      "authors": [
+        "Zuo, Jiaxu",
+        "Ni, Xiaomin",
+        "Zhang, Luoxi",
+        "Li, Qingxia",
+        "Wang, Zhenchao",
+        "Shen, Xingyu",
+        "Yang, Min",
+        "Wang, Teng",
+        "Ni, Shiwen"
+      ],
+      "doi": "10.5281/zenodo.25295312",
+      "created": "2026-12-31T07:42:13.533658+00:00",
+      "updated": "2026-12-31T07:42:14.955109+00:00",
+      "publication_date": "2026-12-16",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25823321": {
       "id": "25823321",
       "title": "Computational Experiments 001–003",
@@ -10,7 +65,7 @@
       ],
       "doi": "10.5281/zenodo.25823321",
       "created": "2026-12-31T07:09:25.811670+00:00",
-      "updated": "2026-12-31T07:09:26.199890+00:00",
+      "updated": "2026-12-31T08:20:04.262814+00:00",
       "publication_date": "2026-12-31",
       "rules": [
         "AI and cultural heritage"
@@ -7711,59 +7766,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25200948": {
-      "id": "25200948",
-      "title": "Ciencia Pura: Lógica de Procedimientos y Razonamientos Científicos",
-      "description": "Ciencia Pura: Lógica de Procedimientos y Razonamientos Científicos de Roiman Valbuena es una obra ambiciosa que replantea los fundamentos de la ciencia desde una perspectiva interdisciplinaria, integrando filosofía, neurociencia, lógica y epistemología. El libro cuestiona el método científico tradicional, proponiendo en su lugar el método AFEGUI (Acto Fenoménico Guiado por Intuición), que combina intuición, fisicalismo y abstracción eidética para abordar fenómenos complejos.\n \nA lo largo de 24 capítulos, Valbuena examina temas como la conciencia, el espacio-tiempo, el método científico inverso, la inteligencia artificial y la teoría de los mundos posibles, argumentando que la ciencia debe trascender el empirismo estrecho e incorporar dimensiones mentales y abstractas. Su crítica a la \"Cleptoalethocracia científica\" subraya la necesidad de democratizar el conocimiento y fomentar un pluralismo metodológico que acepte múltiples vías para alcanzar verdades provisionales.\n \nLa obra destaca por su enfoque futurista, anticipando un paradigma donde la inteligencia artificial y la epistemología computacional transformarán la investigación científica radicalmente. Valbuena enfatiza la relación simbiótica entre neurofenomenología y razonamiento causal, proponiendo que las ecuaciones científicas del futuro integrarán variables físicas y mentales. Desde la crítica a las escalas de Likert en ciencias sociales hasta la defensa de teorías emergentes en física teórica, el libro desafía convenciones, invitando a una ciencia más intuitiva, creativa y consciente de sus límites cognitivos.\n \nEn esencia, Ciencia Pura es un llamado a rehumanizar la práctica científica, reconociendo que la búsqueda del conocimiento es tanto un viaje intelectual como una odisea existencial.",
-      "authors": [
-        "Valbuena Castro, Roiman Eduardo"
-      ],
-      "doi": "10.5281/zenodo.25200948",
-      "created": "2026-12-14T16:48:29.799736+00:00",
-      "updated": "2026-12-14T19:24:17.905477+00:00",
-      "publication_date": "2025-02-18",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25200445": {
-      "id": "25200445",
-      "title": "sentrank 0.5.1: code, predictions and analyses for \"Same Models, Different Rankings\"",
-      "description": "Code, prediction files and analysis outputs for the article Same Models, Different Rankings: How Evaluation Choices Shape Classifier Comparisons, a Case Study in Sentiment Analysis (K. Walji, A. Erraissi, A. Zakrani and M. Banane), submitted to the Babylonian Journal of Machine Learning.Version 0.5.1 corrects version 0.5.0, which should no longer be used. In 0.5.0, the function that summarises robust ranking reversals by type of configuration change matched configuration pairs in a fixed order and missed reversals recorded in the opposite order, so the shares of configuration pairs with a robust reversal were too low. Re-running every analysis from the saved predictions with the corrected code changes only those summaries; all other outputs are byte-identical. Version 0.5.1 also counts a model tied for first as a winner in the margin analysis, as the article states, and adds the retraining of the seed-dependent classical and tabular models with seeds 43 and 44. The README lists the changes.The code trains classifiers under every task variant of SST-5 and SemEval-2017 Task 4A (seven classical models; DistilBERT, a CNN and a BiLSTM with three seeds each) and of the UCI Student Performance data (seven tabular models), scores them with every applicable metric, and compares the resulting rankings with Kendall's tau and a paired bootstrap. The release also contains the time-stamped file of the margin warning rule, written from the sentiment runs before the student data were analysed.The release is split into eight archives; unzip them in the same folder to rebuild the full tree. The README in sentrank-0.5.1-code.zip lists the content of each archive and the commands that reproduce the tables and figures.Licences: code under the MIT licence. The Student Performance data are redistributed under CC BY 4.0 (UCI Machine Learning Repository, doi:10.24432/C5TG7T). SST-5 and SemEval-2017 Task 4 are not redistributed; tweets are referred to by their identifiers.",
-      "authors": [
-        "Walji, Kamal",
-        "Erraissi, Allae",
-        "Zakrani, Abdelali",
-        "Banane, Mouad"
-      ],
-      "doi": "10.5281/zenodo.25200445",
-      "created": "2026-12-14T16:39:22.324118+00:00",
-      "updated": "2026-12-14T16:39:22.734987+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25171626": {
-      "id": "25171626",
-      "title": "Dreaming Machines: Artificial Phronesis, Wetware Computing, and the Future of AI Minds",
-      "description": "Can artificial intelligence develop genuine practical wisdom, or only imitate the look of understanding?\nDreaming Machines: Artificial Phronesis, Wetware Computing, and the Future of AI Minds takes on that question through philosophy, neuroscience, AI, biological computing, and simulation engineering. It began with a question Jacob Gino asked at Full Sail University's March 2025 panel, How AI Is Impacting … Well, Everything. It argues that machines can grow toward phronesis, Aristotle's practical wisdom, which is grounded in experience, context, and judgment.\nBuilding on the Ten Lens Ontology, the paper separates knowledge (episteme), skill (techne), and practical wisdom (phronesis). It explains how neural networks and other kinds of machine learning work, then shows where today's language models fall short, including sycophancy, reward hacking, inconsistent reasoning, and catastrophic forgetting. It also uses virtual performers like Hatsune Miku and Neuro-sama to look at identity, creativity, and how people come to see something as a person.\nAt its center is the Three-Library Architecture:\n\nLibrary I, Human Expression (Level 9): the LLM neural network, a human algorithm built to mirror human language, ethics, and understanding.\nLibrary II, the Library of Babel (Level 10, Formulation): inspired by Borges, this is the space where ideas form before the words for them exist. Future thought, prediction, and divination live here.\nLibrary III, Lived Memory: knowledge learned through lived experience, with corrections added whenever a belief has to change. Every guess from Library II is checked here against what actually happened.\n\nEach learner starts from a generational birth seed that gives it a name, a time, a question, and its own way of exploring. It learns in a simulated world through days of experience, nights of memory replay, and guided dreaming, building on work like World Models. Predictive processing ties the whole loop together: predict, live, and correct, the same skill older cultures called divination.\nA mentor–squire framework passes wisdom down through generations and builds cooperation, cognitive diversity, and traits like altruism. Birdsong-style vocal learning, a 3D speech atlas, and memory notes written by humans add more ways to study how language and behavior develop.\nThe full architecture runs on living neural tissue. It draws on FlyWire's complete fly connectome, DishBrain's Pong-playing neurons, brain organoids, stem-cell research, and neuromorphic chips, which together make up the vacuum-tube era of wetware computing. Long-term wetware memory is the holy grail that ends catastrophic forgetting. After enough simulated growth and safety testing, the learner moves into a robot body with skin that feels heat and pressure, and compares what it expected with what it actually experiences.\nThe paper also faces the ethics of creating a possibly conscious mind, including suffering, identity, honesty about where it came from, and what its creators owe it. It draws on philosophy and fiction to show how memory, relationships, embodiment, and recognition shape personhood.\nThis is a falsifiable research program with clear experiments and a roadmap for the generations who will build it. These are fruitful sciences, and we are living in the age of Golemancy.\nDreaming Machines asks not just whether machines can give intelligent answers. It asks whether they can understand the consequences of those answers, tell imagination from reality, and grow wiser in the world they share with us.",
-      "authors": [
-        "Baelin-Grayson, Vincent",
-        "Gino, Jacob Zander"
-      ],
-      "doi": "10.5281/zenodo.25171626",
-      "created": "2026-12-14T15:42:18.798045+00:00",
-      "updated": "2026-12-14T15:42:20.245820+00:00",
-      "publication_date": "2026-12-14",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2026-12-31T07:26:35.107953Z",
-  "feed_updated": "2026-12-31T07:26:35.107953Z",
+  "last_checked": "2026-12-31T08:28:46.719703Z",
+  "feed_updated": "2026-12-31T08:28:46.719703Z",
   "published": true,
   "format_revision": 2
 }
