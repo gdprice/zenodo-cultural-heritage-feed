@@ -1,5 +1,21 @@
 {
   "records": {
+    "25863354": {
+      "id": "25863354",
+      "title": "Human–AI Collaboration in Libraries",
+      "description": "Artificial intelligence (AI) technology has brought significant changes to the field of library and information science, much as it has to other sectors. It has transformed the very nature of traditional libraries; AI is now being utilized to enhance operational efficiency, improve access, and elevate the user experience. This article focuses on three key areas: cataloging, recommendation systems, and the collaboration between humans and AI.\nThe article discusses how machine learning, deep learning, and natural language processing can be leveraged to optimize information creation, retrieval, and the delivery of library services. It also highlights the crucial role of librarians in this advanced AI era, emphasizing the importance of integrating human expertise with technology. Furthermore, the article addresses ethical concerns—most notably regarding privacy—and explores challenges related to algorithms, while offering suggestions for future implementation. The central argument is that while AI technology accelerates operations, human skills remain indispensable for ensuring accuracy, upholding ethical standards, and achieving a nuanced understanding of information.\n ",
+      "authors": [
+        "Rajam, Rajesh",
+        "Kantule, Shyamsundar"
+      ],
+      "doi": "10.5281/zenodo.25863354",
+      "created": "2027-01-01T09:56:07.814264+00:00",
+      "updated": "2027-01-01T09:56:08.133536+00:00",
+      "publication_date": "2026-11-30",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25861354": {
       "id": "25861354",
       "title": "The Civic Cost of Identification: Artificial Intelligence and the Deterrence of Participation in Public Meetings",
@@ -7739,26 +7755,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25235369": {
-      "id": "25235369",
-      "title": "The Temporal Authority of Classification: Artificial Intelligence and the Governance of Changing Human Conditions",
-      "description": "A child develops a rash after taking penicillin, and someone records a drug allergy. Forty years later, the label remains in her medical record, influencing which antibiotics she can receive. The original reaction may have been misinterpreted, or a genuine allergy may have disappeared over time. Yet the classification continues to govern treatment because no one has established that it should stop. The consequences can include less suitable antibiotics, greater expense and increased exposure to resistant infections. Removing a label without proper examination can also be dangerous. The problem is not simply whether the original determination was accurate, but whether the grounds for its continued authority still exist.\nThe Temporal Authority of Classification: Artificial Intelligence and the Governance of Changing Human Conditions examines the duration of consequential classifications made by human institutions and increasingly supported by artificial intelligence. Its governing proposition is that the validity of an earlier determination does not independently establish its continuing authority. A classification may accurately describe an event or condition at one moment while becoming an inadequate basis for governing a person's later circumstances. The paper distinguishes preserving knowledge of the past from preserving the authority of that knowledge over the future. It develops six grounds for the duration of classificatory authority: fixed-duration, condition-dependent, evidence-dependent, purpose-dependent, transitional and continuing.\nThree investigations examine different relationships between classification and change. At Royal Adelaide Hospital, a neural network helped identify patients whose recorded penicillin allergies warranted specialist reassessment. Clinicians retained authority over the decision to remove or narrow a label, using patient histories and, when appropriate, supervised testing. During a fourteen-week implementation study, approximately one in six flagged patients had their allergy label removed during admission. The results concern a combined clinical and computational intervention at one hospital, not the independent effectiveness of the software or a demonstrated improvement in outcomes across healthcare systems.\nThe second investigation examines the Veterans Health Administration's Care Assessment Needs score, an automated prediction of hospitalization or death used to identify patients who may require additional attention. During the period studied, more than five million veterans received regularly updated risk assessments, but the underlying model remained based on earlier data. As patient populations, patterns of care and outcome frequencies changed, the relationship between high-risk classifications and observed outcomes deteriorated. Recalculating a score with current information did not establish that the assumptions governing the calculation remained current. The third investigation concerns Twitch, which changed its platform enforcement rules in 2025 so that most recorded violations ceased contributing to penalties after specified periods. Further reforms in 2026 restricted some suspensions to the particular activities involved. These changes illustrate how an institution can limit the duration and scope of a classification without necessarily denying that the original event occurred.\nThe paper distinguishes the discovery of an original error from the recognition that a once-valid determination has been overtaken by changed circumstances. It also examines how classifications can obstruct the evidence or development needed to demonstrate that they have become obsolete. An allergy label can prevent ordinary exposure that might reveal tolerance; exclusion from an activity can prevent a person from demonstrating the competence or conduct required for reinstatement. The analysis develops an architecture of classificatory release, including automatic expiration, scheduled reassessment, event-triggered review, person-initiated review and independent examination. It distinguishes these routes from partial and complete release, and from the subsequent restoration of meaningful participation.\nSeven capacities of classificatory intelligence are identified: recognition, classification, authorization, temporal discernment, reassessment, release and reinstatement. The framework treats the continuation of a consequential classification as a continuing exercise of authority requiring grounds of its own. The evidence does not establish that every classification should expire automatically, nor that reassessment should always result in release. Some restrictions remain justified by serious risks, enduring conditions or purposes that survive the original event. The central requirement is that institutions remain capable of examining whether those grounds persist and ending consequences that no longer warrant continuation. Human development requires the possibility of becoming something an earlier classification could not describe. The past may retain its truth without retaining its authority over the future.",
-      "authors": [
-        "Cary, Alexandra"
-      ],
-      "doi": "10.5281/zenodo.25235369",
-      "created": "2026-12-15T11:34:42.256865+00:00",
-      "updated": "2026-12-16T10:58:32.170028+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2027-01-01T09:27:32.860223Z",
-  "feed_updated": "2027-01-01T09:27:32.860223Z",
+  "last_checked": "2027-01-01T10:25:55.652943Z",
+  "feed_updated": "2027-01-01T10:25:55.652943Z",
   "published": true,
   "format_revision": 2
 }
