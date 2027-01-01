@@ -1,5 +1,39 @@
 {
   "records": {
+    "25867249": {
+      "id": "25867249",
+      "title": "AI Waste Collector: A Smart Waste Reporting, Analysis and Collection Solution",
+      "description": "Municipal waste collection depends on information about conditions that can change between scheduled service visits. This paper presents AI Waste Collector, a software platform that connects citizen-submitted waste reports with AI-assisted image interpretation, report prioritization, map-based review, and historical record analysis. A resident submits a photograph and available location details through a web interface. The backend sends the image to the Google Gemini API for visual in-terpretation and stores report information in an SQLite database. A separate priority component assigns Low, Medium, or High priority using contextual factors specified in the system design: visible waste severity, repeated reports, geographical context, and report age or unresolved status. The collector dashboard presents the submitted image, generated description, available category information, priority, and location for staff review. Stored reports can also be examined to identify locations that receive repeated submissions. The implementation uses React, Node.js, Express, SQLite, and geospatial visualization libraries. AI-generated in-formation is advisory; collection staff remain responsible for verifying reported conditions before taking operational action.",
+      "authors": [
+        "Vaishnavi Kushwaha",
+        "Vaishnavi N Badiger",
+        "Yashodha",
+        "Zoya Samie",
+        "Jaya Karuna"
+      ],
+      "doi": "10.5281/zenodo.25867249",
+      "created": "2027-01-01T13:03:37.395618+00:00",
+      "updated": "2027-01-01T13:03:38.218062+00:00",
+      "publication_date": "2027-01-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25867031": {
+      "id": "25867031",
+      "title": "From Black Shale to State Budget: GranMorgu, Block 58, one case carried through the whole of GIP, together with the newsletters and GLIAG",
+      "description": "This essay follows one field, GranMorgu in Block 58 offshore Suriname, through ten linked steps: source rock, maturation, migration, reservoir and trap, discovery, investment, production, contract split, State receipts and the next decision. Each step uses a module of the Golden Lane Intelligence Platform (GIP), and the essay shows how the daily Basin Watch newsletters and GLIAG's advisory work keep that chain current.\nMain findings\nAt GIP's median cell, Block 58 would supply about 114 million barrels of recoverable oil equivalent, 15% of the field's 760 million. About 12% of the neighbouring source-rock kitchen would be enough to fill it. Charge from outboard is therefore likely. One richer GIP column at Maka Central-1 points the other way, and the essay reports it.\nIn VAL-01, one year of delay costs the State as much as losing 52 million barrels (7% of the field), and costs TotalEnergies and APA together as much as losing 185 million (24%).\nAt a flat Brent price of USD 70, each barrel brings the State about USD 23 over the life of the field, before Staatsolie's own share. Direct State income peaks at about USD 2.3 billion in 2033.\nMethod and limits. Published facts, GIP model results, missing data and GLIAG judgement are labelled separately. The mass balance and the delay comparison are screening calculations on public information. They are not reserves or resources under PRMS, and not a forecast of State revenue. Measured source-rock maturity in Block 58, the operator's volume range and the signed contract are not public.\nDocument GLIAG-ESS-2027-0101-GIP-01, Revision 1.0. Web edition: https://petroleumenergyinsights.com/from-black-shale-to-state-budget-granmorgu-gip/\nResearch, calculation, drafting, artwork and layout were assisted by artificial intelligence under the author's direction. Text and figures: CC BY-NC-ND 4.0. GIP, its modules and methods remain proprietary. Text and data mining is reserved under Article 4(3) of Directive (EU) 2019/790 and Article 15o of the Dutch Auteurswet.",
+      "authors": [
+        "Chin-A-Lien, Marcel P.T."
+      ],
+      "doi": "10.5281/zenodo.25867031",
+      "created": "2027-01-01T12:56:39.649910+00:00",
+      "updated": "2027-01-01T12:56:40.562331+00:00",
+      "publication_date": "2027-01-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25864582": {
       "id": "25864582",
       "title": "Auditable by Design: Authorizing and Verifying AI-Assisted Migration to Post-Quantum Cryptography",
@@ -7717,46 +7751,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25246184": {
-      "id": "25246184",
-      "title": "Awareness and Utilization of Artificial Intelligence Technologies Amongst Students with  Visual and Hearing Impairment in Tertiary Institution Libraries in Imo State",
-      "description": "This study investigates the awareness and utilization of artificial intelligence (AI) technologies among students with visual and hearing impairments in tertiary institution libraries in Imo State, Nigeria. Despite growing discourse on AI in Nigerian academic libraries, empirical evidence regarding the experiences of the end-users most directly affected students with sensory disabilities remains scarce, particularly at the sub-national level. A descriptive survey design was adopted. The population comprised students with visual and hearing impairment across tertiary institutions in Imo State. A purposive sampling technique was used to select 87 respondents and data were collected through a structured questionnaire. Descriptive statistics were employed for data analysis. The findings reveal low-to-moderate awareness of AI-powered assistive technologies among students with visual and hearing impairment in Imo State tertiary libraries. Utilization is significantly constrained by infrastructural deficits, inadequate training, and limited institutional prioritization of disability-inclusive AI deployment. Awareness is largely informal, mediated through peers rather than structured library orientation programmes. The study recommends targeted awareness campaigns, procurement of AI-driven assistive tools tailored to both visual and hearing impairments, and mandatory staff training on inclusive AI service delivery. This study contributes localized empirical evidence from Imo State to the broader Nigerian discourse on AI and inclusive librarianship, addressing a critical gap in understanding how end-users with sensory disabilities experience AI-enabled library services. ",
-      "authors": [
-        "PhD, Leona Ebere Ekwebelem",
-        "Emmanuel, Chima",
-        "Chieke, Maryjoan Chidozie",
-        "Nkechi, Igbokwe Ann"
-      ],
-      "doi": "10.5281/zenodo.25246184",
-      "created": "2026-12-15T16:12:55.558109+00:00",
-      "updated": "2026-12-15T16:12:55.884118+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25246190": {
-      "id": "25246190",
-      "title": "Awareness and Utilization of Artificial Intelligence Technologies Amongst Students with  Visual and Hearing Impairment in Tertiary Institution Libraries in Imo State",
-      "description": "This study investigates the awareness and utilization of artificial intelligence (AI) technologies among students with visual and hearing impairments in tertiary institution libraries in Imo State, Nigeria. Despite growing discourse on AI in Nigerian academic libraries, empirical evidence regarding the experiences of the end-users most directly affected students with sensory disabilities remains scarce, particularly at the sub-national level. A descriptive survey design was adopted. The population comprised students with visual and hearing impairment across tertiary institutions in Imo State. A purposive sampling technique was used to select 87 respondents and data were collected through a structured questionnaire. Descriptive statistics were employed for data analysis. The findings reveal low-to-moderate awareness of AI-powered assistive technologies among students with visual and hearing impairment in Imo State tertiary libraries. Utilization is significantly constrained by infrastructural deficits, inadequate training, and limited institutional prioritization of disability-inclusive AI deployment. Awareness is largely informal, mediated through peers rather than structured library orientation programmes. The study recommends targeted awareness campaigns, procurement of AI-driven assistive tools tailored to both visual and hearing impairments, and mandatory staff training on inclusive AI service delivery. This study contributes localized empirical evidence from Imo State to the broader Nigerian discourse on AI and inclusive librarianship, addressing a critical gap in understanding how end-users with sensory disabilities experience AI-enabled library services. ",
-      "authors": [
-        "PhD, Leona Ebere Ekwebelem",
-        "Emmanuel, Chima",
-        "Chieke, Maryjoan Chidozie",
-        "Nkechi, Igbokwe Ann"
-      ],
-      "doi": "10.5281/zenodo.25246190",
-      "created": "2026-12-15T16:12:50.088574+00:00",
-      "updated": "2026-12-15T16:12:50.548465+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2027-01-01T12:31:26.392879Z",
-  "feed_updated": "2027-01-01T12:31:26.392879Z",
+  "last_checked": "2027-01-01T13:25:37.365905Z",
+  "feed_updated": "2027-01-01T13:25:37.365905Z",
   "published": true,
   "format_revision": 2
 }
