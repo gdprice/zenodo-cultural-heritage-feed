@@ -1,5 +1,20 @@
 {
   "records": {
+    "25875169": {
+      "id": "25875169",
+      "title": "Code and results for \"Effects of Hydrological Model Calibration on Machine Learning-Based Error Correction under Extreme Flow Conditions\"",
+      "description": "Code and results for a study of whether machine-learning error correction repairs a poorly calibrated hydrological model or only masks its deficiencies until a large flood occurs. An hourly lumped HBV model was calibrated with four algorithms (DE, PSO, GWO, SCE-UA) and budgets of 50 to 5000 evaluations in CAMELSH catchments of the contiguous United States, and in a virtual experiment with known parameters. Its errors were corrected with ridge regression, XGBoost and LSTM. The ten largest floods of each catchment were withheld from calibration and training.\nThe record holds five archives. flood-masking-hbv_v1.0.zip contains the Python code with a pinned software environment, the parameters and results of all calibration and correction runs with their random seeds, the hourly input series and data masks, the statistics, and the tables and figures of the manuscript. The four flood-masking-hbv_series_*.zip files (observed and virtual experiment, two parts each) contain the simulated and corrected hourly streamflow of the median replicates (netCDF) and the trained ridge, XGBoost and LSTM correctors. Script and column names are in Turkish; README.md explains them in English.\nThe hourly series are derived from CAMELSH (Tran et al., 2025; CC BY 4.0). ERA5 precipitation was taken from Open-Meteo (CC BY 4.0) and contains modified Copernicus Climate Change Service information. The code was written with the assistance of a generative AI tool (Claude, Anthropic).",
+      "authors": [
+        "Çoban, Erdem"
+      ],
+      "doi": "10.5281/zenodo.25875169",
+      "created": "2027-01-01T20:48:40.862867+00:00",
+      "updated": "2027-01-01T20:48:41.148502+00:00",
+      "publication_date": "2027-01-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25873049": {
       "id": "25873049",
       "title": "Seq 786_ Primary Provenance and Epistemic Quarantine of the Post-24-Schedule \"Extra Edition 50\" Beatles and Apple Corps Decentralization Script: Auditing Four-Partner Corporate Governance Deadlock Versus N = 4 Byzantine Quorum Limits, Quarantining Unverified \"55-Year Museum Conversion\" Claims for 3 Savile Row, and Replacing Interpersonal Trust With Deterministic HIC Protocol Verification",
@@ -7730,28 +7745,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25246220": {
-      "id": "25246220",
-      "title": "Awareness and Utilization of Artificial Intelligence Technologies Amongst Students with  Visual and Hearing Impairment in Tertiary Institution Libraries in Imo State",
-      "description": "This study investigates the awareness and utilization of artificial intelligence (AI) technologies among students with visual and hearing impairments in tertiary institution libraries in Imo State, Nigeria. Despite growing discourse on AI in Nigerian academic libraries, empirical evidence regarding the experiences of the end-users most directly affected students with sensory disabilities remains scarce, particularly at the sub-national level. A descriptive survey design was adopted. The population comprised students with visual and hearing impairment across tertiary institutions in Imo State. A purposive sampling technique was used to select 87 respondents and data were collected through a structured questionnaire. Descriptive statistics were employed for data analysis. The findings reveal low-to-moderate awareness of AI-powered assistive technologies among students with visual and hearing impairment in Imo State tertiary libraries. Utilization is significantly constrained by infrastructural deficits, inadequate training, and limited institutional prioritization of disability-inclusive AI deployment. Awareness is largely informal, mediated through peers rather than structured library orientation programmes. The study recommends targeted awareness campaigns, procurement of AI-driven assistive tools tailored to both visual and hearing impairments, and mandatory staff training on inclusive AI service delivery. This study contributes localized empirical evidence from Imo State to the broader Nigerian discourse on AI and inclusive librarianship, addressing a critical gap in understanding how end-users with sensory disabilities experience AI-enabled library services. ",
-      "authors": [
-        "PhD, Leona Ebere Ekwebelem",
-        "Emmanuel, Chima",
-        "Chieke, Maryjoan Chidozie",
-        "Nkechi, Igbokwe Ann"
-      ],
-      "doi": "10.5281/zenodo.25246220",
-      "created": "2026-12-15T16:14:21.858637+00:00",
-      "updated": "2026-12-15T16:14:22.131553+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2027-01-01T20:25:33.488805Z",
-  "feed_updated": "2027-01-01T18:27:59.514445Z",
+  "last_checked": "2027-01-01T21:25:52.920022Z",
+  "feed_updated": "2027-01-01T21:25:52.920022Z",
   "published": true,
   "format_revision": 2
 }
