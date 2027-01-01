@@ -1,5 +1,35 @@
 {
   "records": {
+    "25857111": {
+      "id": "25857111",
+      "title": "Architecture-Aware Artificial Intelligence: Correction-Relative Evidence Sufficiency Across Successors",
+      "description": "What must a successor retain to correct a prior interpretation while preserving its originating purpose? This study develops a finite likelihood criterion for evidence sufficiency under specified corrections. Two histories with identical initial posteriors can require opposite answers after a single source correction. The motivating case comes from a prospectively replicated prime-power readout of Riemann zeta zeros. The readout answers integer membership exactly on the tested windows and leaves the sign of a wave coefficient undetermined. Across the research program, these distinctions led from tests of identification and objective response to evidence inheritance, scoped correction and verification before release. An earlier 2,400-case trial of targeted calibration evidence increased correct releases from 255 to 563 and wrong releases from one to two. Its two adaptive implementations agreed and the joint criterion failed. A prospectively locked, paired evaluation of 384 synthetic cases then added a separate signed check. In 192 deliberately disturbed cases, it withheld 123 of 124 wrong provisional signs (99.19%) and issued one wrong sign. It reconstructed zero correct stress answers. Among 144 eligible ordinary cases, correct releases fell from 86 to 77, with zero wrong releases on either path. Across the full validation cohort, 77 of 78 issued signs were correct (98.72%). The check used 4,200 additional readings. The signed objective and independent prime-power answer were preserved in every case. A marginal sign check using the same evidence produced the same stress results and released one more correct ordinary sign. The joint criterion passed. The study quantifies the information and verification costs of correcting inherited decisions within this finite model.\nPaper 6 of Human–AI Origin Thesis and Research. The reproducibility supplement documents the locked protocol and verification. The History Evidence and Final Evidence archives contain the preserved inputs, decisions, scores and read-only checks. Milestone Source Records contains the archived ledgers behind the cross-paper comparisons. The 99.19% result is interception of wrong provisional stress signs. The 98.72% result is correctness among issued signs.\nCC BY 4.0 applies to the author’s original materials. Existing software licenses and third-party terms continue to apply where relevant. The underlying LMFDB zeta-zero data are attributed in the Paper 5 deposit.",
+      "authors": [
+        "Ezzell, Marvin Shawn"
+      ],
+      "doi": "10.5281/zenodo.25857111",
+      "created": "2027-01-01T03:20:12.954714+00:00",
+      "updated": "2027-01-01T03:20:15.621551+00:00",
+      "publication_date": "2027-01-01",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
+    "25726475": {
+      "id": "25726475",
+      "title": "The Making of the Engineering Mind",
+      "description": "Told through Karl Popper’s three worlds, a century-old Bell Labs story reveals how the engineering mind works and evolves, individually and collectively, in making engineering artifacts. Harold Black invented the negative feedback amplifier, for which Harry Nyquist established a mathematical criterion for stability. Hendrik Bode developed loop shaping as a tool for engineers to put that criterion to work and negotiate trade-offs among competing needs. The principle and theory of feedback, or regeneration, have profound implications for machine learning and recursive self-improvement in AI, both of which exhibit the defining characteristics of regeneration. Deciding what constitutes improvement and judging whether AI is evolving in the right direction call for the very engineering mind this story reveals.",
+      "authors": [
+        "Gao, Zhiqiang"
+      ],
+      "doi": "10.5281/zenodo.25726475",
+      "created": "2027-01-01T02:44:59.189495+00:00",
+      "updated": "2027-01-01T03:05:43.894046+00:00",
+      "publication_date": "2026-12-31",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25850508": {
       "id": "25850508",
       "title": "EXISTENTIAL STRUCTURAL GEOMETRY OF INFORMATION (RDG-EULER) MO-ADEL",
@@ -7726,42 +7756,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25231623": {
-      "id": "25231623",
-      "title": "Elicit y otras herramientas de IA (Asta y Undermind)",
-      "description": "Material de la sesión impartida el 15/12/2026 en Bibliosalud.\nSesión formativa sobre el uso de Elicit, Undermind y Asta como herramientas de inteligencia artificial aplicadas a la búsqueda bibliográfica y la investigación en ciencias de la salud. Se presentaron sus principales características, funcionalidades, opciones de uso, ventajas y limitaciones, con especial atención a la calidad y fiabilidad de los resultados y a la necesidad de utilizarlas de forma crítica y responsable.",
-      "authors": [
-        "Coma-Campmany, Isabel",
-        "Montcusí Puig, Carme"
-      ],
-      "doi": "10.5281/zenodo.25231623",
-      "created": "2026-12-15T10:11:49.602668+00:00",
-      "updated": "2026-12-15T10:11:49.849845+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
-    },
-    "25231815": {
-      "id": "25231815",
-      "title": "The Standard Model of Documentary Quantas (SMDQ): Toward a Calculable, Agentic, and Governable Theory of Documentation: With the introduction of the quantadata and a periodic table of documentary quantas",
-      "description": "Over the past decades, documentary systems have evolved into complex socio-technical infrastructures shaped by digitization, semantic technologies, and artificial intelligence. Yet despite their increasing algorithmic sophistication, documentary reasoning itself remains largely implicit, informal, and non-computable. Decisions concerning relevance, trust, provenance, interoperability, or user mediation are encoded indirectly in metadata schemas or machine-learning heuristics, a situation that produces opaque and weakly governable systems.\nThis article develops the Standard Model of Documentary Quantas (SMDQ), a formal theoretical and computational framework that treats documentation as a calculable system. The model defines documentary quantas as minimal, irreducible functional units of documentary reasoning and organizes them into seven canonical families: semantic (SEM), bibliographic (BIB), archival (ARCH), algorithmic (IA), probative (PROB), interoperability (WEB), and usage (USAGE) quantas. Below these functional units, the model introduces a further conceptual layer, the quantadata, defined as the minimal informational unit that carries an elementary exploitable property of a datum, situated beneath metadata in the informational hierarchy. Drawing on the structural rather than analogical principles of both the Standard Model of particle physics and Mendeleev’s periodic classification, the SMDQ specifies axioms, lawful operators, validity constraints, and evaluation functions governing the interaction of documentary quantas, and presents a periodic table of documentary quantas that inventories the canonical elements of documentary reasoning. Beyond theory, the model introduces documentary equations as executable representations of documentary intent and describes their operationalization within a RAG-first architecture, where symbolic documentary reasoning guides retrieval, ranking, validation, and generation over indexed corpora. A prototype implements the generation, validation and scoring of equations. A measured check of this prototype on fifteen reference configurations (five documentary needs at three levels of complexity) shows that ten pass its validity rules, that scores range from 12.4 to 56.9 out of 100 with none reaching the high band, and that the score rises with the number of families covered (Spearman ρ = 0.84); the check also locates the points where the prototype departs from the calculus. A pre-registered protocol with target figures is given for the empirical tests that remain. By integrating agent-based reasoning, scoring mechanisms, and documentary guardrails, the SMDQ aims to support explicable, auditable, and context-sensitive documentary decision-making. The paper argues for repositioning documentary science as a foundational discipline for contemporary cognitive and information systems, with implications that extend from libraries and archives to AI governance and knowledge infrastructures.",
-      "authors": [
-        "Diouf, Antonin Benoit"
-      ],
-      "doi": "10.5281/zenodo.25231815",
-      "created": "2026-12-15T10:09:50.948541+00:00",
-      "updated": "2026-12-15T10:09:51.263355+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage",
-        "Responsible AI policy and practice"
-      ]
     }
   },
-  "last_checked": "2027-01-01T02:29:13.569565Z",
-  "feed_updated": "2026-12-31T22:25:36.287736Z",
+  "last_checked": "2027-01-01T03:30:59.754720Z",
+  "feed_updated": "2027-01-01T03:30:59.754720Z",
   "published": true,
   "format_revision": 2
 }
