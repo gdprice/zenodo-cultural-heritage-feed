@@ -605,7 +605,7 @@
       ],
       "doi": "10.5281/zenodo.25799739",
       "created": "2026-12-30T16:29:51.977259+00:00",
-      "updated": "2026-12-30T16:29:52.316345+00:00",
+      "updated": "2027-01-01T09:17:22.162761+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -620,7 +620,7 @@
       ],
       "doi": "10.5281/zenodo.25798054",
       "created": "2026-12-30T15:31:07.087962+00:00",
-      "updated": "2026-12-30T21:36:59.448159+00:00",
+      "updated": "2027-01-01T09:19:53.513289+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -635,7 +635,7 @@
       ],
       "doi": "10.5281/zenodo.25797258",
       "created": "2026-12-30T15:05:20.943617+00:00",
-      "updated": "2026-12-30T21:36:43.023103+00:00",
+      "updated": "2027-01-01T09:18:34.438068+00:00",
       "publication_date": "2026-12-30",
       "rules": [
         "AI and cultural heritage"
@@ -7757,8 +7757,8 @@
       ]
     }
   },
-  "last_checked": "2027-01-01T08:29:20.871196Z",
-  "feed_updated": "2027-01-01T08:29:20.871196Z",
+  "last_checked": "2027-01-01T09:27:32.860223Z",
+  "feed_updated": "2027-01-01T09:27:32.860223Z",
   "published": true,
   "format_revision": 2
 }
