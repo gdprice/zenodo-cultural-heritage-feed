@@ -1,5 +1,23 @@
 {
   "records": {
+    "25864645": {
+      "id": "25864645",
+      "title": "CryoNet.Density synthetic cryo-EM maps for 400 PDB structures at five resolutions (2–6 Å)",
+      "description": "This dataset contains 2,000 synthetic cryo-EM density maps generated with CryoNet.Density from 400 Protein Data Bank (PDB) structures. Each structure has five maps with target resolutions of 2, 3, 4, 5 and 6 Å. The five maps share the same grid and origin, so users can compare the density at corresponding voxels across resolutions. The resolution labels specify model inputs. They do not measure the resolution of experimental reconstructions.\nFinding a structure. Search maps.csv for a PDB ID to find the archive and paths for all five maps. Each of the 20 independent tar.gz archives contains 100 maps from 20 structures. For example, archive 01 contains all five maps for PDB entry 13kw. The 4 Å map is stored at CryoNet-Density/13kw/r04p0A.mrc.\nFile format. Each MRC file contains a 192 × 192 × 192 volume with 0.75 Å voxel spacing and 32-bit floating-point values. The archives preserve the original MRC files, including their headers, through lossless compression. The index records the grid origin, sampling seed and SHA-256 checksums for each map and its input coordinates. See README.md for extraction and coordinate conventions, and SHA256SUMS.txt to verify downloaded files.",
+      "authors": [
+        "Zhang, Yunjian",
+        "Yuan, Lingjia",
+        "Xu, Kui",
+        "Zhang, Qiangfeng Cliff"
+      ],
+      "doi": "10.5281/zenodo.25864645",
+      "created": "2027-01-02T02:51:26.025098+00:00",
+      "updated": "2027-01-02T02:51:27.159674+00:00",
+      "publication_date": "2027-01-02",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25887274": {
       "id": "25887274",
       "title": "ProvostAi- The origin",
@@ -7730,25 +7748,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25247374": {
-      "id": "25247374",
-      "title": "DIGITAL TECHNOLOGIES IN HUMANITIES RESEARCH: NEW OPPORTUNITIES FOR PHILOLOGY",
-      "description": "The article examines methodological opportunities offered by digital technologies in humanities research. It discusses corpus linguistics, electronic archives, automated text analysis and artificial intelligence. Constructed examples illustrate how quantitative methods can complement qualitative philological interpretation. Particular attention is paid to data reliability, reproducibility and research ethics.",
-      "authors": [
-        "Guseynova Valentina"
-      ],
-      "doi": "10.5281/zenodo.25247374",
-      "created": "2026-12-15T17:20:19.597167+00:00",
-      "updated": "2026-12-15T17:20:20.002833+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2027-01-02T02:28:37.235632Z",
-  "feed_updated": "2027-01-02T02:28:37.235632Z",
+  "last_checked": "2027-01-02T03:28:51.650848Z",
+  "feed_updated": "2027-01-02T03:28:51.650848Z",
   "published": true,
   "format_revision": 2
 }
