@@ -1,5 +1,20 @@
 {
   "records": {
+    "25887274": {
+      "id": "25887274",
+      "title": "ProvostAi- The origin",
+      "description": "Grounded in an origin story that began in blue ink on April 21, 2026—before a single line of code was written—this book examines how human authority, continuity, and accountability can be preserved in an era of fragmented, session-bounded AI tools.\nAcross eight structured sections, The Book: Provost AI traces the evolution from a personal, self-taught finite state machine to a practical coordination and governance architecture. It opens with the founding equation—moving from a disconnected, reset-prone state to a continuous, human-directed workflow—and explores the personal foundation behind the work, self-taught systems thinking outside traditional academic credentials, and lessons learned through libraries and independent study.\nFrom there, the manuscript breaks down the core problem facing modern AI users: disconnected conversations, lost context, and manual overhead. It contrasts legacy AI workflows against a structured, append-only coordination model where multiple AI capabilities operate under human oversight rather than replacing human judgment. Readers are guided through the core architectural concepts—including timeline events, strict provenance tagging (USER_STATED, AI_INFERRED, and EXTERNAL_SOURCE), non-destructive superseding records, six-field entry tracking, and human-approval gates—followed by practical field lessons on provenance discipline, model comparison, and staying human in the loop.\nDesigned for founders, operators, builders, and thoughtful readers navigating multi-model AI workflows, The Book: Provost AI pairs an accessible origin narrative with clear architectural principles captured around the core tenet: AI assists. Human owns. Registry remembers.\nThank you for your time and consideration. I welcome the opportunity to share additional material from the full manuscript or discuss how this work fits your list.\nSincerely,\nMichael Edgar Freeman-Saulsberre Provost AI mefs@provostai.org",
+      "authors": [
+        "FreemanSaulsberre, Michael"
+      ],
+      "doi": "10.5281/zenodo.25887274",
+      "created": "2027-01-02T02:28:38.608429+00:00",
+      "updated": "2027-01-02T02:28:39.022493+00:00",
+      "publication_date": "2027-01-02",
+      "rules": [
+        "AI and cultural heritage"
+      ]
+    },
     "25880889": {
       "id": "25880889",
       "title": "Aircraft noise exposure of 678 towns near 88 airports, from ADS-B data",
@@ -7730,25 +7745,10 @@
       "rules": [
         "AI and cultural heritage"
       ]
-    },
-    "25247640": {
-      "id": "25247640",
-      "title": "Nodus Imago",
-      "description": "Nodus Imago is a free, open-source, local-first research application designed for the systematic study of historical photographs, engravings and other visual sources. Developed with the methodological needs of historians, digital humanities researchers, art historians, archivists and cultural heritage professionals in mind, it integrates image cataloguing, source criticism, visual exploration and quantitative analysis within a single research environment.The software enables researchers to construct custom databases, document provenance and attribution, record uncertain historical dates, define controlled vocabularies, and annotate or classify individual regions of an image. It supports the identification and georeferencing of cultural heritage elements, the study of photographic variants and circulation through relationships between images and documentary sources, and the comparison of historical and contemporary views. Textual and semantic visual search, similarity-based retrieval, maps, timelines, frequency distributions, cross-tabulations, co-occurrence analysis and networks facilitate the exploration of large visual corpora while maintaining access to individual source records.Optional artificial intelligence tools assist with image description, transcription, visual classification and the identification of depicted elements. Researchers can select compatible local or external models, review and correct suggestions, and compare automated classifications with manually established criteria. Image-processing tools support the preparation of derivative copies, including restoration, colourisation and upscaling, while preserving the original image as the reference for historical interpretation. Such transformations are not treated as documentary evidence of features absent from the source.A central objective of Nodus Imago is to support transparent, critically informed and reproducible research. The application allows researchers to document classification schemes, model settings and instructions, review procedures, agreement assessments, statistical results and image transformations through methodological reports and structured exports. Interoperability with existing catalogues and standards is supported through formats and resources including CSV, JSON, XLSX, IIIF, W3C Web Annotation, Wikidata and Iconclass.Nodus Imago runs on macOS, Windows and Linux, stores collections locally, and requires no account to begin working. Its interface is available in English, Spanish and French. Although it belongs to the Nodus Research software ecosystem, it operates as a standalone application. Its purpose is to support the researcher throughout the process of examining, contextualising and interpreting visual evidence, rather than to replace historical judgement or source criticism.",
-      "authors": [
-        "Pérez Burgueño, Jorge"
-      ],
-      "doi": "10.5281/zenodo.25247640",
-      "created": "2026-12-15T16:55:26.882036+00:00",
-      "updated": "2026-12-15T16:55:27.281030+00:00",
-      "publication_date": "2026-12-15",
-      "rules": [
-        "AI and cultural heritage"
-      ]
     }
   },
-  "last_checked": "2027-01-02T01:26:13.716495Z",
-  "feed_updated": "2027-01-01T23:25:35.275073Z",
+  "last_checked": "2027-01-02T02:28:37.235632Z",
+  "feed_updated": "2027-01-02T02:28:37.235632Z",
   "published": true,
   "format_revision": 2
 }
